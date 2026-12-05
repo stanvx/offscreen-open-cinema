@@ -1,0 +1,31 @@
+# Contributing
+
+## Suggest a film
+
+[Open a film suggestion](../../issues/new?template=suggest-a-film.md) with:
+
+- the page where the rights holder states the licence;
+- where their own file or sources can be downloaded;
+- anything they exclude from the licence.
+
+A film fits when its licence allows adaptations and commercial use (`CC0`, `CC BY`), the rights
+holder publishes a file or sources on their own host, and its soundtrack is cleared with the film.
+NonCommercial and NoDerivatives films cannot be published here.
+
+## Change a record
+
+Records are `editions/<id>/edition.json`; the fields are in
+[docs/edition-format.md](docs/edition-format.md) and the steps in
+[docs/making-an-edition.md](docs/making-an-edition.md). Before a pull request:
+
+```bash
+python3 tools/check.py --write
+python3 -m unittest discover -s tools
+```
+
+Sound files are never committed. They are attached to a release by a maintainer.
+
+## Rights concerns
+
+Use the [rights issue](../../issues/new?template=rights-concern.md). It is handled before anything
+else.

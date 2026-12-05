@@ -1,0 +1,11 @@
+# Sound and picture never enter Git: files go on the edition's release.
+*.m4a
+*.mp3
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.flac
+/work/
+__pycache__/
+.DS_Store

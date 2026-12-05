@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""The one check: every edition record is complete, and catalogue.json matches them.
+
+    python3 tools/check.py           check
+    python3 tools/check.py --write   regenerate catalogue.json, then check
+
+Standard library only.
+"""
+
+import json
+import re
+import sys
+from pathlib import Path
+
+REPO = "stanvx/offscreen-open-cinema"
+SCHEMA_VERSION = 1
+# Licences that allow commercial use and adaptations. An audio-only copy is an adaptation, so
+# NoDerivatives works cannot be here; Offscreen ships nothing NonCommercial.
+LICENCES = {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-2.5": "https://creativecommons.org/licenses/by/2.5/",
+    "CC-BY-3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+}
+ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*-e[1-9][0-9]*$")
+SHA256 = re.compile(r"^[0-9a-f]{64}$")
+AUDIO_NAME = re.compile(r"^[a-z0-9][a-z0-9.-]*\.(m4a|mp3|flac)$")
+
+FIELDS = {
+    "schemaVersion": int,
+    "id": str,
+    "title": str,
+    "releaseYear": int,
+    "language": str,
+    "licence": str,
+    "licenceEvidence": list,
+    "attribution": str,
+    "excluded": str,
+    "source": dict,
+    "changes": str,
+    "audio": dict,
+}
+OPTIONAL = {"releaseYear", "excluded", "audio"}
+SOURCE = {"url": str, "revision": str, "file": str}
+SOURCE_OPTIONAL = {"revision", "file"}
+AUDIO = {
+    "file": str,
+    "bytes": int,
+    "sha256": str,
+    "durationMs": int,
+    "codec": str,
+    "channels": int,
+    "madeWith": str,
+}
+
+
+def shape(value, fields, optional, where):
+    """Errors for a record whose keys or value types differ from `fields`."""
+    if not isinstance(value, dict):
+        return [f"{where}: must be an object"]
+    errors = [f"{where}: unknown field '{key}'" for key in value if key not in fields]
+    for key, kind in fields.items():
+        if key not in value:
+            if key not in optional:
+                errors.append(f"{where}: missing '{key}'")
+        elif not isinstance(value[key], kind) or isinstance(value[key], bool):
+            errors.append(f"{where}: '{key}' must be {kind.__name__}")
+        elif value[key] in ("", 0, [], {}):
+            errors.append(f"{where}: '{key}' is empty")
+    return errors
+
+
+def https(url):
+    return isinstance(url, str) and url.startswith("https://")
+
+
+def audio_url(edition):
+    """A release is tagged with the edition id, so a published file's address never changes."""
+    return f"https://github.com/{REPO}/releases/download/{edition['id']}/{edition['audio']['file']}"
+
+
+def check_edition(folder, edition):
+    where = f"editions/{folder}"
+    errors = shape(edition, FIELDS, OPTIONAL, where)
+    if errors:
+        return errors
+    if edition["schemaVersion"] != SCHEMA_VERSION:
+        errors.append(f"{where}: schemaVersion must be {SCHEMA_VERSION}")
+    if edition["id"] != folder or not ID.match(folder):
+        errors.append(f"{where}: id must equal the folder name and end in -e<number>")
+    if edition["licence"] not in LICENCES:
+        errors.append(
+            f"{where}: licence '{edition['licence']}' is not one of {sorted(LICENCES)}. "
+            "A NonCommercial or NoDerivatives work cannot be published here."
+        )
+    if not all(https(url) for url in edition["licenceEvidence"]):
+        errors.append(f"{where}: every licenceEvidence entry must be an https URL")
+    errors += shape(edition["source"], SOURCE, SOURCE_OPTIONAL, f"{where}: source")
+    if not https(edition["source"].get("url")):
+        errors.append(f"{where}: source.url must be an https URL")
+    if "audio" in edition:
+        audio = edition["audio"]
+        audio_errors = shape(audio, AUDIO, set(), f"{where}: audio")
+        if not audio_errors:
+            if not AUDIO_NAME.match(audio["file"]):
+                audio_errors.append(f"{where}: audio.file must be a lower-case .m4a, .mp3 or .flac name")
+            if not SHA256.match(audio["sha256"]):
+                audio_errors.append(f"{where}: audio.sha256 must be 64 lower-case hex digits")
+        errors += audio_errors
+    return errors
+
+
+def load(root):
+    """(editions by folder, errors). An edition that will not parse is an error, not a skip."""
+    editions, errors = {}, []
+    for path in sorted((root / "editions").glob("*/edition.json")):
+        try:
+            editions[path.parent.name] = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as error:
+            errors.append(f"editions/{path.parent.name}: {error}")
+    return editions, errors
+
+
+def catalogue(editions):
+    """What an app reads: the published editions, each with its file's address and licence link."""
+    published = []
+    for edition in editions.values():
+        if "audio" not in edition:
+            continue
+        entry = {key: value for key, value in edition.items() if key != "schemaVersion"}
+        entry["licenceUrl"] = LICENCES[edition["licence"]]
+        entry["audio"] = {**edition["audio"], "url": audio_url(edition)}
+        published.append(entry)
+    return {"schemaVersion": SCHEMA_VERSION, "editions": published}
+
+
+def render(value):
+    return json.dumps(value, indent=2, ensure_ascii=False) + "\n"
+
+
+def check(root, write=False):
+    editions, errors = load(root)
+    for folder, edition in editions.items():
+        errors += check_edition(folder, edition)
+    if errors:
+        return errors
+    wanted = render(catalogue(editions))
+    target = root / "catalogue.json"
+    if write:
+        target.write_text(wanted, encoding="utf-8")
+    elif not target.exists() or target.read_text(encoding="utf-8") != wanted:
+        errors.append("catalogue.json is out of date: run python3 tools/check.py --write")
+    return errors
+
+
+if __name__ == "__main__":
+    problems = check(Path(__file__).resolve().parent.parent, write="--write" in sys.argv[1:])
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    print("failed" if problems else "ok")
+    sys.exit(1 if problems else 0)

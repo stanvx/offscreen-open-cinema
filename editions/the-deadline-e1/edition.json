@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "the-deadline-e1",
+  "title": "The Deadline",
+  "releaseYear": 2018,
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "licenceEvidence": [
+    "https://morevnaproject.org/shorts/deadline/",
+    "https://gitlab.com/OpenSourceAnimation/deadline/-/blob/e7c4dfc092f1aaa0ea80d55ff975b611afe3c1b4/LICENCE"
+  ],
+  "attribution": "\"The Deadline\" by Tamara Khudyakova and Ilya Goryuch. Voicing and sound design by Stas Kholodilin. Made at Morevna School, published by Morevna Project (morevnaproject.org/shorts/deadline). CC BY 4.0.",
+  "excluded": "The licensor excludes fonts, all logos (including the Morevna School logo and the Creative Commons logo) and associated trademarks from the licence. This edition is sound only and carries none of them.",
+  "source": {
+    "url": "https://gitlab.com/OpenSourceAnimation/deadline",
+    "revision": "e7c4dfc092f1aaa0ea80d55ff975b611afe3c1b4",
+    "file": "project-deadline-eng.blend"
+  },
+  "changes": "Sound only: the English project's soundtrack mixed down to a stereo audio file. The picture is left out. Nothing is added to the sound and nothing is cut from it."
+}
