@@ -30,7 +30,7 @@ Sound files are never committed. They are attached to a release by a maintainer.
 Scripts are `descriptions/<id>/description.json`; the fields are in
 [docs/description-format.md](docs/description-format.md). A script enters only when its writer
 licenses it under `CC0` or `CC BY`, and the film it describes allows adaptations. Text only: no
-voice recording. Run the same two commands before a pull request.
+voice recording. Say in `method` how the text was written, AI tools included. Run the same two commands before a pull request.
 
 ## Rights concerns
 

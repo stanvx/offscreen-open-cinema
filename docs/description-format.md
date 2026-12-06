@@ -15,6 +15,7 @@ refuses an unknown field.
 | `licence` | The script's own licence, as an SPDX identifier. One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0` |
 | `attribution` | The credit to give when you reuse the script |
 | `coverage` | `full` when the script describes the whole film, `sample` when it describes a few moments |
+| `method` | How the text was written and checked, in a sentence or two. Say so if AI tools drafted it, and whether a trained describer reviewed it |
 | `film.licence` | The film's licence. A description is an adaptation of the film, so the film must allow adaptations |
 | `film.licenceEvidence` | The https pages where the rights holder states that licence |
 | `film.attribution` | The film's credit, in the licensor's own wording. Give it alongside the script's |
