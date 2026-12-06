@@ -10,6 +10,8 @@ record that makes each one lawful to share.
 - A film enters only with the rights holder's own licence statement, on their own host, read by
   you and linked in `licenceEvidence`. Never widen `LICENCES` in `tools/check.py` to a
   NonCommercial or NoDerivatives licence.
+- A description script is text only. Never commit or release a voice recording of one, and never
+  add a script whose writer has not licensed it under `CC0` or `CC BY`.
 - Creating a release, or deleting one, publishes or unpublishes a file. Ask the maintainer first.
 - Nothing private goes in a record, an issue or a commit: no personal email, no server address, no
   notes from other repositories.

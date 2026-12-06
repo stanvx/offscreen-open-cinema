@@ -19,14 +19,30 @@ is NonCommercial or NoDerivatives.
 An edition is one fixed sound file of one cut of a film. It never changes after release: a
 correction is a new edition (`-e2`), so timings written against an edition stay true.
 
+## Description scripts
+
+A description script is the text of an audio description, with the time each line is spoken. The
+scripts here are written by the Offscreen project and are text only: no voice recording is
+published.
+
+| Script | Film | Script licence | Covers |
+| --- | --- | --- | --- |
+| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: three moments |
+| [`sintel-trailer-en`](descriptions/sintel-trailer-en/description.json) | The "Sintel" trailer, © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: four moments |
+
+These are samples, not full descriptions of the films. Each is timed to the rights holder's own
+file, named in its `timedTo`.
+
 ## Layout
 
 ```text
-editions/<id>/edition.json   The record: film, makers, licence and where it is stated, source, changes, file
-catalogue.json               Generated: the published editions, each with its file's address
-docs/edition-format.md       Every field of the record
-docs/making-an-edition.md    How an edition is made, checked and released
-tools/check.py               The one check, standard library only
+editions/<id>/edition.json           The record: film, makers, licence and where it is stated, source, changes, file
+catalogue.json                       Generated: the published editions, each with its file's address
+descriptions/<id>/description.json   A description script: the text, its times and both licences
+docs/edition-format.md               Every field of an edition record
+docs/description-format.md           Every field of a description script
+docs/making-an-edition.md            How an edition is made, checked and released
+tools/check.py                       The one check, standard library only
 ```
 
 The sound files are not in Git. Each is attached to the GitHub release tagged with its edition id:
@@ -43,6 +59,11 @@ Release files answer byte-range requests, so a player can seek without downloadi
 You may use these files under each film's own licence. Give the credit in the edition's
 `attribution`, link the licence, and say what you changed. `changes` says what this repository
 changed from the original.
+
+## Using a description script
+
+You may use a script under its own licence. Give its `attribution` and the film's
+`film.attribution`, each with its licence, and say what you changed.
 
 ## Checking
 
@@ -66,5 +87,6 @@ development.
 
 ## Licence
 
-The tools and records in this repository are under [Apache 2.0](LICENSE). Each sound file is under
-its film's licence, named in its record. The films belong to their makers.
+The tools and edition records in this repository are under [Apache 2.0](LICENSE). Each sound file
+is under its film's licence, named in its record. Each description script is under the licence
+named in its record, CC BY 4.0 so far. The films belong to their makers.

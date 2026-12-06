@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The one check: every edition record is complete, and catalogue.json matches them.
+"""The one check: every edition and description record is complete, and catalogue.json matches
+the editions.
 
     python3 tools/check.py           check
     python3 tools/check.py --write   regenerate catalogue.json, then check
@@ -43,6 +44,23 @@ FIELDS = {
 OPTIONAL = {"releaseYear", "excluded", "audio"}
 SOURCE = {"url": str, "revision": str, "file": str}
 SOURCE_OPTIONAL = {"revision", "file"}
+DESCRIPTION_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+DESCRIPTION = {
+    "schemaVersion": int,
+    "id": str,
+    "title": str,
+    "language": str,
+    "licence": str,
+    "attribution": str,
+    "coverage": str,
+    "film": dict,
+    "timedTo": str,
+    "cues": list,
+}
+FILM = {"licence": str, "licenceEvidence": list, "attribution": str}
+COVERAGE = {"sample", "full"}
+TIERS = {"light", "standard", "extended"}
+CUE_REQUIRED = {"id", "startMs", "tier", "text"}
 AUDIO = {
     "file": str,
     "bytes": int,
@@ -110,15 +128,66 @@ def check_edition(folder, edition):
     return errors
 
 
-def load(root):
-    """(editions by folder, errors). An edition that will not parse is an error, not a skip."""
-    editions, errors = {}, []
-    for path in sorted((root / "editions").glob("*/edition.json")):
+def check_cues(cues, where):
+    """Errors for cues that are not in time order, or that a player could not place or speak."""
+    errors, seen, last = [], set(), -1
+    for number, cue in enumerate(cues, 1):
+        at = f"{where}: cue {number}"
+        if not isinstance(cue, dict) or not CUE_REQUIRED <= set(cue) <= CUE_REQUIRED | {"pausesFilm"}:
+            errors.append(f"{at}: needs id, startMs, tier and text, and may add pausesFilm")
+            continue
+        if not isinstance(cue["id"], str) or not DESCRIPTION_ID.match(cue["id"]) or cue["id"] in seen:
+            errors.append(f"{at}: id must be lower case with hyphens, and used once")
+        seen.add(cue["id"])
+        start = cue["startMs"]
+        if not isinstance(start, int) or isinstance(start, bool) or start <= last:
+            errors.append(f"{at}: startMs must be a whole number of milliseconds, later than the cue before")
+        else:
+            last = start
+        if cue["tier"] not in TIERS:
+            errors.append(f"{at}: tier must be one of {sorted(TIERS)}")
+        if not isinstance(cue["text"], str) or not cue["text"].strip():
+            errors.append(f"{at}: text is empty")
+        if cue.get("pausesFilm", True) is not True:
+            errors.append(f"{at}: pausesFilm is true or left out")
+    return errors
+
+
+def check_description(folder, description):
+    where = f"descriptions/{folder}"
+    errors = shape(description, DESCRIPTION, set(), where)
+    if errors:
+        return errors
+    if description["schemaVersion"] != SCHEMA_VERSION:
+        errors.append(f"{where}: schemaVersion must be {SCHEMA_VERSION}")
+    if description["id"] != folder or not DESCRIPTION_ID.match(folder):
+        errors.append(f"{where}: id must equal the folder name, lower case with hyphens")
+    film = description["film"]
+    errors += shape(film, FILM, set(), f"{where}: film")
+    for name, licence in (("licence", description["licence"]), ("film.licence", film.get("licence"))):
+        if licence not in LICENCES:
+            errors.append(
+                f"{where}: {name} '{licence}' is not one of {sorted(LICENCES)}. "
+                "A NonCommercial or NoDerivatives work cannot be published here."
+            )
+    if not all(https(url) for url in film.get("licenceEvidence") or [None]):
+        errors.append(f"{where}: every film.licenceEvidence entry must be an https URL")
+    if not https(description["timedTo"]):
+        errors.append(f"{where}: timedTo must be the https URL of the file the times were read against")
+    if description["coverage"] not in COVERAGE:
+        errors.append(f"{where}: coverage must be one of {sorted(COVERAGE)}")
+    return errors + check_cues(description["cues"], where)
+
+
+def load(root, kind):
+    """(records by folder, errors). A record that will not parse is an error, not a skip."""
+    records, errors = {}, []
+    for path in sorted((root / f"{kind}s").glob(f"*/{kind}.json")):
         try:
-            editions[path.parent.name] = json.loads(path.read_text(encoding="utf-8"))
+            records[path.parent.name] = json.loads(path.read_text(encoding="utf-8"))
         except ValueError as error:
-            errors.append(f"editions/{path.parent.name}: {error}")
-    return editions, errors
+            errors.append(f"{kind}s/{path.parent.name}: {error}")
+    return records, errors
 
 
 def catalogue(editions):
@@ -139,9 +208,13 @@ def render(value):
 
 
 def check(root, write=False):
-    editions, errors = load(root)
+    editions, errors = load(root, "edition")
+    descriptions, unreadable = load(root, "description")
+    errors += unreadable
     for folder, edition in editions.items():
         errors += check_edition(folder, edition)
+    for folder, description in descriptions.items():
+        errors += check_description(folder, description)
     if errors:
         return errors
     wanted = render(catalogue(editions))

@@ -25,6 +25,13 @@ python3 -m unittest discover -s tools
 
 Sound files are never committed. They are attached to a release by a maintainer.
 
+## Description scripts
+
+Scripts are `descriptions/<id>/description.json`; the fields are in
+[docs/description-format.md](docs/description-format.md). A script enters only when its writer
+licenses it under `CC0` or `CC BY`, and the film it describes allows adaptations. Text only: no
+voice recording. Run the same two commands before a pull request.
+
 ## Rights concerns
 
 Use the [rights issue](../../issues/new?template=rights-concern.md). It is handled before anything
