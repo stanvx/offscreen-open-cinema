@@ -15,6 +15,7 @@ is NonCommercial or NoDerivatives.
 | Edition | Film | Licence | State |
 | --- | --- | --- | --- |
 | [`the-deadline-e1`](editions/the-deadline-e1/edition.json) | "The Deadline" by Tamara Khudyakova and Ilya Goryuch | CC BY 4.0 | In preparation |
+| [`paywall-the-business-of-scholarship-e1`](editions/paywall-the-business-of-scholarship-e1/edition.json) | "Paywall: The Business of Scholarship" by Jason Schmitt, Utopian Turtletop Productions | CC BY 4.0 | In preparation |
 
 An edition is one fixed sound file of one cut of a film. It never changes after release: a
 correction is a new edition (`-e2`), so timings written against an edition stay true.
@@ -29,9 +30,10 @@ published.
 | --- | --- | --- | --- |
 | [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: three moments |
 | [`sintel-trailer-en`](descriptions/sintel-trailer-en/description.json) | The "Sintel" trailer, © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: four moments |
+| [`paywall-the-business-of-scholarship-en`](descriptions/paywall-the-business-of-scholarship-en/description.json) | "Paywall: The Business of Scholarship", Jason Schmitt, Utopian Turtletop Productions, CC BY 4.0 | CC BY 4.0 | The whole film: 144 descriptions |
 
-These are samples, not full descriptions of the films. Each is timed to the rights holder's own
-file, named in its `timedTo`.
+Most are samples; `coverage` says which describe the whole film. Each is timed to the rights
+holder's own file, named in its `timedTo`.
 
 ## Layout
 
