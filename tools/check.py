@@ -53,6 +53,7 @@ DESCRIPTION = {
     "licence": str,
     "attribution": str,
     "coverage": str,
+    "method": str,
     "film": dict,
     "timedTo": str,
     "cues": list,

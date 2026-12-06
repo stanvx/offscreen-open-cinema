@@ -36,6 +36,7 @@ DESCRIPTION = {
     "licence": "CC-BY-4.0",
     "attribution": 'Description of "A Film" by Someone Else.',
     "coverage": "sample",
+    "method": "Written by Someone Else from the film.",
     "film": {
         "licence": "CC-BY-3.0",
         "licenceEvidence": ["https://example.org/licence"],
@@ -113,6 +114,7 @@ class CheckTest(unittest.TestCase):
             "no film credit": {"film": {**DESCRIPTION["film"], "attribution": ""}},
             "timed to nothing": {"timedTo": "a-film.mov"},
             "unknown coverage": {"coverage": "most"},
+            "no method": {"method": ""},
             "unknown field": {"voice": "https://example.org/voice.m4a"},
             "out of order": {"cues": [second, first]},
             "same id twice": {"cues": [first, {**second, "id": "opening"}]},
