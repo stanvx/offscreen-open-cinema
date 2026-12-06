@@ -28,13 +28,32 @@ AUDIO = {
     "channels": 2,
     "madeWith": "ffmpeg 7.1",
 }
+DESCRIPTION = {
+    "schemaVersion": 1,
+    "id": "a-film-en",
+    "title": "A Film",
+    "language": "en",
+    "licence": "CC-BY-4.0",
+    "attribution": 'Description of "A Film" by Someone Else.',
+    "coverage": "sample",
+    "film": {
+        "licence": "CC-BY-3.0",
+        "licenceEvidence": ["https://example.org/licence"],
+        "attribution": '"A Film" by Someone.',
+    },
+    "timedTo": "https://example.org/a-film.mov",
+    "cues": [
+        {"id": "opening", "startMs": 0, "tier": "light", "text": "A door opens."},
+        {"id": "street", "startMs": 4000, "tier": "extended", "pausesFilm": True, "text": "Rain."},
+    ],
+}
 
 
-def repo(edition, folder="a-film-e1"):
+def repo(record, folder="a-film-e1", kind="edition"):
     root = Path(tempfile.mkdtemp())
-    path = root / "editions" / folder
+    path = root / f"{kind}s" / folder
     path.mkdir(parents=True)
-    (path / "edition.json").write_text(json.dumps(edition), encoding="utf-8")
+    (path / f"{kind}.json").write_text(json.dumps(record), encoding="utf-8")
     return root
 
 
@@ -80,6 +99,37 @@ class CheckTest(unittest.TestCase):
 
     def test_the_id_must_be_the_folder_name(self):
         self.assertNotEqual(check.check(repo(EDITION, folder="another-e1"), write=True), [])
+
+    def test_a_description_passes_and_may_start_at_zero(self):
+        root = repo(DESCRIPTION, folder="a-film-en", kind="description")
+        self.assertEqual(check.check(root, write=True), [])
+
+    def test_description_refusals(self):
+        first, second = DESCRIPTION["cues"]
+        cases = {
+            "NonCommercial script": {"licence": "CC-BY-NC-4.0"},
+            "NoDerivatives film": {"film": {**DESCRIPTION["film"], "licence": "CC-BY-ND-4.0"}},
+            "http evidence": {"film": {**DESCRIPTION["film"], "licenceEvidence": ["http://example.org"]}},
+            "no film credit": {"film": {**DESCRIPTION["film"], "attribution": ""}},
+            "timed to nothing": {"timedTo": "a-film.mov"},
+            "unknown coverage": {"coverage": "most"},
+            "unknown field": {"voice": "https://example.org/voice.m4a"},
+            "out of order": {"cues": [second, first]},
+            "same id twice": {"cues": [first, {**second, "id": "opening"}]},
+            "unknown tier": {"cues": [{**first, "tier": "loud"}]},
+            "empty text": {"cues": [{**first, "text": " "}]},
+            "unknown cue field": {"cues": [{**first, "audioUri": "a.m4a"}]},
+            "pausesFilm false": {"cues": [{**first, "pausesFilm": False}]},
+            "time as text": {"cues": [{**first, "startMs": "0"}]},
+        }
+        for name, change in cases.items():
+            with self.subTest(name):
+                description = {**copy.deepcopy(DESCRIPTION), **change}
+                root = repo(description, folder="a-film-en", kind="description")
+                self.assertNotEqual(check.check(root, write=True), [])
+
+    def test_this_repository_passes(self):
+        self.assertEqual(check.check(Path(check.__file__).resolve().parent.parent), [])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tears-of-steel-en",
+  "title": "Tears of Steel",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Description of \"Tears of Steel\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "coverage": "sample",
+  "film": {
+    "licence": "CC-BY-3.0",
+    "licenceEvidence": [
+      "https://mango.blender.org/sharing/"
+    ],
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  "timedTo": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+  "cues": [
+    {
+      "id": "title-card",
+      "startMs": 65500,
+      "tier": "light",
+      "text": "The title appears: Tears of Steel."
+    },
+    {
+      "id": "city-airship",
+      "startMs": 70000,
+      "tier": "standard",
+      "text": "An airship drifts past a spire above a fog-bound city."
+    },
+    {
+      "id": "tower-sniper",
+      "startMs": 98400,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "On a tower balcony, an old man sleeps under a newspaper while a soldier aims a rifle past him."
+    }
+  ]
+}
