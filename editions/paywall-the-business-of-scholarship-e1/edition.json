@@ -15,5 +15,14 @@
     "url": "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered",
     "file": "Paywall The Business of Scholarship Final Movie Mastered.mp4"
   },
-  "changes": "Sound only: the film's stereo AAC soundtrack copied bit for bit from the producer's master file into an audio file. The picture is left out. Nothing is added to the sound and nothing is cut from it."
+  "changes": "Sound only: the film's stereo AAC soundtrack copied bit for bit from the producer's master file into an audio file. The picture is left out. Nothing is added to the sound and nothing is cut from it.",
+  "audio": {
+    "file": "paywall-the-business-of-scholarship-e1.m4a",
+    "bytes": 154978059,
+    "sha256": "e15565bfcd420e6e58a2cb5640a2aa19694f6d30d1c5498ff13e06d8ba96466e",
+    "durationMs": 3888085,
+    "codec": "aac",
+    "channels": 2,
+    "madeWith": "ffmpeg 9.0.2: -map 0:a:0 -vn -c:a copy -movflags +faststart -map_metadata -1 from the producer's master"
+  }
 }

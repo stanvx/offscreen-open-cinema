@@ -15,7 +15,7 @@ is NonCommercial or NoDerivatives.
 | Edition | Film | Licence | State |
 | --- | --- | --- | --- |
 | [`the-deadline-e1`](editions/the-deadline-e1/edition.json) | "The Deadline" by Tamara Khudyakova and Ilya Goryuch | CC BY 4.0 | In preparation |
-| [`paywall-the-business-of-scholarship-e1`](editions/paywall-the-business-of-scholarship-e1/edition.json) | "Paywall: The Business of Scholarship" by Jason Schmitt, Utopian Turtletop Productions | CC BY 4.0 | In preparation |
+| [`paywall-the-business-of-scholarship-e1`](editions/paywall-the-business-of-scholarship-e1/edition.json) | "Paywall: The Business of Scholarship" by Jason Schmitt, Utopian Turtletop Productions | CC BY 4.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/paywall-the-business-of-scholarship-e1) |
 
 An edition is one fixed sound file of one cut of a film. It never changes after release: a
 correction is a new edition (`-e2`), so timings written against an edition stay true.
