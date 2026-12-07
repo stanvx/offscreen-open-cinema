@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "paywall-the-business-of-scholarship-e1",
+  "title": "Paywall: The Business of Scholarship",
+  "releaseYear": 2018,
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "licenceEvidence": [
+    "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered",
+    "https://web.archive.org/web/20190531160853/https://paywallthemovie.com/"
+  ],
+  "attribution": "\"Paywall: The Business of Scholarship\", produced and directed by Jason Schmitt, Utopian Turtletop Productions (paywallthemovie.com). Music by Jonathan Mann. CC BY 4.0.",
+  "excluded": "The licensor excludes nothing. The film's own closing card reads \"Utopian Turtletop Productions (CC BY 4.0)\"; the producer's archive.org upload of the master carries the same licence, and the film's site said it \"maintains the most open CC BY 4.0 Creative Commons designation\" (that domain no longer belongs to the producer, so the archived copy is linked). The credits name two pieces of other people's material: a photograph by Andrew Smith, which is picture only and not in this edition, and an excerpt of WUNC's \"The State of Things\" with host Frank Stasio, \"excerpted with permission from North Carolina Public Radio\", which is in the soundtrack exactly as the producer released it.",
+  "source": {
+    "url": "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered",
+    "file": "Paywall The Business of Scholarship Final Movie Mastered.mp4"
+  },
+  "changes": "Sound only: the film's stereo AAC soundtrack copied bit for bit from the producer's master file into an audio file. The picture is left out. Nothing is added to the sound and nothing is cut from it.",
+  "audio": {
+    "file": "paywall-the-business-of-scholarship-e1.m4a",
+    "bytes": 154978059,
+    "sha256": "e15565bfcd420e6e58a2cb5640a2aa19694f6d30d1c5498ff13e06d8ba96466e",
+    "durationMs": 3888085,
+    "codec": "aac",
+    "channels": 2,
+    "madeWith": "ffmpeg 9.0.2: -map 0:a:0 -vn -c:a copy -movflags +faststart -map_metadata -1 from the producer's master"
+  }
+}

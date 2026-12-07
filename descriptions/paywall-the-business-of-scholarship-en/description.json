@@ -1,0 +1,885 @@
+{
+  "schemaVersion": 1,
+  "id": "paywall-the-business-of-scholarship-en",
+  "title": "Paywall: The Business of Scholarship",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Description of \"Paywall: The Business of Scholarship\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "coverage": "full",
+  "method": "Drafted with AI tools by the Offscreen project from a transcript, a voice-activity pass over the soundtrack and frames read every 4 seconds; name captions, documents and the English subtitles are quoted as shown. Not reviewed by a trained audio describer. Speech in this film is nearly continuous, so each description starts in a pause in the speech, and most run on over it.",
+  "film": {
+    "licence": "CC-BY-4.0",
+    "licenceEvidence": [
+      "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered",
+      "https://web.archive.org/web/20190531160853/https://paywallthemovie.com/"
+    ],
+    "attribution": "\"Paywall: The Business of Scholarship\", produced and directed by Jason Schmitt, Utopian Turtletop Productions (paywallthemovie.com). CC BY 4.0."
+  },
+  "timedTo": "https://archive.org/download/PaywallTheBusinessOfScholarshipFinalMovieMastered/Paywall%20The%20Business%20of%20Scholarship%20Final%20Movie%20Mastered.mp4",
+  "cues": [
+    {
+      "id": "a-chrome-car-grille",
+      "startMs": 300,
+      "tier": "light",
+      "text": "A chrome car grille glows through grey smoke."
+    },
+    {
+      "id": "handwritten-equations-drift-across",
+      "startMs": 39400,
+      "tier": "light",
+      "text": "Handwritten equations drift across a white page. Then the title: Paywall, The Business of Scholarship."
+    },
+    {
+      "id": "aria-chernik-duke-university",
+      "startMs": 56900,
+      "tier": "standard",
+      "text": "Aria Chernik, Duke University."
+    },
+    {
+      "id": "a-tall-stack-of",
+      "startMs": 77640,
+      "tier": "standard",
+      "text": "A tall stack of journals. Each spine reads Elsevier."
+    },
+    {
+      "id": "forbes-december-1995",
+      "startMs": 91780,
+      "tier": "standard",
+      "text": "Forbes, December 1995."
+    },
+    {
+      "id": "jason-steinhauer-page-center",
+      "startMs": 108000,
+      "tier": "standard",
+      "text": "Jason Steinhauer, Page Center."
+    },
+    {
+      "id": "a-mock-journal-page",
+      "startMs": 126100,
+      "tier": "light",
+      "text": "A mock journal page offers this film for 39 dollars 95."
+    },
+    {
+      "id": "karla-cosgriff-electrochemical-society",
+      "startMs": 140000,
+      "tier": "standard",
+      "text": "Karla Cosgriff, Electrochemical Society."
+    },
+    {
+      "id": "a-bar-chart-elsevier",
+      "startMs": 157000,
+      "tier": "light",
+      "text": "A bar chart: Elsevier's margin towers over Walmart's."
+    },
+    {
+      "id": "kamran-naim",
+      "startMs": 176000,
+      "tier": "standard",
+      "text": "Kamran Naim."
+    },
+    {
+      "id": "nathan-hall-mcgill",
+      "startMs": 191300,
+      "tier": "standard",
+      "text": "Nathan Hall, McGill."
+    },
+    {
+      "id": "john-adler-stanford",
+      "startMs": 225500,
+      "tier": "standard",
+      "text": "John Adler, Stanford."
+    },
+    {
+      "id": "he-sits-by-a",
+      "startMs": 240000,
+      "tier": "standard",
+      "text": "He sits by a grand piano."
+    },
+    {
+      "id": "richard-price-academia-edu",
+      "startMs": 268230,
+      "tier": "standard",
+      "text": "Richard Price, Academia.edu."
+    },
+    {
+      "id": "stuart-shieber-harvard",
+      "startMs": 318050,
+      "tier": "standard",
+      "text": "Stuart Shieber, Harvard."
+    },
+    {
+      "id": "heather-joseph-sparc",
+      "startMs": 356640,
+      "tier": "standard",
+      "text": "Heather Joseph, SPARC."
+    },
+    {
+      "id": "istvan-rev-budapest",
+      "startMs": 400000,
+      "tier": "standard",
+      "text": "István Rév, Budapest."
+    },
+    {
+      "id": "peter-suber-harvard",
+      "startMs": 436770,
+      "tier": "standard",
+      "text": "Peter Suber, Harvard."
+    },
+    {
+      "id": "tv-news-clips",
+      "startMs": 448700,
+      "tier": "light",
+      "text": "TV news clips."
+    },
+    {
+      "id": "martin-kalfatovic-smithsonian",
+      "startMs": 464000,
+      "tier": "standard",
+      "text": "Martin Kalfatovic, Smithsonian."
+    },
+    {
+      "id": "a-chart-elsevier-s",
+      "startMs": 480000,
+      "tier": "light",
+      "text": "A chart: Elsevier's profits climb."
+    },
+    {
+      "id": "a-laptop-with-a",
+      "startMs": 502050,
+      "tier": "standard",
+      "text": "A laptop with a Sci-Hub sticker."
+    },
+    {
+      "id": "lars-bjornshauge-doaj",
+      "startMs": 521100,
+      "tier": "standard",
+      "text": "Lars Bjørnshauge, DOAJ."
+    },
+    {
+      "id": "at-a-ford-dealership",
+      "startMs": 559000,
+      "tier": "light",
+      "text": "At a Ford dealership, two men sit in a blue car."
+    },
+    {
+      "id": "dwight-parker-car-salesman",
+      "startMs": 609300,
+      "tier": "standard",
+      "text": "Dwight Parker, car salesman."
+    },
+    {
+      "id": "they-stand-on-the",
+      "startMs": 615600,
+      "tier": "standard",
+      "text": "They stand on the lot among red trucks."
+    },
+    {
+      "id": "tom-callaway-red-hat",
+      "startMs": 642600,
+      "tier": "standard",
+      "text": "Tom Callaway, Red Hat."
+    },
+    {
+      "id": "cable-green-creative-commons",
+      "startMs": 673890,
+      "tier": "standard",
+      "text": "Cable Green, Creative Commons."
+    },
+    {
+      "id": "jake-orlowitz-wikipedia-library",
+      "startMs": 712000,
+      "tier": "standard",
+      "text": "Jake Orlowitz, Wikipedia Library."
+    },
+    {
+      "id": "roshan-kumar-karn-doctor",
+      "startMs": 746150,
+      "tier": "standard",
+      "text": "Roshan Kumar Karn, doctor, Nepal."
+    },
+    {
+      "id": "jomo-kenyatta-memorial-library",
+      "startMs": 756000,
+      "tier": "standard",
+      "text": "Jomo Kenyatta Memorial Library."
+    },
+    {
+      "id": "arturo-sanchez-pineda-cern",
+      "startMs": 790560,
+      "tier": "standard",
+      "text": "Arturo Sanchez Pineda, CERN."
+    },
+    {
+      "id": "amy-brand-mit-press",
+      "startMs": 811000,
+      "tier": "standard",
+      "text": "Amy Brand, MIT Press."
+    },
+    {
+      "id": "mark-hahnel-figshare",
+      "startMs": 830280,
+      "tier": "standard",
+      "text": "Mark Hahnel, Figshare."
+    },
+    {
+      "id": "rick-anderson-university-of",
+      "startMs": 854800,
+      "tier": "standard",
+      "text": "Rick Anderson, University of Utah."
+    },
+    {
+      "id": "john-wilbanks-sage-bionetworks",
+      "startMs": 912200,
+      "tier": "standard",
+      "text": "John Wilbanks, Sage Bionetworks."
+    },
+    {
+      "id": "jeff-spies-center-for",
+      "startMs": 971490,
+      "tier": "standard",
+      "text": "Jeff Spies, Center for Open Science."
+    },
+    {
+      "id": "vitek-tracz-biomed-central",
+      "startMs": 1001060,
+      "tier": "standard",
+      "text": "Vitek Tracz, BioMed Central."
+    },
+    {
+      "id": "brian-nosek-center-for",
+      "startMs": 1020900,
+      "tier": "standard",
+      "text": "Brian Nosek, Center for Open Science."
+    },
+    {
+      "id": "scott-plutchak-alabama",
+      "startMs": 1073890,
+      "tier": "standard",
+      "text": "Scott Plutchak, Alabama."
+    },
+    {
+      "id": "rachel-burley-springer-nature",
+      "startMs": 1141090,
+      "tier": "standard",
+      "text": "Rachel Burley, Springer Nature."
+    },
+    {
+      "id": "john-adler",
+      "startMs": 1174920,
+      "tier": "standard",
+      "text": "John Adler."
+    },
+    {
+      "id": "brian-nosek",
+      "startMs": 1225760,
+      "tier": "standard",
+      "text": "Brian Nosek."
+    },
+    {
+      "id": "union-flags-over-a",
+      "startMs": 1252000,
+      "tier": "light",
+      "text": "Union flags over a stone building. Carved in marble: The Royal Society."
+    },
+    {
+      "id": "a-stained-glass-crest",
+      "startMs": 1262000,
+      "tier": "standard",
+      "text": "A stained-glass crest: 1660."
+    },
+    {
+      "id": "he-gestures-to-a",
+      "startMs": 1272000,
+      "tier": "light",
+      "text": "He gestures to a gold-framed portrait."
+    },
+    {
+      "id": "hands-open-a-yellowed",
+      "startMs": 1280480,
+      "tier": "standard",
+      "text": "Hands open a yellowed volume."
+    },
+    {
+      "id": "a-nature-web-page",
+      "startMs": 1324000,
+      "tier": "light",
+      "text": "A Nature web page: arXiv hits 1 million articles."
+    },
+    {
+      "id": "paul-ginsparg-cornell",
+      "startMs": 1338280,
+      "tier": "standard",
+      "text": "Paul Ginsparg, Cornell."
+    },
+    {
+      "id": "a-graph-of-arxiv",
+      "startMs": 1357220,
+      "tier": "light",
+      "text": "A graph of arXiv submissions climbs."
+    },
+    {
+      "id": "john-adler-2",
+      "startMs": 1376960,
+      "tier": "standard",
+      "text": "John Adler."
+    },
+    {
+      "id": "a-map-of-new",
+      "startMs": 1392960,
+      "tier": "standard",
+      "text": "A map of New England; a red figure on Boston."
+    },
+    {
+      "id": "ahmed-ogunlaja-doctor-nigeria",
+      "startMs": 1408100,
+      "tier": "standard",
+      "text": "Ahmed Ogunlaja, doctor, Nigeria."
+    },
+    {
+      "id": "a-man-holds-open",
+      "startMs": 1430690,
+      "tier": "standard",
+      "text": "A man holds open an old Philosophical Transactions."
+    },
+    {
+      "id": "leslie-chan-toronto",
+      "startMs": 1532260,
+      "tier": "standard",
+      "text": "Leslie Chan, Toronto."
+    },
+    {
+      "id": "sara-rouhi-altmetric",
+      "startMs": 1573700,
+      "tier": "standard",
+      "text": "Sara Rouhi, Altmetric."
+    },
+    {
+      "id": "lars-bjornshauge",
+      "startMs": 1602660,
+      "tier": "standard",
+      "text": "Lars Bjørnshauge."
+    },
+    {
+      "id": "karla-cosgriff",
+      "startMs": 1625090,
+      "tier": "standard",
+      "text": "Karla Cosgriff."
+    },
+    {
+      "id": "andy-nobes-inasp",
+      "startMs": 1630000,
+      "tier": "standard",
+      "text": "Andy Nobes, INASP."
+    },
+    {
+      "id": "helena-asamoah-hassan-african",
+      "startMs": 1679880,
+      "tier": "standard",
+      "text": "Helena Asamoah-Hassan, African Library Association."
+    },
+    {
+      "id": "kim-barrett-uc-san",
+      "startMs": 1702050,
+      "tier": "standard",
+      "text": "Kim Barrett, UC San Diego."
+    },
+    {
+      "id": "david-evans-science-teachers",
+      "startMs": 1728320,
+      "tier": "standard",
+      "text": "David Evans, Science Teachers Association."
+    },
+    {
+      "id": "vitek-tracz",
+      "startMs": 1739910,
+      "tier": "standard",
+      "text": "Vitek Tracz."
+    },
+    {
+      "id": "catriona-maccallum-hindawi",
+      "startMs": 1796900,
+      "tier": "standard",
+      "text": "Catriona MacCallum, Hindawi."
+    },
+    {
+      "id": "david-prosser-research-libraries",
+      "startMs": 1832000,
+      "tier": "standard",
+      "text": "David Prosser, Research Libraries UK."
+    },
+    {
+      "id": "stuart-taylor",
+      "startMs": 1860000,
+      "tier": "standard",
+      "text": "Stuart Taylor."
+    },
+    {
+      "id": "paul-peters-hindawi",
+      "startMs": 1884000,
+      "tier": "standard",
+      "text": "Paul Peters, Hindawi."
+    },
+    {
+      "id": "louise-page-plos",
+      "startMs": 1955040,
+      "tier": "standard",
+      "text": "Louise Page, PLOS."
+    },
+    {
+      "id": "michael-carroll-law-professor",
+      "startMs": 1968900,
+      "tier": "standard",
+      "text": "Michael Carroll, law professor. His T-shirt bears a CC logo."
+    },
+    {
+      "id": "richard-wilder-gates-foundation",
+      "startMs": 2002560,
+      "tier": "standard",
+      "text": "Richard Wilder, Gates Foundation."
+    },
+    {
+      "id": "helena-asamoah-hassan-laughs",
+      "startMs": 2055700,
+      "tier": "standard",
+      "text": "Helena Asamoah-Hassan laughs."
+    },
+    {
+      "id": "will-schweitzer-science",
+      "startMs": 2079040,
+      "tier": "standard",
+      "text": "Will Schweitzer, Science."
+    },
+    {
+      "id": "susan-haigh-canadian-research",
+      "startMs": 2089640,
+      "tier": "standard",
+      "text": "Susan Haigh, Canadian research libraries."
+    },
+    {
+      "id": "mostafa-azad-kamal-bangladesh",
+      "startMs": 2133000,
+      "tier": "standard",
+      "text": "Mostafa Azad Kamal, Bangladesh."
+    },
+    {
+      "id": "stuart-lawson-birkbeck",
+      "startMs": 2147940,
+      "tier": "standard",
+      "text": "Stuart Lawson, Birkbeck."
+    },
+    {
+      "id": "alison-mudditt-plos",
+      "startMs": 2182950,
+      "tier": "standard",
+      "text": "Alison Mudditt, PLOS."
+    },
+    {
+      "id": "headlines-pile-up-scientists",
+      "startMs": 2190000,
+      "tier": "light",
+      "text": "Headlines pile up: Scientists boycott Elsevier."
+    },
+    {
+      "id": "heather-joseph",
+      "startMs": 2222240,
+      "tier": "standard",
+      "text": "Heather Joseph."
+    },
+    {
+      "id": "a-headline-academia-edu",
+      "startMs": 2353920,
+      "tier": "light",
+      "text": "A headline: Academia.edu slammed with takedown notices from Elsevier."
+    },
+    {
+      "id": "a-court-opinion-elsevier",
+      "startMs": 2364070,
+      "tier": "light",
+      "text": "A court opinion: Elsevier against Sci-Hub."
+    },
+    {
+      "id": "sam-gershman-harvard",
+      "startMs": 2368870,
+      "tier": "standard",
+      "text": "Sam Gershman, Harvard."
+    },
+    {
+      "id": "a-takedown-notice-for",
+      "startMs": 2377830,
+      "tier": "light",
+      "text": "A takedown notice for his own paper. Rights holder: Reed Elsevier."
+    },
+    {
+      "id": "the-uk-freedom-of",
+      "startMs": 2453800,
+      "tier": "light",
+      "text": "The UK Freedom of Information Act."
+    },
+    {
+      "id": "uk-income-2016-elsevier",
+      "startMs": 2461000,
+      "tier": "light",
+      "text": "UK income, 2016: Elsevier, 42 million pounds."
+    },
+    {
+      "id": "nick-shockey-sparc",
+      "startMs": 2525350,
+      "tier": "standard",
+      "text": "Nick Shockey, SPARC."
+    },
+    {
+      "id": "michelle-young-clarkson-university",
+      "startMs": 2541830,
+      "tier": "standard",
+      "text": "Michelle Young, Clarkson University."
+    },
+    {
+      "id": "a-grand-library-hall",
+      "startMs": 2581220,
+      "tier": "standard",
+      "text": "A grand library hall with a balcony."
+    },
+    {
+      "id": "lisa-browar-linda-hall",
+      "startMs": 2604000,
+      "tier": "standard",
+      "text": "Lisa Browar, Linda Hall Library."
+    },
+    {
+      "id": "hands-lay-down-elsevier",
+      "startMs": 2637920,
+      "tier": "light",
+      "text": "Hands lay down Elsevier journals."
+    },
+    {
+      "id": "heather-joseph-2",
+      "startMs": 2643200,
+      "tier": "standard",
+      "text": "Heather Joseph."
+    },
+    {
+      "id": "nick-shockey",
+      "startMs": 2665000,
+      "tier": "standard",
+      "text": "Nick Shockey."
+    },
+    {
+      "id": "charles-watkinson-michigan-press",
+      "startMs": 2711200,
+      "tier": "standard",
+      "text": "Charles Watkinson, Michigan Press."
+    },
+    {
+      "id": "the-filmmaker-s-email",
+      "startMs": 2736500,
+      "tier": "light",
+      "text": "The filmmaker's email. Highlighted: Each school has a separate license with Elsevier."
+    },
+    {
+      "id": "laura-mullen-rutgers",
+      "startMs": 2753800,
+      "tier": "standard",
+      "text": "Laura Mullen, Rutgers."
+    },
+    {
+      "id": "john-wilbanks",
+      "startMs": 2842950,
+      "tier": "standard",
+      "text": "John Wilbanks."
+    },
+    {
+      "id": "karla-cosgriff-2",
+      "startMs": 2855560,
+      "tier": "standard",
+      "text": "Karla Cosgriff."
+    },
+    {
+      "id": "vincent-lariviere-montreal",
+      "startMs": 2878000,
+      "tier": "standard",
+      "text": "Vincent Larivière, Montréal."
+    },
+    {
+      "id": "a-headline-lingua-s",
+      "startMs": 2886000,
+      "tier": "light",
+      "text": "A headline: Lingua's editors resign."
+    },
+    {
+      "id": "johan-rooryck-glossa",
+      "startMs": 2928000,
+      "tier": "standard",
+      "text": "Johan Rooryck, Glossa."
+    },
+    {
+      "id": "lingua-s-page-at",
+      "startMs": 2946000,
+      "tier": "light",
+      "text": "Lingua's page at Elsevier. Then Glossa's."
+    },
+    {
+      "id": "two-years-of-glossa",
+      "startMs": 3004000,
+      "tier": "light",
+      "text": "Two years of Glossa: 200 articles."
+    },
+    {
+      "id": "in-narrow-metal-stacks",
+      "startMs": 3030900,
+      "tier": "standard",
+      "text": "In narrow metal stacks, a yellow lift rises."
+    },
+    {
+      "id": "john-wilbanks-2",
+      "startMs": 3050210,
+      "tier": "standard",
+      "text": "John Wilbanks."
+    },
+    {
+      "id": "elsevier-s-text-mining",
+      "startMs": 3073670,
+      "tier": "light",
+      "text": "Elsevier's Text Mining page."
+    },
+    {
+      "id": "heather-joseph-3",
+      "startMs": 3095940,
+      "tier": "standard",
+      "text": "Heather Joseph."
+    },
+    {
+      "id": "ryan-merkley-creative-commons",
+      "startMs": 3122790,
+      "tier": "standard",
+      "text": "Ryan Merkley, Creative Commons."
+    },
+    {
+      "id": "a-gates-foundation-grants",
+      "startMs": 3191680,
+      "tier": "light",
+      "text": "A Gates Foundation grants list: universities."
+    },
+    {
+      "id": "nilam-ashra-mcgrath-leeds",
+      "startMs": 3215720,
+      "tier": "standard",
+      "text": "Nilam Ashra-McGrath, Leeds."
+    },
+    {
+      "id": "the-sci-hub-website",
+      "startMs": 3248100,
+      "tier": "light",
+      "text": "The Sci-Hub website: a black crow."
+    },
+    {
+      "id": "chris-bourg-mit",
+      "startMs": 3258820,
+      "tier": "standard",
+      "text": "Chris Bourg, MIT."
+    },
+    {
+      "id": "subtitled-hello-my-name",
+      "startMs": 3301200,
+      "tier": "light",
+      "text": "Subtitled: Hello, my name is Alexandra Elbakyan, and I am the creator of the Sci-Hub project."
+    },
+    {
+      "id": "i-believe-that-such",
+      "startMs": 3309000,
+      "tier": "light",
+      "text": "I believe that such expressions as a poke in the side, or a symptom of something that has gone wrong,"
+    },
+    {
+      "id": "they-diminish-the-significance",
+      "startMs": 3318200,
+      "tier": "light",
+      "text": "they diminish the significance of Sci-Hub."
+    },
+    {
+      "id": "before-sci-hub-most",
+      "startMs": 3322200,
+      "tier": "light",
+      "text": "Before Sci-Hub, most scientific publications, tens of millions, were locked down."
+    },
+    {
+      "id": "sci-hub-provided-access",
+      "startMs": 3330200,
+      "tier": "light",
+      "text": "Sci-Hub provided access to this tremendous mass of knowledge, it made it open."
+    },
+    {
+      "id": "and-sci-hub-became",
+      "startMs": 3338200,
+      "tier": "light",
+      "text": "And Sci-Hub became the first project to provide public and mass access to primary scientific sources."
+    },
+    {
+      "id": "nathan-hall",
+      "startMs": 3346150,
+      "tier": "standard",
+      "text": "Nathan Hall."
+    },
+    {
+      "id": "sci-hub-s-page",
+      "startMs": 3364000,
+      "tier": "standard",
+      "text": "Sci-Hub's page: knowledge to all."
+    },
+    {
+      "id": "elbakyan-in-2017-there",
+      "startMs": 3401200,
+      "tier": "light",
+      "text": "Elbakyan: In 2017, there were around 150 million downloads."
+    },
+    {
+      "id": "china-led-with-25",
+      "startMs": 3406600,
+      "tier": "light",
+      "text": "China led with 25 million."
+    },
+    {
+      "id": "and-the-next-was",
+      "startMs": 3410200,
+      "tier": "light",
+      "text": "And the next was India with 13 million."
+    },
+    {
+      "id": "usa-brazil-iran-france",
+      "startMs": 3416200,
+      "tier": "light",
+      "text": "USA, Brazil, Iran, France, they each have from 4 to 10 million downloads."
+    },
+    {
+      "id": "amy-buckland-guelph",
+      "startMs": 3426000,
+      "tier": "standard",
+      "text": "Amy Buckland, Guelph."
+    },
+    {
+      "id": "kim-barrett",
+      "startMs": 3448130,
+      "tier": "standard",
+      "text": "Kim Barrett."
+    },
+    {
+      "id": "a-world-map-of",
+      "startMs": 3464390,
+      "tier": "light",
+      "text": "A world map of Sci-Hub downloads."
+    },
+    {
+      "id": "elbakyan-some-people-define",
+      "startMs": 3484200,
+      "tier": "light",
+      "text": "Elbakyan: Some people define their complaints as Sci-Hub breaking the law."
+    },
+    {
+      "id": "they-are-not-concerned",
+      "startMs": 3491000,
+      "tier": "light",
+      "text": "They are not concerned with someone stealing from the scientific publishers, but with the formal breaking of the law."
+    },
+    {
+      "id": "one-should-not-be",
+      "startMs": 3500200,
+      "tier": "light",
+      "text": "One should not be breaking the law in general, even if the law is absurd."
+    },
+    {
+      "id": "john-wilbanks-3",
+      "startMs": 3511430,
+      "tier": "standard",
+      "text": "John Wilbanks."
+    },
+    {
+      "id": "ryan-merkley",
+      "startMs": 3596840,
+      "tier": "standard",
+      "text": "Ryan Merkley."
+    },
+    {
+      "id": "elbakyan-laughing-elsevier-was",
+      "startMs": 3626200,
+      "tier": "light",
+      "text": "Elbakyan, laughing: Elsevier was always the most popular publisher on Sci-Hub."
+    },
+    {
+      "id": "most-of-the-articles",
+      "startMs": 3633200,
+      "tier": "light",
+      "text": "Most of the articles downloaded were from Elsevier's site, Science Direct."
+    },
+    {
+      "id": "regarding-the-company-i",
+      "startMs": 3641200,
+      "tier": "light",
+      "text": "Regarding the company, I like their slogan, Making Uncommon Knowledge Common."
+    },
+    {
+      "id": "but-elsevier-has-not",
+      "startMs": 3650600,
+      "tier": "light",
+      "text": "But Elsevier has not mastered this job well. Sci-Hub is helping them fulfill their mission."
+    },
+    {
+      "id": "tom-callaway",
+      "startMs": 3660610,
+      "tier": "standard",
+      "text": "Tom Callaway."
+    },
+    {
+      "id": "white-text-on-black",
+      "startMs": 3690700,
+      "tier": "light",
+      "text": "White text on black: After multiple attempts, Elsevier declined to be part of this film."
+    },
+    {
+      "id": "shopping-carts-of-elsevier",
+      "startMs": 3700520,
+      "tier": "light",
+      "text": "Shopping carts of Elsevier articles. Sticky notes tally each one's earning potential."
+    },
+    {
+      "id": "the-last-note-5",
+      "startMs": 3725500,
+      "tier": "light",
+      "text": "The last note: 5.6 million dollars."
+    },
+    {
+      "id": "the-title-again-paywall",
+      "startMs": 3736600,
+      "tier": "light",
+      "text": "The title again: Paywall."
+    },
+    {
+      "id": "credits-roll-produced-and",
+      "startMs": 3744800,
+      "tier": "standard",
+      "text": "Credits roll. Produced and directed by Jason Schmitt."
+    },
+    {
+      "id": "music-by-jonathan-mann",
+      "startMs": 3773500,
+      "tier": "standard",
+      "text": "Music by Jonathan Mann. Voice talent, Gibb Good. Footage of a Kenyan library provided by EIFL."
+    },
+    {
+      "id": "a-long-cast-list",
+      "startMs": 3790980,
+      "tier": "standard",
+      "text": "A long cast list follows."
+    },
+    {
+      "id": "wunc-s-the-state",
+      "startMs": 3852800,
+      "tier": "standard",
+      "text": "WUNC's The State of Things with host Frank Stasio, excerpted with permission from North Carolina Public Radio."
+    },
+    {
+      "id": "the-last-card-utopian",
+      "startMs": 3861000,
+      "tier": "light",
+      "text": "The last card: Utopian Turtletop Productions, Creative Commons Attribution, CC BY 4.0."
+    }
+  ]
+}
