@@ -28,11 +28,12 @@ published.
 
 | Script | Film | Script licence | Covers |
 | --- | --- | --- | --- |
-| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: three moments |
+| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 71 descriptions |
+| [`sintel-en`](descriptions/sintel-en/description.json) | "Sintel", © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 114 descriptions |
 | [`sintel-trailer-en`](descriptions/sintel-trailer-en/description.json) | The "Sintel" trailer, © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | A sample: four moments |
 | [`paywall-the-business-of-scholarship-en`](descriptions/paywall-the-business-of-scholarship-en/description.json) | "Paywall: The Business of Scholarship", Jason Schmitt, Utopian Turtletop Productions, CC BY 4.0 | CC BY 4.0 | The whole film: 144 descriptions |
 
-Most are samples; `coverage` says which describe the whole film. Each is timed to the rights
+`coverage` says which describe the whole film and which are samples. Each is timed to the rights
 holder's own file, named in its `timedTo`.
 
 ## Layout
