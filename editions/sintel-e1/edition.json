@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "sintel-e1",
+  "title": "Sintel",
+  "releaseYear": 2010,
+  "language": "en",
+  "licence": "CC-BY-3.0",
+  "licenceEvidence": [
+    "https://durian.blender.org/sharing/"
+  ],
+  "attribution": "© copyright Blender Foundation | durian.blender.org",
+  "excluded": "The licensor excludes all logos on its site (including the Blender, Durian and Creative Commons logos), associated trademarks, and material that is clearly not from the Durian project. This edition is sound only and carries none of them.",
+  "source": {
+    "url": "https://download.blender.org/durian/movies/",
+    "file": "Sintel.2010.1080p.mkv"
+  },
+  "changes": "Sound only: the film's 5.1 AC-3 soundtrack from Blender's 1080p release, downmixed to stereo with the stream's own Dolby downmix coefficients (which leave out the low-frequency effects channel) and encoded as AAC at 256 kb/s. The picture and subtitles are left out. Nothing is added to the sound, and the timing is unchanged: it lines up with the source to the sample."
+}
