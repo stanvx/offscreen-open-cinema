@@ -4,9 +4,9 @@
   "title": "Tears of Steel",
   "language": "en",
   "licence": "CC-BY-4.0",
-  "attribution": "Description of \"Tears of Steel\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
-  "coverage": "sample",
-  "method": "Drafted with AI tools from frames of the film by the Offscreen project. Not reviewed by a trained audio describer.",
+  "attribution": "Description of Tears of Steel by the Offscreen project. CC BY 4.0. Film (CC) Blender Foundation | mango.blender.org",
+  "coverage": "full",
+  "method": "Drafted by AI tools from the film's frames and soundtrack, edited and audited by AI tools. Not reviewed by a trained audio describer.",
   "film": {
     "licence": "CC-BY-3.0",
     "licenceEvidence": [
@@ -17,23 +17,433 @@
   "timedTo": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
   "cues": [
     {
-      "id": "title-card",
-      "startMs": 65500,
-      "tier": "light",
-      "text": "The title appears: Tears of Steel."
-    },
-    {
-      "id": "city-airship",
-      "startMs": 70000,
+      "id": "credit-blender",
+      "startMs": 1700,
       "tier": "standard",
-      "text": "An airship drifts past a spire above a fog-bound city."
+      "text": "Blender Foundation presents."
     },
     {
-      "id": "tower-sniper",
-      "startMs": 98400,
+      "id": "rocket-liftoff",
+      "startMs": 12600,
+      "tier": "light",
+      "text": "A rocket's engines fire."
+    },
+    {
+      "id": "bridge-in-a-moment",
+      "startMs": 16400,
+      "tier": "light",
+      "text": "In a moment, on a canal bridge, a young man and a young woman with a robot hand."
+    },
+    {
+      "id": "bridge-pair-look",
+      "startMs": 26850,
       "tier": "extended",
       "pausesFilm": true,
-      "text": "On a tower balcony, an old man sleeps under a newspaper while a soldier aims a rifle past him."
+      "text": "On the bridge, he is slim and dark-haired, in a leather jacket. She has an auburn ponytail; her right forearm is grey metal."
+    },
+    {
+      "id": "caption-forty-years",
+      "startMs": 45160,
+      "tier": "light",
+      "text": "Caption: Forty years later. Holograms replay the quarrel."
+    },
+    {
+      "id": "hideout-technicians",
+      "startMs": 53900,
+      "tier": "standard",
+      "text": "Technicians work at glowing screens."
+    },
+    {
+      "id": "brain-on-plate",
+      "startMs": 56750,
+      "tier": "light",
+      "text": "A wired-up human brain on a plate."
+    },
+    {
+      "id": "eyepiece-man-brain",
+      "startMs": 62550,
+      "tier": "light",
+      "text": "A heavy man with an eyepiece studies it."
+    },
+    {
+      "id": "title-tears-of-steel",
+      "startMs": 66800,
+      "tier": "light",
+      "text": "Title: Tears of Steel."
+    },
+    {
+      "id": "smoking-city",
+      "startMs": 70300,
+      "tier": "light",
+      "text": "Black smoke rises over the rooftops of a ruined old city."
+    },
+    {
+      "id": "headline-killer-robots",
+      "startMs": 79400,
+      "tier": "light",
+      "text": "Headline: Roboticist creates killer robots."
+    },
+    {
+      "id": "sniper-bell-tower",
+      "startMs": 82950,
+      "tier": "light",
+      "text": "In a bell tower, a young man in a quilted jacket aims a scoped rifle."
+    },
+    {
+      "id": "airship-in-scope",
+      "startMs": 88350,
+      "tier": "light",
+      "text": "Through the scope, a hulking armoured airship drifts over the rooftops."
+    },
+    {
+      "id": "airship-turns",
+      "startMs": 95600,
+      "tier": "standard",
+      "text": "Lights blaze on along the airship."
+    },
+    {
+      "id": "white-haired-man-bedroll",
+      "startMs": 99500,
+      "tier": "light",
+      "text": "Behind him, a white-haired man with a grey beard sleeps on a bedroll."
+    },
+    {
+      "id": "airship-banks-away",
+      "startMs": 112000,
+      "tier": "standard",
+      "text": "The airship banks and sinks behind the roofs."
+    },
+    {
+      "id": "white-haired-man-wakes",
+      "startMs": 118900,
+      "tier": "light",
+      "text": "The white-haired man wakes."
+    },
+    {
+      "id": "white-haired-man-rope",
+      "startMs": 126600,
+      "tier": "standard",
+      "text": "He rises stiffly by a hanging rope, rubbing his shoulder."
+    },
+    {
+      "id": "rope-swing",
+      "startMs": 143600,
+      "tier": "light",
+      "text": "The white-haired man grabs the rope and drops out of sight."
+    },
+    {
+      "id": "mango-juice-tower",
+      "startMs": 147600,
+      "tier": "standard",
+      "text": "Alone, the young man in the quilted jacket sips mango juice and grimaces."
+    },
+    {
+      "id": "church-rope-slide",
+      "startMs": 153600,
+      "tier": "light",
+      "text": "In a vast ruined church, the white-haired man slides down the rope."
+    },
+    {
+      "id": "lamp-lit-room-doorway",
+      "startMs": 172700,
+      "tier": "light",
+      "text": "In a warm, lamp-lit room, the white-haired man steps into a doorway."
+    },
+    {
+      "id": "olive-jacket-woman-beside",
+      "startMs": 177500,
+      "tier": "light",
+      "text": "A young woman in an olive jacket stands beside him."
+    },
+    {
+      "id": "room-open-to-street",
+      "startMs": 186000,
+      "tier": "standard",
+      "text": "The room has no front wall. Beyond, a giant shape looms."
+    },
+    {
+      "id": "eyepiece-man-joins",
+      "startMs": 194740,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "The heavy man with the eyepiece stands with an arm round the white-haired man."
+    },
+    {
+      "id": "light-dome-canal-street",
+      "startMs": 217900,
+      "tier": "light",
+      "text": "The light clears: the giant robot stands on a sunlit bridge."
+    },
+    {
+      "id": "white-haired-man-unmoved",
+      "startMs": 226200,
+      "tier": "standard",
+      "text": "The white-haired man stares ahead, unmoved."
+    },
+    {
+      "id": "three-face-robot",
+      "startMs": 234750,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "The three stand in the street before the giant robot, which towers over them."
+    },
+    {
+      "id": "old-thom-steered-forward",
+      "startMs": 251800,
+      "tier": "light",
+      "text": "The heavy man with the eyepiece steers Old Thom, the white-haired man, forward."
+    },
+    {
+      "id": "old-thom-stripes",
+      "startMs": 257100,
+      "tier": "light",
+      "text": "Old Thom breaks into orange stripes."
+    },
+    {
+      "id": "stripes-form-figure",
+      "startMs": 259600,
+      "tier": "light",
+      "text": "On the canal bridge, flickering stripes form a figure."
+    },
+    {
+      "id": "figure-firms-into-thom",
+      "startMs": 263600,
+      "tier": "light",
+      "text": "It firms into Thom, the young man in the leather jacket, glitching as he walks."
+    },
+    {
+      "id": "robot-crouched-beside-thom",
+      "startMs": 284000,
+      "tier": "light",
+      "text": "Thom stands on the bridge, facing the giant robot."
+    },
+    {
+      "id": "celia-frowns-pink-words",
+      "startMs": 307500,
+      "tier": "light",
+      "text": "The robot flickers into Celia, the young woman with the robot hand. Pink words float behind Thom."
+    },
+    {
+      "id": "thom-reads-words",
+      "startMs": 322740,
+      "tier": "standard",
+      "text": "Thom reads the words."
+    },
+    {
+      "id": "robot-climbs-in-scope",
+      "startMs": 330200,
+      "tier": "light",
+      "text": "Barley, the young man in the quilted jacket, sights a robot clambering over the rooftops."
+    },
+    {
+      "id": "love-your-robot-hand",
+      "startMs": 350160,
+      "tier": "standard",
+      "text": "Her metal fingers flex. Pink words: Celia, I love your robot hand."
+    },
+    {
+      "id": "metal-fist",
+      "startMs": 363140,
+      "tier": "standard",
+      "text": "A finger lifts."
+    },
+    {
+      "id": "hand-clamps-mouth",
+      "startMs": 368800,
+      "tier": "light",
+      "text": "Celia's wrist unfolds a needle arm."
+    },
+    {
+      "id": "playback-error",
+      "startMs": 375400,
+      "tier": "light",
+      "text": "A curly-haired man in glasses hits playback."
+    },
+    {
+      "id": "needle-arm-cheek",
+      "startMs": 392400,
+      "tier": "light",
+      "text": "Celia grips Thom's jaw, needle at his cheek."
+    },
+    {
+      "id": "eyepiece-man-munches",
+      "startMs": 400800,
+      "tier": "standard",
+      "text": "The heavy man with the eyepiece watches, a snack in his hand."
+    },
+    {
+      "id": "celia-grips-jaw",
+      "startMs": 411220,
+      "tier": "light",
+      "text": "Celia stares, still gripping Thom's jaw."
+    },
+    {
+      "id": "image-shatters",
+      "startMs": 415900,
+      "tier": "light",
+      "text": "Her image shatters into the giant robot."
+    },
+    {
+      "id": "barley-aims-tower",
+      "startMs": 431700,
+      "tier": "light",
+      "text": "In the tower, Barley takes aim."
+    },
+    {
+      "id": "robot-rears-railing",
+      "startMs": 435200,
+      "tier": "light",
+      "text": "A robot rears over the railing; Barley sprawls backward."
+    },
+    {
+      "id": "coverall-machine",
+      "startMs": 445500,
+      "tier": "light",
+      "text": "In a ruined hall, a young man in a white coverall swings up a blocky white machine."
+    },
+    {
+      "id": "coverall-team-crouches",
+      "startMs": 461700,
+      "tier": "light",
+      "text": "Four people in coveralls kneel among crates."
+    },
+    {
+      "id": "robots-charge-hall",
+      "startMs": 469900,
+      "tier": "light",
+      "text": "Huge robots charge through the hall."
+    },
+    {
+      "id": "barley-sprawled",
+      "startMs": 479400,
+      "tier": "standard",
+      "text": "In the tower, Barley scrambles up."
+    },
+    {
+      "id": "robot-far-below-tower",
+      "startMs": 485000,
+      "tier": "standard",
+      "text": "He drops a blinking object into the church."
+    },
+    {
+      "id": "barley-rope-swing",
+      "startMs": 488400,
+      "tier": "light",
+      "text": "Barley swings out on a rope and fires, organ pipes behind."
+    },
+    {
+      "id": "robot-falls-organ",
+      "startMs": 494950,
+      "tier": "standard",
+      "text": "A robot plummets past the organ onto the church floor."
+    },
+    {
+      "id": "barley-climbs-rope",
+      "startMs": 498900,
+      "tier": "standard",
+      "text": "Hand over hand, Barley climbs on up the rope."
+    },
+    {
+      "id": "captain-waves-off",
+      "startMs": 508500,
+      "tier": "light",
+      "text": "The Captain, the heavy man with the eyepiece, waves her off."
+    },
+    {
+      "id": "thom-watches-robot-draw-back",
+      "startMs": 512450,
+      "tier": "light",
+      "text": "The giant's claw opens, freeing Thom."
+    },
+    {
+      "id": "machine-hall-robot",
+      "startMs": 521300,
+      "tier": "standard",
+      "text": "In a vast rusted hall, robots race past pipes, and one pitches into smoke."
+    },
+    {
+      "id": "ring-lights-dark",
+      "startMs": 527600,
+      "tier": "light",
+      "text": "Rings of light go dark."
+    },
+    {
+      "id": "old-thom-faces-head",
+      "startMs": 530000,
+      "tier": "light",
+      "text": "In the hall, Old Thom faces the giant robot's head."
+    },
+    {
+      "id": "curly-man-leaps-up",
+      "startMs": 539520,
+      "tier": "standard",
+      "text": "The curly-haired man in glasses raises a metal hand."
+    },
+    {
+      "id": "old-thom-embraces-head",
+      "startMs": 543700,
+      "tier": "light",
+      "text": "Old Thom wraps his arms around the robot's head and presses his face to it."
+    },
+    {
+      "id": "old-thom-wet-eyes",
+      "startMs": 553300,
+      "tier": "standard",
+      "text": "His eyes are wet."
+    },
+    {
+      "id": "olive-jacket-walks-off",
+      "startMs": 569500,
+      "tier": "standard",
+      "text": "The young woman in the olive jacket fires at a robot in the doorway."
+    },
+    {
+      "id": "old-thom-far-below",
+      "startMs": 575300,
+      "tier": "light",
+      "text": "The giant robot's body towers over Old Thom, who still hugs its lowered head."
+    },
+    {
+      "id": "small-robots-still",
+      "startMs": 582000,
+      "tier": "light",
+      "text": "Around them, smaller robots lurch and tumble."
+    },
+    {
+      "id": "credits-director",
+      "startMs": 589900,
+      "tier": "standard",
+      "text": "Credits over drawings of robot parts. Written and directed by Ian Hubert."
+    },
+    {
+      "id": "credits-other-follow",
+      "startMs": 624500,
+      "tier": "standard",
+      "text": "Audio description written by AI tools and spoken by a synthetic voice."
+    },
+    {
+      "id": "caption-overwrite-complete",
+      "startMs": 698400,
+      "tier": "standard",
+      "text": "Caption: Memory overwrite complete, then: Now what?"
+    },
+    {
+      "id": "robot-heap",
+      "startMs": 710000,
+      "tier": "light",
+      "text": "After the credits, a vast heap of broken robots in low sunlight."
+    },
+    {
+      "id": "barley-on-heap",
+      "startMs": 716000,
+      "tier": "light",
+      "text": "Barley sits alone near the top, a juice carton in his hand."
+    },
+    {
+      "id": "barley-sips-juice",
+      "startMs": 726400,
+      "tier": "standard",
+      "text": "He takes a sip."
     }
   ]
 }

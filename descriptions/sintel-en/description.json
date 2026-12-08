@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "sintel-en",
+  "title": "Sintel",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Description of Sintel by the Offscreen project. CC BY 4.0. Film (c) copyright Blender Foundation | durian.blender.org",
+  "coverage": "full",
+  "method": "Drafted by AI tools from the film's frames and soundtrack, edited and audited by AI tools. Not reviewed by a trained audio describer.",
+  "film": {
+    "licence": "CC-BY-3.0",
+    "licenceEvidence": [
+      "https://durian.blender.org/sharing/"
+    ],
+    "attribution": "© copyright Blender Foundation | durian.blender.org"
+  },
+  "timedTo": "https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv",
+  "cues": [
+    {
+      "id": "opening-credits-mountains",
+      "startMs": 4550,
+      "tier": "standard",
+      "text": "Snowy peaks. Credits: The Blender Foundation presents."
+    },
+    {
+      "id": "credit-durian",
+      "startMs": 9300,
+      "tier": "standard",
+      "text": "The Durian Open Movie Project."
+    },
+    {
+      "id": "credit-institute",
+      "startMs": 13800,
+      "tier": "standard",
+      "text": "A Blender Institute production."
+    },
+    {
+      "id": "credit-film-fund",
+      "startMs": 18300,
+      "tier": "standard",
+      "text": "This film was supported by the Netherlands Film Fund."
+    },
+    {
+      "id": "lone-traveller",
+      "startMs": 25800,
+      "tier": "light",
+      "text": "Far below, a lone traveller trudges across a snowfield."
+    },
+    {
+      "id": "traveller-scarf",
+      "startMs": 31600,
+      "tier": "standard",
+      "text": "Close by, the hooded traveller leans on a sword, face wrapped in a scarf."
+    },
+    {
+      "id": "red-hair-revealed",
+      "startMs": 37100,
+      "tier": "light",
+      "text": "She pulls down her scarf: a young woman with short red hair."
+    },
+    {
+      "id": "ambush-leap",
+      "startMs": 41400,
+      "tier": "light",
+      "text": "A figure leaps at her."
+    },
+    {
+      "id": "knocked-down",
+      "startMs": 47800,
+      "tier": "light",
+      "text": "The bald man with the spear knocks her down, then pins her to a rock."
+    },
+    {
+      "id": "knife-leap",
+      "startMs": 52650,
+      "tier": "light",
+      "text": "He forces a knife at her face, but she springs onto his shoulders."
+    },
+    {
+      "id": "thrown-in-snow",
+      "startMs": 58300,
+      "tier": "light",
+      "text": "He hurls her backward into the snow."
+    },
+    {
+      "id": "crawls-for-spear",
+      "startMs": 62500,
+      "tier": "light",
+      "text": "She crawls for his spear."
+    },
+    {
+      "id": "spear-snatch-snarl",
+      "startMs": 64400,
+      "tier": "standard",
+      "text": "As he lunges, she turns the spear point upward."
+    },
+    {
+      "id": "wrist-released",
+      "startMs": 68300,
+      "tier": "light",
+      "text": "Run through, he slumps beside her and grips her wrist. His hand falls open."
+    },
+    {
+      "id": "lies-in-pain",
+      "startMs": 76200,
+      "tier": "light",
+      "text": "On her back, she grimaces, eyes half shut."
+    },
+    {
+      "id": "glowing-shelter",
+      "startMs": 81700,
+      "tier": "standard",
+      "text": "Across a snowy valley, a domed shelter glows yellow."
+    },
+    {
+      "id": "sword-guard-close",
+      "startMs": 85900,
+      "tier": "standard",
+      "text": "Her gloved hand grips her engraved sword, pulling it from the snow."
+    },
+    {
+      "id": "title-struggle-on",
+      "startMs": 91300,
+      "tier": "light",
+      "text": "Title: Sintel. Far below ice cliffs, she struggles on, dragging her sword."
+    },
+    {
+      "id": "collapses-in-snow",
+      "startMs": 97800,
+      "tier": "light",
+      "text": "She collapses face-down and lies still."
+    },
+    {
+      "id": "old-man-heats-sword",
+      "startMs": 103200,
+      "tier": "light",
+      "text": "A fire glows inside a darkened tent."
+    },
+    {
+      "id": "woman-on-furs",
+      "startMs": 114700,
+      "tier": "standard",
+      "text": "She lies on furs, watching."
+    },
+    {
+      "id": "old-man-tent-look",
+      "startMs": 125800,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "A round tent, its roof poles hung with bundles. She sits holding a clay bowl. Across the fire, an old man with a grey beard: red paint across his eyes, metal pins through his cheeks, a feathered headband, a dark red robe."
+    },
+    {
+      "id": "woman-bows-head",
+      "startMs": 145900,
+      "tier": "standard",
+      "text": "She bows her head."
+    },
+    {
+      "id": "walled-city-alley",
+      "startMs": 155400,
+      "tier": "light",
+      "text": "Daylight. A huge walled city. In an alley, she picks through rubble."
+    },
+    {
+      "id": "apple-under-plank",
+      "startMs": 169900,
+      "tier": "standard",
+      "text": "From under a plank, she pulls a red apple."
+    },
+    {
+      "id": "head-snaps-up",
+      "startMs": 175900,
+      "tier": "standard",
+      "text": "Her head snaps up."
+    },
+    {
+      "id": "runs-to-roof",
+      "startMs": 177800,
+      "tier": "standard",
+      "text": "She runs, leaps a wall, climbs onto a roof."
+    },
+    {
+      "id": "small-dragon-on-roof",
+      "startMs": 182300,
+      "tier": "light",
+      "text": "A small dragon."
+    },
+    {
+      "id": "small-dragon-wound",
+      "startMs": 187000,
+      "tier": "light",
+      "text": "Horned and scaly, it bares its teeth. Its wing is bleeding."
+    },
+    {
+      "id": "kneels-reaching",
+      "startMs": 192200,
+      "tier": "light",
+      "text": "She kneels, reaching out."
+    },
+    {
+      "id": "small-dragon-snout",
+      "startMs": 201400,
+      "tier": "light",
+      "text": "It stretches its snout to her fingertips."
+    },
+    {
+      "id": "shelter-nursing",
+      "startMs": 204500,
+      "tier": "light",
+      "text": "She nurses it in a ruin."
+    },
+    {
+      "id": "bandage-gash",
+      "startMs": 212000,
+      "tier": "light",
+      "text": "She steadies its head and touches the bleeding gash where its wing meets its body."
+    },
+    {
+      "id": "sleep-in-dark",
+      "startMs": 224000,
+      "tier": "standard",
+      "text": "In the dark, she lies down."
+    },
+    {
+      "id": "daylight-awake",
+      "startMs": 237900,
+      "tier": "standard",
+      "text": "Daylight fills the ruin. She lies awake."
+    },
+    {
+      "id": "scales-clambers",
+      "startMs": 241600,
+      "tier": "light",
+      "text": "Scales, the small dragon, lies against her. She holds its wing open: the gash has healed to a scar."
+    },
+    {
+      "id": "market-chicken",
+      "startMs": 252150,
+      "tier": "light",
+      "text": "In a market, she runs after Scales and a chicken."
+    },
+    {
+      "id": "fruit-stall-crash",
+      "startMs": 259200,
+      "tier": "standard",
+      "text": "She crashes into a fruit stall, then climbs a crate, searching."
+    },
+    {
+      "id": "scales-on-beam",
+      "startMs": 271900,
+      "tier": "light",
+      "text": "She looks up. Scales perches high on a wooden beam."
+    },
+    {
+      "id": "flock-overhead",
+      "startMs": 279200,
+      "tier": "light",
+      "text": "Scales sits up, watching winged creatures fly over."
+    },
+    {
+      "id": "rooftop-stair",
+      "startMs": 283900,
+      "tier": "light",
+      "text": "She climbs a stone stair over the rooftops."
+    },
+    {
+      "id": "sunset-towers",
+      "startMs": 289900,
+      "tier": "standard",
+      "text": "At sunset, red birds wheel over ruined towers."
+    },
+    {
+      "id": "rooftop-alone",
+      "startMs": 295200,
+      "tier": "light",
+      "text": "She runs onto a flat rooftop, searching the sky."
+    },
+    {
+      "id": "punches-the-air",
+      "startMs": 305250,
+      "tier": "standard",
+      "text": "She punches the air."
+    },
+    {
+      "id": "scales-chases-bird",
+      "startMs": 309200,
+      "tier": "light",
+      "text": "Scales chases a red bird over the rooftops."
+    },
+    {
+      "id": "great-dragon-rises",
+      "startMs": 312900,
+      "tier": "light",
+      "text": "A great dragon rises behind Scales and claws at it; Scales dives free."
+    },
+    {
+      "id": "great-dragon-seizes-scales",
+      "startMs": 322900,
+      "tier": "light",
+      "text": "Scales flies to her hand; the great dragon snatches it first."
+    },
+    {
+      "id": "dragon-dwindles-to-sun",
+      "startMs": 327150,
+      "tier": "light",
+      "text": "It carries Scales past her hand."
+    },
+    {
+      "id": "leaps-for-tail",
+      "startMs": 329270,
+      "tier": "light",
+      "text": "In a moment, she grabs its tail."
+    },
+    {
+      "id": "thrown-from-tail",
+      "startMs": 333600,
+      "tier": "light",
+      "text": "Thrown off, she sprawls face down on the roof."
+    },
+    {
+      "id": "dragon-flies-off",
+      "startMs": 339500,
+      "tier": "light",
+      "text": "She watches the great dragon fly into the sunset."
+    },
+    {
+      "id": "face-hardens",
+      "startMs": 344000,
+      "tier": "standard",
+      "text": "Her stunned face hardens."
+    },
+    {
+      "id": "pulls-on-coat",
+      "startMs": 350400,
+      "tier": "light",
+      "text": "She runs, in a brown hooded coat."
+    },
+    {
+      "id": "barren-plain",
+      "startMs": 353700,
+      "tier": "standard",
+      "text": "Dusk over a barren plain of dead stumps and bones."
+    },
+    {
+      "id": "climbs-dark-hillside",
+      "startMs": 357400,
+      "tier": "light",
+      "text": "She climbs a dark hillside."
+    },
+    {
+      "id": "trudges-dunes",
+      "startMs": 368800,
+      "tier": "standard",
+      "text": "She trudges across endless sand dunes."
+    },
+    {
+      "id": "bamboo-forest",
+      "startMs": 380500,
+      "tier": "standard",
+      "text": "A bamboo forest; she clambers through."
+    },
+    {
+      "id": "canyon-beast-ahead",
+      "startMs": 383450,
+      "tier": "light",
+      "text": "In a moment, a shaggy beast lunges at her."
+    },
+    {
+      "id": "sits-in-canyon",
+      "startMs": 390800,
+      "tier": "standard",
+      "text": "In a red canyon, she sits hugging her knee."
+    },
+    {
+      "id": "climbs-grey-hills",
+      "startMs": 393900,
+      "tier": "standard",
+      "text": "She climbs misty grey hills."
+    },
+    {
+      "id": "snow-overhang-climb",
+      "startMs": 407400,
+      "tier": "light",
+      "text": "In the snowy mountains, she climbs beneath a huge overhang of snow and ice."
+    },
+    {
+      "id": "snow-collapse-whiteout",
+      "startMs": 416900,
+      "tier": "light",
+      "text": "She crawls over a snowy crest and slumps over her arms. A whiteout swallows her."
+    },
+    {
+      "id": "plain-trudge-memory",
+      "startMs": 424000,
+      "tier": "standard",
+      "text": "Out of the white, she trudges alone across a snowy plain below an ice cliff."
+    },
+    {
+      "id": "ambush-look-back",
+      "startMs": 432400,
+      "tier": "light",
+      "text": "Again, a figure leaps at her."
+    },
+    {
+      "id": "ambush-swing-flash",
+      "startMs": 434800,
+      "tier": "light",
+      "text": "She swings her sword. A flash, then black."
+    },
+    {
+      "id": "tent-return-old-man",
+      "startMs": 438500,
+      "tier": "light",
+      "text": "By the tent's fire, she sits hunched opposite the old man with the grey beard."
+    },
+    {
+      "id": "hilt-tree-emblem",
+      "startMs": 462200,
+      "tier": "light",
+      "text": "Sintel takes her sword."
+    },
+    {
+      "id": "hilt-tree-trace",
+      "startMs": 466000,
+      "tier": "light",
+      "text": "Her fingers trace its guard: an engraved tree with spreading roots."
+    },
+    {
+      "id": "great-tree-slope",
+      "startMs": 473100,
+      "tier": "light",
+      "text": "The same tree stands on a moonlit slope, huge and flat-topped. Sintel climbs toward it, sword in hand."
+    },
+    {
+      "id": "tree-cave-enter",
+      "startMs": 484100,
+      "tier": "light",
+      "text": "Under the tree's roots, a dark cave glows with blue crystals. Sintel walks in."
+    },
+    {
+      "id": "hollow-red-smear",
+      "startMs": 497600,
+      "tier": "standard",
+      "text": "She looks down into a hollow, at something smeared with red."
+    },
+    {
+      "id": "cave-dragon-feeding",
+      "startMs": 503500,
+      "tier": "light",
+      "text": "A huge grey dragon feeds on a bloody carcass, blood dripping from its jaws. Sintel hides behind a rock, watching."
+    },
+    {
+      "id": "root-creep-past",
+      "startMs": 522400,
+      "tier": "standard",
+      "text": "She balances along a huge root and drops into a crouch."
+    },
+    {
+      "id": "cave-dragon-curled",
+      "startMs": 527600,
+      "tier": "light",
+      "text": "The huge dragon lies curled, its tail across the floor."
+    },
+    {
+      "id": "nest-peer-over",
+      "startMs": 532400,
+      "tier": "light",
+      "text": "She creeps to a raised rocky nest and peers in."
+    },
+    {
+      "id": "nest-dragon-eye-opens",
+      "startMs": 536520,
+      "tier": "light",
+      "text": "A small dragon in the nest rears and scrambles off."
+    },
+    {
+      "id": "huge-dragon-breathes-fire",
+      "startMs": 541100,
+      "tier": "light",
+      "text": "The huge dragon crouches above her; its flame drives her behind a pillar."
+    },
+    {
+      "id": "sintel-darts-out",
+      "startMs": 550900,
+      "tier": "standard",
+      "text": "Sword raised, she darts past its head."
+    },
+    {
+      "id": "small-dragon-ledge",
+      "startMs": 554000,
+      "tier": "standard",
+      "text": "Beyond it, the small dragon."
+    },
+    {
+      "id": "sintel-leaps-flames",
+      "startMs": 559400,
+      "tier": "standard",
+      "text": "Sintel leaps through the flames."
+    },
+    {
+      "id": "dragon-flings-sintel",
+      "startMs": 567600,
+      "tier": "standard",
+      "text": "Clinging to its neck, she stabs its back."
+    },
+    {
+      "id": "dragon-throws-her-off",
+      "startMs": 570500,
+      "tier": "standard",
+      "text": "It throws her off."
+    },
+    {
+      "id": "sintel-runs-at-dragon",
+      "startMs": 575200,
+      "tier": "standard",
+      "text": "She scrambles up and runs for her sword."
+    },
+    {
+      "id": "sintel-knocked-down",
+      "startMs": 580300,
+      "tier": "standard",
+      "text": "Sintel swings; its head hurls her into the crystals."
+    },
+    {
+      "id": "dragon-jaws-over-her",
+      "startMs": 586900,
+      "tier": "light",
+      "text": "The dragon dives and lands, towering over her. Its jaws open."
+    },
+    {
+      "id": "dragon-stops-short",
+      "startMs": 595400,
+      "tier": "light",
+      "text": "It noses her back, watching."
+    },
+    {
+      "id": "sintel-springs-up",
+      "startMs": 599300,
+      "tier": "standard",
+      "text": "Sintel grabs her sword and stabs its neck."
+    },
+    {
+      "id": "sintel-over-fallen-dragon",
+      "startMs": 606800,
+      "tier": "light",
+      "text": "Sintel raises her sword point-down over the fallen dragon. Its red eye looks up."
+    },
+    {
+      "id": "sintel-kills-dragon",
+      "startMs": 613800,
+      "tier": "light",
+      "text": "A healed scar, where its wing meets its body. Her sword drops; she backs away."
+    },
+    {
+      "id": "blood-reaches-boots",
+      "startMs": 628000,
+      "tier": "standard",
+      "text": "The blood spreads toward her boots."
+    },
+    {
+      "id": "blood-reflection",
+      "startMs": 632300,
+      "tier": "light",
+      "text": "Her reflection stares up from the pool, lit red."
+    },
+    {
+      "id": "reflection-background-shifts",
+      "startMs": 635900,
+      "tier": "standard",
+      "text": "Behind her reflection: dead trees, bamboo, dunes, snowy peaks."
+    },
+    {
+      "id": "sintel-grey-streaked-hair",
+      "startMs": 641300,
+      "tier": "light",
+      "text": "She raises a trembling hand. Her hair is mostly grey, streaked with red; her shoulder bruised, her arm scarred."
+    },
+    {
+      "id": "dragon-eye-closes",
+      "startMs": 662600,
+      "tier": "light",
+      "text": "The dragon's red eye closes."
+    },
+    {
+      "id": "cave-roof-crumbles",
+      "startMs": 665700,
+      "tier": "light",
+      "text": "Crystals rain down from the cave roof around her."
+    },
+    {
+      "id": "sintel-runs-for-mouth",
+      "startMs": 673000,
+      "tier": "light",
+      "text": "She shields her head and runs for a bright cave mouth. A boulder falls beside her."
+    },
+    {
+      "id": "cave-sealed",
+      "startMs": 681800,
+      "tier": "light",
+      "text": "Outside, boulders seal the cave."
+    },
+    {
+      "id": "clifftop-tree",
+      "startMs": 685000,
+      "tier": "standard",
+      "text": "A misty clifftop, under a huge dark tree."
+    },
+    {
+      "id": "sintel-cliff-edge",
+      "startMs": 689400,
+      "tier": "light",
+      "text": "Sintel sits alone at the cliff edge, legs over the drop."
+    },
+    {
+      "id": "sintel-face-in-hands",
+      "startMs": 694200,
+      "tier": "light",
+      "text": "She buries her face in her hands."
+    },
+    {
+      "id": "sintel-looks-up",
+      "startMs": 708200,
+      "tier": "light",
+      "text": "She looks up sharply, eyes wide."
+    },
+    {
+      "id": "belt-drops",
+      "startMs": 711100,
+      "tier": "light",
+      "text": "A leather belt and pouch drop onto the rock."
+    },
+    {
+      "id": "sintel-walks-away",
+      "startMs": 714900,
+      "tier": "standard",
+      "text": "Sintel walks away across the rock, past white drooping flowers."
+    },
+    {
+      "id": "tan-dragon-lands",
+      "startMs": 729600,
+      "tier": "light",
+      "text": "A small tan dragon bounds in behind her and settles."
+    },
+    {
+      "id": "tan-dragon-follows",
+      "startMs": 736100,
+      "tier": "light",
+      "text": "The tan dragon gets up and follows her."
+    },
+    {
+      "id": "end-credits-black",
+      "startMs": 744300,
+      "tier": "light",
+      "text": "End credits."
+    },
+    {
+      "id": "principal-credit-cards",
+      "startMs": 745700,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "In a moment, white titles on black. Directed by Colin Levy."
+    },
+    {
+      "id": "credit-screenplay",
+      "startMs": 756150,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "Screenplay by Esther Wouda."
+    },
+    {
+      "id": "credit-music",
+      "startMs": 761300,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "Music and Sound, Jan Morgenstern."
+    },
+    {
+      "id": "credit-sintel",
+      "startMs": 766150,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "Sintel, Halina Reijn."
+    },
+    {
+      "id": "credit-shaman",
+      "startMs": 768600,
+      "tier": "extended",
+      "pausesFilm": true,
+      "text": "Shaman, Thom Hoffman."
+    },
+    {
+      "id": "credits-tabletop",
+      "startMs": 821400,
+      "tier": "standard",
+      "text": "Credits scroll over a table strewn with props and sketches."
+    },
+    {
+      "id": "song-credit",
+      "startMs": 877400,
+      "tier": "standard",
+      "text": "I Move On, Sintel's Song, performed by Helena Fix."
+    },
+    {
+      "id": "licence-card",
+      "startMs": 886000,
+      "tier": "standard",
+      "text": "Creative Commons licence."
+    }
+  ]
+}
