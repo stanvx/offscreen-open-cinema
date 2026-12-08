@@ -29,6 +29,34 @@
         "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/paywall-the-business-of-scholarship-e1/paywall-the-business-of-scholarship-e1.m4a"
       },
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "sintel-e1",
+      "title": "Sintel",
+      "releaseYear": 2010,
+      "language": "en",
+      "licence": "CC-BY-3.0",
+      "licenceEvidence": [
+        "https://durian.blender.org/sharing/"
+      ],
+      "attribution": "© copyright Blender Foundation | durian.blender.org",
+      "excluded": "The licensor excludes all logos on its site (including the Blender, Durian and Creative Commons logos), associated trademarks, and material that is clearly not from the Durian project. This edition is sound only and carries none of them.",
+      "source": {
+        "url": "https://download.blender.org/durian/movies/",
+        "file": "Sintel.2010.1080p.mkv"
+      },
+      "changes": "Sound only: the film's 5.1 AC-3 soundtrack from Blender's 1080p release, downmixed to stereo with the stream's own Dolby downmix coefficients (which leave out the low-frequency effects channel) and encoded as AAC at 256 kb/s. The picture and subtitles are left out. Nothing is added to the sound, and the timing is unchanged: it lines up with the source to the sample.",
+      "audio": {
+        "file": "sintel-e1.m4a",
+        "bytes": 28710359,
+        "sha256": "52cfaf84004c2d1a00720a25717a55385cfdc98b974b93dccf32faa0f0423732",
+        "durationMs": 888032,
+        "codec": "aac",
+        "channels": 2,
+        "madeWith": "ffmpeg 9.0.2: -downmix stereo -i Sintel.2010.1080p.mkv -map 0:a:0 -vn -sn -map_chapters -1 -c:a aac -b:a 256k -ar 48000 -movflags +faststart -map_metadata -1 (source MD5 89b52d27a509629dbbdf22bb69a8250f, as Blender publishes)",
+        "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/sintel-e1/sintel-e1.m4a"
+      },
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
     }
   ]
 }
