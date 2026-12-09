@@ -30,12 +30,11 @@ Each cue:
 | --- | --- | --- |
 | `id` | yes | A short name, lower case with hyphens, used once in the script |
 | `startMs` | yes | When to start speaking, in milliseconds from the start of the `timedTo` file |
-| `tier` | yes | `light`, `standard` or `extended`: the least detailed setting that includes this cue |
-| `pausesFilm` | no | `true` when the text does not fit the gap in the film's sound, so the film should pause while it is spoken |
+| `tier` | yes | `light` or `standard`: the least detailed setting that includes this cue |
 | `text` | yes | What to say |
 
-A listener who chooses `light` hears only the `light` cues. `standard` adds the `standard` cues,
-and `extended` adds the rest.
+A listener who chooses `light` hears only the `light` cues. `standard` adds the `standard`
+cues.
 
 Times are true only for the `timedTo` file. Another cut or encode of the same film can start at a
 different moment.

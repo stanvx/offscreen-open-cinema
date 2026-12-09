@@ -35,13 +35,6 @@
       "text": "In a moment, on a canal bridge, a young man and a young woman with a robot hand."
     },
     {
-      "id": "bridge-pair-look",
-      "startMs": 26850,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "On the bridge, he is slim and dark-haired, in a leather jacket. She has an auburn ponytail; her right forearm is grey metal."
-    },
-    {
       "id": "caption-forty-years",
       "startMs": 45160,
       "tier": "light",
@@ -162,13 +155,6 @@
       "text": "The room has no front wall. Beyond, a giant shape looms."
     },
     {
-      "id": "eyepiece-man-joins",
-      "startMs": 194740,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "The heavy man with the eyepiece stands with an arm round the white-haired man."
-    },
-    {
       "id": "light-dome-canal-street",
       "startMs": 217900,
       "tier": "light",
@@ -179,13 +165,6 @@
       "startMs": 226200,
       "tier": "standard",
       "text": "The white-haired man stares ahead, unmoved."
-    },
-    {
-      "id": "three-face-robot",
-      "startMs": 234750,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "The three stand in the street before the giant robot, which towers over them."
     },
     {
       "id": "old-thom-steered-forward",
