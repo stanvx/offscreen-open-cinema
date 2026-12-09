@@ -60,7 +60,7 @@ DESCRIPTION = {
 }
 FILM = {"licence": str, "licenceEvidence": list, "attribution": str}
 COVERAGE = {"sample", "full"}
-TIERS = {"light", "standard", "extended"}
+TIERS = {"light", "standard"}
 CUE_REQUIRED = {"id", "startMs", "tier", "text"}
 AUDIO = {
     "file": str,
@@ -134,8 +134,8 @@ def check_cues(cues, where):
     errors, seen, last = [], set(), -1
     for number, cue in enumerate(cues, 1):
         at = f"{where}: cue {number}"
-        if not isinstance(cue, dict) or not CUE_REQUIRED <= set(cue) <= CUE_REQUIRED | {"pausesFilm"}:
-            errors.append(f"{at}: needs id, startMs, tier and text, and may add pausesFilm")
+        if not isinstance(cue, dict) or not CUE_REQUIRED <= set(cue) == CUE_REQUIRED:
+            errors.append(f"{at}: needs id, startMs, tier and text, and nothing else")
             continue
         if not isinstance(cue["id"], str) or not DESCRIPTION_ID.match(cue["id"]) or cue["id"] in seen:
             errors.append(f"{at}: id must be lower case with hyphens, and used once")
@@ -149,8 +149,6 @@ def check_cues(cues, where):
             errors.append(f"{at}: tier must be one of {sorted(TIERS)}")
         if not isinstance(cue["text"], str) or not cue["text"].strip():
             errors.append(f"{at}: text is empty")
-        if cue.get("pausesFilm", True) is not True:
-            errors.append(f"{at}: pausesFilm is true or left out")
     return errors
 
 

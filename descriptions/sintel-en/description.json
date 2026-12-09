@@ -143,13 +143,6 @@
       "text": "She lies on furs, watching."
     },
     {
-      "id": "old-man-tent-look",
-      "startMs": 125800,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "A round tent, its roof poles hung with bundles. She sits holding a clay bowl. Across the fire, an old man with a grey beard: red paint across his eyes, metal pins through his cheeks, a feathered headband, a dark red robe."
-    },
-    {
       "id": "woman-bows-head",
       "startMs": 145900,
       "tier": "standard",
@@ -652,41 +645,6 @@
       "startMs": 744300,
       "tier": "light",
       "text": "End credits."
-    },
-    {
-      "id": "principal-credit-cards",
-      "startMs": 745700,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "In a moment, white titles on black. Directed by Colin Levy."
-    },
-    {
-      "id": "credit-screenplay",
-      "startMs": 756150,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "Screenplay by Esther Wouda."
-    },
-    {
-      "id": "credit-music",
-      "startMs": 761300,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "Music and Sound, Jan Morgenstern."
-    },
-    {
-      "id": "credit-sintel",
-      "startMs": 766150,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "Sintel, Halina Reijn."
-    },
-    {
-      "id": "credit-shaman",
-      "startMs": 768600,
-      "tier": "extended",
-      "pausesFilm": true,
-      "text": "Shaman, Thom Hoffman."
     },
     {
       "id": "credits-tabletop",

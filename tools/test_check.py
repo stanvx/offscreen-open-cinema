@@ -45,7 +45,7 @@ DESCRIPTION = {
     "timedTo": "https://example.org/a-film.mov",
     "cues": [
         {"id": "opening", "startMs": 0, "tier": "light", "text": "A door opens."},
-        {"id": "street", "startMs": 4000, "tier": "extended", "pausesFilm": True, "text": "Rain."},
+        {"id": "street", "startMs": 4000, "tier": "standard", "text": "Rain."},
     ],
 }
 
@@ -121,7 +121,8 @@ class CheckTest(unittest.TestCase):
             "unknown tier": {"cues": [{**first, "tier": "loud"}]},
             "empty text": {"cues": [{**first, "text": " "}]},
             "unknown cue field": {"cues": [{**first, "audioUri": "a.m4a"}]},
-            "pausesFilm false": {"cues": [{**first, "pausesFilm": False}]},
+            "extended tier": {"cues": [{**first, "tier": "extended"}]},
+            "pausesFilm": {"cues": [{**first, "pausesFilm": True}]},
             "time as text": {"cues": [{**first, "startMs": "0"}]},
         }
         for name, change in cases.items():
