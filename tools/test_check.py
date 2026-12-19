@@ -134,6 +134,121 @@ class CheckTest(unittest.TestCase):
     def test_this_repository_passes(self):
         self.assertEqual(check.check(Path(check.__file__).resolve().parent.parent), [])
 
+    def test_symlinked_catalogue_write_is_rejected_without_touching_target(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            canary = base / "canary.txt"
+            canary.write_text("ORIGINAL\n", encoding="utf-8")
+            root = base / "repo"
+            (root / "editions" / "a-film-e1").mkdir(parents=True)
+            (root / "editions" / "a-film-e1" / "edition.json").write_text(
+                json.dumps(EDITION), encoding="utf-8"
+            )
+            (root / "catalogue.json").symlink_to(canary)
+
+            errors = check.check(root, write=True)
+            self.assertEqual(len(errors), 1)
+            self.assertIn("symbolic link", errors[0])
+            self.assertEqual(canary.read_text(encoding="utf-8"), "ORIGINAL\n")
+
+    def test_symlinked_catalogue_read_and_dangling_symlink_are_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            external = base / "external.json"
+            external.write_text('{"schemaVersion": 1, "editions": []}\n', encoding="utf-8")
+            root = base / "repo"
+            (root / "editions" / "a-film-e1").mkdir(parents=True)
+            (root / "editions" / "a-film-e1" / "edition.json").write_text(
+                json.dumps(EDITION), encoding="utf-8"
+            )
+            target = root / "catalogue.json"
+            target.symlink_to(external)
+
+            errors = check.check(root, write=False)
+            self.assertEqual(len(errors), 1)
+            self.assertIn("symbolic link", errors[0])
+
+            target.unlink()
+            missing = base / "does-not-exist.json"
+            target.symlink_to(missing)
+
+            for write in (False, True):
+                with self.subTest(write=write):
+                    errors = check.check(root, write=write)
+                    self.assertEqual(len(errors), 1)
+                    self.assertIn("symbolic link", errors[0])
+                    self.assertFalse(missing.exists())
+
+    def test_symlinked_edition_and_description_files_are_rejected_without_reading(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            secret = base / "external-canary.json"
+            secret.write_text('{"canaryKeyFromOutsideRepo": "inert-value"}\n', encoding="utf-8")
+
+            for kind, folder in (("edition", "symlink-test-e1"), ("description", "symlink-test-en")):
+                with self.subTest(kind=kind):
+                    root = base / f"repo-{kind}"
+                    record_dir = root / f"{kind}s" / folder
+                    record_dir.mkdir(parents=True)
+                    (record_dir / f"{kind}.json").symlink_to(secret)
+
+                    records, errors = check.load(root, kind)
+                    self.assertEqual(records, {})
+                    self.assertEqual(len(errors), 1)
+                    self.assertIn("symbolic link", errors[0])
+                    self.assertNotIn("canaryKeyFromOutsideRepo", "\n".join(errors))
+
+                    check_errors = check.check(root, write=False)
+                    self.assertEqual(len(check_errors), 1)
+                    self.assertIn("symbolic link", check_errors[0])
+                    self.assertNotIn("canaryKeyFromOutsideRepo", "\n".join(check_errors))
+
+    def test_symlinked_parent_directories_are_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            external_dir = base / "external-edition"
+            external_dir.mkdir()
+            (external_dir / "edition.json").write_text(
+                '{"canaryKeyFromOutsideRepo": "inert-value"}\n', encoding="utf-8"
+            )
+
+            # Symlinked folder inside editions/
+            root_folder = base / "repo-folder"
+            (root_folder / "editions").mkdir(parents=True)
+            (root_folder / "editions" / "a-film-e1").symlink_to(external_dir)
+            records, errors = check.load(root_folder, "edition")
+            self.assertEqual(records, {})
+            self.assertEqual(len(errors), 1)
+            self.assertIn("symbolic link", errors[0])
+            self.assertNotIn("canaryKeyFromOutsideRepo", "\n".join(errors))
+
+            # Dangling symlinked folder inside descriptions/
+            root_dangling = base / "repo-dangling"
+            (root_dangling / "descriptions").mkdir(parents=True)
+            (root_dangling / "descriptions" / "a-film-en").symlink_to(base / "missing-dir")
+            records, errors = check.load(root_dangling, "description")
+            self.assertEqual(records, {})
+            self.assertEqual(len(errors), 1)
+            self.assertIn("symbolic link", errors[0])
+
+            # Symlinked editions/ directory itself
+            root_kind = base / "repo-kind"
+            root_kind.mkdir()
+            (root_kind / "editions").symlink_to(base / "external-edition")
+            records, errors = check.load(root_kind, "edition")
+            self.assertEqual(records, {})
+            self.assertEqual(len(errors), 1)
+            self.assertIn("symbolic link", errors[0])
+
+    def test_validate_path_rejects_escape_outside_root(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            root = base / "repo"
+            root.mkdir()
+            outside = base / "outside.json"
+            self.assertIsNotNone(check.validate_path(root, outside, "outside.json"))
+            self.assertIsNotNone(check.validate_path(root, root / ".." / "outside.json", "outside.json"))
+
 
 if __name__ == "__main__":
     unittest.main()
