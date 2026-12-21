@@ -9,8 +9,10 @@ Standard library only.
 """
 
 import json
+import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 REPO = "stanvx/offscreen-open-cinema"
@@ -178,14 +180,80 @@ def check_description(folder, description):
     return errors + check_cues(description["cues"], where)
 
 
+def validate_path(root, path, label):
+    """Return an error string if `path` contains a symlink or escapes `root`, else None."""
+    try:
+        rel = path.relative_to(root)
+    except ValueError:
+        return f"{label}: path escapes repository root"
+    current = root
+    for part in rel.parts:
+        if part == "..":
+            return f"{label}: path escapes repository root"
+        current = current / part
+        if current.is_symlink():
+            return f"{label}: symbolic links are not allowed"
+    if not path.resolve().is_relative_to(root.resolve()):
+        return f"{label}: path escapes repository root"
+    return None
+
+
+def read_text_nofollow(path):
+    """Read UTF-8 text from `path` without following a trailing symbolic link."""
+    flags = os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0)
+    fd = os.open(path, flags)
+    try:
+        handle = os.fdopen(fd, "r", encoding="utf-8")
+    except Exception:
+        os.close(fd)
+        raise
+    with handle:
+        return handle.read()
+
+
+def write_text_atomic(root, target, content):
+    """Write `content` to a temporary file in `root` and atomically replace `target`."""
+    tmp_path = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", dir=root, prefix=".catalogue.", suffix=".tmp", delete=False
+        ) as tmp:
+            tmp_path = Path(tmp.name)
+            tmp.write(content)
+            tmp.flush()
+        os.replace(tmp_path, target)
+        tmp_path = None
+    finally:
+        if tmp_path is not None:
+            tmp_path.unlink(missing_ok=True)
+
+
 def load(root, kind):
     """(records by folder, errors). A record that will not parse is an error, not a skip."""
     records, errors = {}, []
-    for path in sorted((root / f"{kind}s").glob(f"*/{kind}.json")):
+    kind_dir = root / f"{kind}s"
+    if error := validate_path(root, kind_dir, f"{kind}s"):
+        return records, [error]
+    if not kind_dir.exists():
+        return records, errors
+    if not kind_dir.is_dir():
+        return records, [f"{kind}s: must be a directory"]
+    for folder in sorted(kind_dir.iterdir()):
+        if error := validate_path(root, folder, f"{kind}s/{folder.name}"):
+            errors.append(error)
+            continue
+        if not folder.is_dir():
+            continue
+        path = folder / f"{kind}.json"
+        if not (path.is_symlink() or path.exists()):
+            continue
+        if error := validate_path(root, path, f"{kind}s/{folder.name}/{kind}.json"):
+            errors.append(error)
+            continue
         try:
-            records[path.parent.name] = json.loads(path.read_text(encoding="utf-8"))
-        except ValueError as error:
-            errors.append(f"{kind}s/{path.parent.name}: {error}")
+            records[folder.name] = json.loads(read_text_nofollow(path))
+        except (ValueError, OSError) as error:
+            errors.append(f"{kind}s/{folder.name}: {error}")
     return records, errors
 
 
@@ -218,10 +286,23 @@ def check(root, write=False):
         return errors
     wanted = render(catalogue(editions))
     target = root / "catalogue.json"
+    if error := validate_path(root, target, "catalogue.json"):
+        errors.append(error)
+        return errors
     if write:
-        target.write_text(wanted, encoding="utf-8")
-    elif not target.exists() or target.read_text(encoding="utf-8") != wanted:
+        write_text_atomic(root, target, wanted)
+    elif not target.exists():
         errors.append("catalogue.json is out of date: run python3 tools/check.py --write")
+    else:
+        try:
+            actual = read_text_nofollow(target)
+        except FileNotFoundError:
+            errors.append("catalogue.json is out of date: run python3 tools/check.py --write")
+        except OSError as error:
+            errors.append(f"catalogue.json: {error}")
+        else:
+            if actual != wanted:
+                errors.append("catalogue.json is out of date: run python3 tools/check.py --write")
     return errors
 
 
