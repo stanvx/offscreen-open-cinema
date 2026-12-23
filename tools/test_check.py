@@ -48,6 +48,22 @@ DESCRIPTION = {
         {"id": "street", "startMs": 4000, "tier": "standard", "text": "Rain."},
     ],
 }
+VTT = """WEBVTT
+Kind: descriptions
+Language: en
+
+NOTE
+Description of "A Film" by Someone Else.
+"A Film" by Someone.
+
+opening
+00:00:00.000 --> 00:00:03.800
+A door opens.
+
+street
+00:00:04.000 --> 00:00:05.000
+Rain.
+"""
 
 
 def repo(record, folder="a-film-e1", kind="edition"):
@@ -137,6 +153,32 @@ class CheckTest(unittest.TestCase):
                 description = {**copy.deepcopy(DESCRIPTION), **change}
                 root = repo(description, folder="a-film-en", kind="description")
                 self.assertNotEqual(check.check(root, write=True), [])
+
+    def check_vtt(self, text):
+        root = repo(DESCRIPTION, folder="a-film-en", kind="description")
+        (root / "descriptions/a-film-en/description.vtt").write_text(text, encoding="utf-8")
+        return check.check(root, write=True)
+
+    def test_a_vtt_that_matches_its_script_passes(self):
+        self.assertEqual(self.check_vtt(VTT), [])
+
+    def test_vtt_refusals(self):
+        cases = {
+            "other words": ("Rain.", "Snow."),
+            "other start": ("00:00:04.000", "00:00:04.100"),
+            "other id": ("street", "road"),
+            "missing cue": ("\nstreet\n00:00:04.000 --> 00:00:05.000\nRain.\n", ""),
+            "ends before it starts": ("00:00:05.000", "00:00:03.900"),
+            "overlap": ("00:00:03.800", "00:00:04.200"),
+            "no film credit": ('"A Film" by Someone.\n\nopening', "\nopening"),
+            "block Able Player refuses": ("NOTE\n", "NOTE\n" + "a" * 1000 + "\n"),
+            "bad time": ("00:00:05.000", "5.000"),
+            "wrong language": ("Language: en", "Language: fr"),
+        }
+        for name, (old, new) in cases.items():
+            with self.subTest(name):
+                self.assertIn(old, VTT)
+                self.assertNotEqual(self.check_vtt(VTT.replace(old, new)), [])
 
     def test_this_repository_passes(self):
         self.assertEqual(check.check(Path(check.__file__).resolve().parent.parent), [])

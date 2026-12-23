@@ -30,7 +30,7 @@ published.
 
 | Script | Film | Script licence | Covers |
 | --- | --- | --- | --- |
-| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 68 descriptions |
+| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 69 descriptions |
 | [`sintel-en`](descriptions/sintel-en/description.json) | "Sintel", © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 108 descriptions |
 | [`paywall-the-business-of-scholarship-en`](descriptions/paywall-the-business-of-scholarship-en/description.json) | "Paywall: The Business of Scholarship", Jason Schmitt, Utopian Turtletop Productions, CC BY 4.0 | CC BY 4.0 | The whole film: 144 descriptions |
 | [`valkaama-en`](descriptions/valkaama-en/description.json) | "Valkaama", Tim Baumann, tVt, valkaama.com, CC BY-SA 3.0 | CC BY-SA 3.0 | The whole film: 239 descriptions |
@@ -44,6 +44,7 @@ holder's own file, named in its `timedTo`.
 editions/<id>/edition.json           The record: film, makers, licence and where it is stated, source, changes, file
 catalogue.json                       Generated: the published editions, each with its file's address
 descriptions/<id>/description.json   A description script: the text, its times and both licences
+descriptions/<id>/description.vtt    The same script as WebVTT, for web players
 docs/edition-format.md               Every field of an edition record
 docs/description-format.md           Every field of a description script
 docs/making-an-edition.md            How an edition is made, checked and released

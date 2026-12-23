@@ -164,7 +164,7 @@
       "id": "white-haired-man-unmoved",
       "startMs": 226200,
       "tier": "standard",
-      "text": "The white-haired man stares ahead, unmoved."
+      "text": "The white-haired man faces the robot, frowning."
     },
     {
       "id": "old-thom-steered-forward",
@@ -228,7 +228,7 @@
     },
     {
       "id": "hand-clamps-mouth",
-      "startMs": 368800,
+      "startMs": 368720,
       "tier": "light",
       "text": "Celia's wrist unfolds a needle arm."
     },
@@ -272,7 +272,13 @@
       "id": "robot-rears-railing",
       "startMs": 435200,
       "tier": "light",
-      "text": "A robot rears over the railing; Barley sprawls backward."
+      "text": "A robot rears up at Barley; he sprawls backward."
+    },
+    {
+      "id": "barley-fires-back",
+      "startMs": 438600,
+      "tier": "standard",
+      "text": "He fires. A robot falls from the tower."
     },
     {
       "id": "coverall-machine",
