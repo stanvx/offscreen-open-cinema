@@ -48,10 +48,13 @@ descriptions/<id>/description.vtt    The same script as WebVTT, for web players
 sources/sources.json                 The script sources the Offscreen app offers a listener
 sources/open-cinema/                 Generated: the scripts above, as a source the app can read
 docs/script-sources.md               Who can be on that list, and how to ask
+docs/making-a-source.md              How to publish scripts from your own site
+docs/example-source/                 A whole source to copy
 docs/edition-format.md               Every field of an edition record
 docs/description-format.md           Every field of a description script
 docs/making-an-edition.md            How an edition is made, checked and released
 tools/check.py                       The one check, standard library only
+tools/source-check.mjs               Checks anyone's script source, as the app reads it
 ```
 
 The sound files are not in Git. Each is attached to the GitHub release tagged with its edition id:

@@ -34,6 +34,9 @@ licenses it under `CC0`, `CC BY` or `CC BY-SA`, and the film it describes allows
 script for a `CC BY-SA` film must be `CC BY-SA`. Text only: no
 voice recording. Say in `method` how the text was written, AI tools included. Run the same two commands before a pull request.
 
+To publish scripts from your own site instead, see
+[docs/making-a-source.md](docs/making-a-source.md).
+
 ## Rights concerns
 
 Use the [rights issue](../../issues/new?template=rights-concern.md). It is handled before anything

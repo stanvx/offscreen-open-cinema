@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "kind": "description-script",
+      "id": "sample-film-en",
+      "revision": 1,
+      "language": "en",
+      "writer": "ai-assisted",
+      "durationMs": 8000,
+      "licence": "CC-BY-4.0",
+      "url": "../../scripts/sample-film-en.vtt"
+    }
+  ]
+}
