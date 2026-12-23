@@ -42,6 +42,7 @@ holder's own file, named in its `timedTo`.
 editions/<id>/edition.json           The record: film, makers, licence and where it is stated, source, changes, file
 catalogue.json                       Generated: the published editions, each with its file's address
 descriptions/<id>/description.json   A description script: the text, its times and both licences
+descriptions/<id>/description.vtt    The same script as WebVTT, for web players
 docs/edition-format.md               Every field of an edition record
 docs/description-format.md           Every field of a description script
 docs/making-an-edition.md            How an edition is made, checked and released

@@ -64,6 +64,9 @@ FILM = {"licence": str, "licenceEvidence": list, "attribution": str}
 COVERAGE = {"sample", "full"}
 TIERS = {"light", "standard"}
 CUE_REQUIRED = {"id", "startMs", "tier", "text"}
+VTT_TIMING = re.compile(r"^(\d{2,}):([0-5]\d):([0-5]\d)\.(\d{3}) --> (\d{2,}):([0-5]\d):([0-5]\d)\.(\d{3})$")
+# Able Player refuses a whole file when any block in it is longer than this.
+VTT_BLOCK_MAX = 1000
 AUDIO = {
     "file": str,
     "bytes": int,
@@ -180,6 +183,43 @@ def check_description(folder, description):
     return errors + check_cues(description["cues"], where)
 
 
+def vtt_text(text):
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def check_vtt(text, description, where):
+    """Errors for a plain WebVTT copy that does not say exactly what description.json says."""
+    header, *blocks = text.rstrip("\n").split("\n\n")
+    errors = []
+    if header != f"WEBVTT\nKind: descriptions\nLanguage: {description['language']}":
+        errors.append(f"{where}: must open with WEBVTT, Kind: descriptions and Language: {description['language']}")
+    if any(len(block) > VTT_BLOCK_MAX for block in blocks):
+        errors.append(f"{where}: no block may be longer than {VTT_BLOCK_MAX} characters")
+    notes = [block for block in blocks if block.startswith("NOTE\n")]
+    for credit in (description["attribution"], description["film"]["attribution"]):
+        if not any(credit in note for note in notes):
+            errors.append(f"{where}: a NOTE must give the credit '{credit}'")
+    found, last_end = [], 0
+    for block in blocks:
+        if block in notes:
+            continue
+        lines = block.split("\n")
+        timing = VTT_TIMING.match(lines[1]) if len(lines) == 3 else None
+        if not timing:
+            errors.append(f"{where}: '{lines[0]}' must be an id, a timing line and one line of text")
+            continue
+        h, m, s, ms, end_h, end_m, end_s, end_ms = map(int, timing.groups())
+        start = ((h * 60 + m) * 60 + s) * 1000 + ms
+        end = ((end_h * 60 + end_m) * 60 + end_s) * 1000 + end_ms
+        if end <= start or start < last_end:
+            errors.append(f"{where}: '{lines[0]}' must end after it starts and start after the last cue ends")
+        last_end = end
+        found.append((lines[0], start, lines[2]))
+    if found != [(cue["id"], cue["startMs"], vtt_text(cue["text"])) for cue in description["cues"]]:
+        errors.append(f"{where}: its cues must have the same ids, starts and text as description.json")
+    return errors
+
+
 def validate_path(root, path, label):
     """Return an error string if `path` contains a symlink or escapes `root`, else None."""
     try:
@@ -281,7 +321,18 @@ def check(root, write=False):
     for folder, edition in editions.items():
         errors += check_edition(folder, edition)
     for folder, description in descriptions.items():
-        errors += check_description(folder, description)
+        problems = check_description(folder, description)
+        path = root / "descriptions" / folder / "description.vtt"
+        label = f"descriptions/{folder}/description.vtt"
+        if not problems and (path.exists() or path.is_symlink()):
+            if error := validate_path(root, path, label):
+                problems.append(error)
+            else:
+                try:
+                    problems += check_vtt(read_text_nofollow(path), description, label)
+                except (OSError, UnicodeError) as error:
+                    problems.append(f"{label}: {error}")
+        errors += problems
     if errors:
         return errors
     wanted = render(catalogue(editions))

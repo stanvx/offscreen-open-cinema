@@ -39,6 +39,21 @@ cues.
 Times are true only for the `timedTo` file. Another cut or encode of the same film can start at a
 different moment.
 
+## The WebVTT copy
+
+`description.vtt` is the same script for a player that reads WebVTT. Give it to the player as a
+`<track kind="descriptions">` on the film file named in `timedTo`.
+
+- It holds every cue. A tier has no place in it, so a listener hears both `light` and `standard`.
+- A cue starts at its `startMs`. Its end is the last moment the line should still be sounding: just
+  before the next dialogue, or just before the next cue. Where the line runs on over speech, the
+  end is when a normal read finishes.
+- Its first `NOTE` gives both credits. No block is longer than 1,000 characters, because Able
+  Player refuses the whole file if one is.
+
+`tools/check.py` refuses a copy whose ids, starts or text differ from `description.json`. Change
+both together.
+
 ## Using a script
 
 Give both credits: the script's `attribution` and the film's `film.attribution`, each with its
