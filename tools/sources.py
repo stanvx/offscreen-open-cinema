@@ -27,7 +27,7 @@ MANIFEST = {
 # the `timedTo` file, by which a player tells another cut apart, and the script's revision.
 FILMS = {
     "paywall-the-business-of-scholarship-en": ("tt8657152", 2018, "Producer's master", 3888085, 1),
-    "sintel-en": ("tt1727587", 2010, "Blender 1080p release", 888032, 1),
+    "sintel-en": ("tt1727587", 2010, "Blender 1080p release", 888032, 2),
     "tears-of-steel-en": ("tt2285752", 2012, "Blender 720p release", 734167, 1),
 }
 
