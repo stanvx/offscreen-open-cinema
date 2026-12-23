@@ -198,9 +198,9 @@
     },
     {
       "id": "shelter-nursing",
-      "startMs": 204500,
+      "startMs": 204850,
       "tier": "light",
-      "text": "She nurses it in a ruin."
+      "text": "Later, in a ruin."
     },
     {
       "id": "bandage-gash",
@@ -510,7 +510,7 @@
     },
     {
       "id": "sintel-knocked-down",
-      "startMs": 580300,
+      "startMs": 581100,
       "tier": "standard",
       "text": "Sintel swings; its head hurls her into the crystals."
     },
@@ -534,9 +534,9 @@
     },
     {
       "id": "sintel-over-fallen-dragon",
-      "startMs": 606800,
+      "startMs": 606200,
       "tier": "light",
-      "text": "Sintel raises her sword point-down over the fallen dragon. Its red eye looks up."
+      "text": "She raises her sword over the fallen dragon and hesitates. Its red eye looks up."
     },
     {
       "id": "sintel-kills-dragon",
@@ -647,10 +647,10 @@
       "text": "End credits."
     },
     {
-      "id": "credits-tabletop",
-      "startMs": 821400,
+      "id": "description-credit",
+      "startMs": 820200,
       "tier": "standard",
-      "text": "Credits scroll over a table strewn with props and sketches."
+      "text": "Audio description written by AI tools and spoken by a synthetic voice."
     },
     {
       "id": "song-credit",
