@@ -12,7 +12,7 @@ refuses an unknown field.
 | `id` | The folder name: the film's name in lower case with hyphens, then the language. `tears-of-steel-en` |
 | `title` | The film's title |
 | `language` | The language of the text, as a BCP 47 tag (`en`) |
-| `licence` | The script's own licence, as an SPDX identifier. One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0` |
+| `licence` | The script's own licence, as an SPDX identifier. One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0`. ShareAlike when the film is |
 | `attribution` | The credit to give when you reuse the script |
 | `coverage` | `full` when the script describes the whole film, `sample` when it describes a few moments |
 | `method` | How the text was written and checked, in a sentence or two. Say so if AI tools drafted it, and whether a trained describer reviewed it |
@@ -51,7 +51,7 @@ different moment.
 - Its first `NOTE` gives both credits. No block is longer than 1,000 characters, because Able
   Player refuses the whole file if one is.
 
-The end times in all three copies are proposed: a tool worked them out and no listener has checked
+The end times in all four copies are proposed: a tool worked them out and no listener has checked
 them. Check these lines first, because speech was detected before a normal read of them ends:
 
 - `tears-of-steel-en`: `mango-juice-tower`, `image-shatters`, `credits-other-follow`, `robot-heap`
@@ -61,6 +61,9 @@ them. Check these lines first, because speech was detected before a normal read 
 
 In `paywall-the-business-of-scholarship-en`, 127 of the 144 ends are estimated at 165 words a minute,
 because its talk is nearly continuous.
+
+In `valkaama-en`, every end is estimated at 14 characters a second. Check `teemu-falls` first: it
+starts in a gap in the shouting and runs on over it.
 
 `tools/check.py` refuses a copy whose ids, starts or text differ from `description.json`. Change
 both together.

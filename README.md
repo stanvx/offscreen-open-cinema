@@ -17,6 +17,7 @@ is NonCommercial or NoDerivatives.
 | [`the-deadline-e1`](editions/the-deadline-e1/edition.json) | "The Deadline" by Tamara Khudyakova and Ilya Goryuch | CC BY 4.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/the-deadline-e1) |
 | [`paywall-the-business-of-scholarship-e1`](editions/paywall-the-business-of-scholarship-e1/edition.json) | "Paywall: The Business of Scholarship" by Jason Schmitt, Utopian Turtletop Productions | CC BY 4.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/paywall-the-business-of-scholarship-e1) |
 | [`sintel-e1`](editions/sintel-e1/edition.json) | "Sintel", Blender Foundation (durian.blender.org) | CC BY 3.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/sintel-e1) |
+| [`valkaama-e1`](editions/valkaama-e1/edition.json) | "Valkaama" by Tim Baumann, tVt (valkaama.com). Contains suicide, sex and strong language | CC BY-SA 3.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/valkaama-e1) |
 
 An edition is one fixed sound file of one cut of a film. It never changes after release: a
 correction is a new edition (`-e2`), so timings written against an edition stay true.
@@ -32,6 +33,7 @@ published.
 | [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 69 descriptions |
 | [`sintel-en`](descriptions/sintel-en/description.json) | "Sintel", © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 108 descriptions |
 | [`paywall-the-business-of-scholarship-en`](descriptions/paywall-the-business-of-scholarship-en/description.json) | "Paywall: The Business of Scholarship", Jason Schmitt, Utopian Turtletop Productions, CC BY 4.0 | CC BY 4.0 | The whole film: 144 descriptions |
+| [`valkaama-en`](descriptions/valkaama-en/description.json) | "Valkaama", Tim Baumann, tVt, valkaama.com, CC BY-SA 3.0 | CC BY-SA 3.0 | The whole film: 239 descriptions |
 
 `coverage` says which describe the whole film and which are samples. Each is timed to the rights
 holder's own file, named in its `timedTo`.
@@ -96,4 +98,4 @@ development.
 
 The tools and edition records in this repository are under [Apache 2.0](LICENSE). Each sound file
 is under its film's licence, named in its record. Each description script is under the licence
-named in its record, CC BY 4.0 so far. The films belong to their makers.
+named in its record, CC BY 4.0 or CC BY-SA 3.0 so far. The films belong to their makers.

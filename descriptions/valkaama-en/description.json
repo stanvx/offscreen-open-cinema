@@ -1,0 +1,1456 @@
+{
+  "schemaVersion": 1,
+  "id": "valkaama-en",
+  "title": "Valkaama",
+  "language": "en",
+  "licence": "CC-BY-SA-3.0",
+  "attribution": "Description of \"Valkaama\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY-SA 3.0.",
+  "coverage": "full",
+  "method": "Drafted with AI tools by the Offscreen project from the maker's English subtitles, a voice-activity pass over the soundtrack and frames read every 2 to 8 seconds, then checked cue by cue against the picture by a second AI reader. Not reviewed by a person or a trained audio describer.",
+  "film": {
+    "licence": "CC-BY-SA-3.0",
+    "licenceEvidence": [
+      "https://www.valkaama.com/index.php?page=valkaama",
+      "https://www.valkaama.com/index.php?page=movie&l=en",
+      "https://www.valkaama.com/index.php?page=music&l=en"
+    ],
+    "attribution": "\"Valkaama\", a film by Tim Baumann, based on a novel by Hendrik Behnisch (valkaama.com). © 2010 tVt. Music by Michael Georgi, Matthias Blazejak and audioscapist. Songs: \"Elusive Bonds\" by Abandoned in August and \"Crossroads\" by Lars P. Bordiehn. CC BY-SA 3.0."
+  },
+  "timedTo": "https://www.valkaama.com/media/movie/Valkaama_720p.mkv",
+  "cues": [
+    {
+      "id": "red-tricycle",
+      "startMs": 5500,
+      "tier": "standard",
+      "text": "A sunny day. A small blond boy pedals a red tricycle."
+    },
+    {
+      "id": "couple-in-the-park",
+      "startMs": 11500,
+      "tier": "light",
+      "text": "In a park, a young man with curly blond hair plays ball with a small boy. A dark-haired young woman watches, smiling."
+    },
+    {
+      "id": "a-film-by",
+      "startMs": 26500,
+      "tier": "standard",
+      "text": "A film by Tim Baumann, based on a novel by Hendrik Behnisch."
+    },
+    {
+      "id": "walking-off",
+      "startMs": 39500,
+      "tier": "standard",
+      "text": "The three stroll away together, the boy in the young man's arms."
+    },
+    {
+      "id": "cafe-terrace",
+      "startMs": 49000,
+      "tier": "light",
+      "text": "On a cafe terrace, the young man writes in a notebook. The boy wanders off from the table."
+    },
+    {
+      "id": "title",
+      "startMs": 62800,
+      "tier": "light",
+      "text": "Title: Valkaama."
+    },
+    {
+      "id": "pay-and-pack",
+      "startMs": 189800,
+      "tier": "standard",
+      "text": "He puts his notebook away. She leans in."
+    },
+    {
+      "id": "night-hotel",
+      "startMs": 203500,
+      "tier": "light",
+      "text": "Night. In a hotel room, a man in black with long dark hair and a beard drinks at the window."
+    },
+    {
+      "id": "woman-on-bed",
+      "startMs": 216400,
+      "tier": "light",
+      "text": "A red-haired woman in black lounges on the bed behind him."
+    },
+    {
+      "id": "empties-glass",
+      "startMs": 281700,
+      "tier": "standard",
+      "text": "He tips back his glass."
+    },
+    {
+      "id": "she-embraces",
+      "startMs": 360000,
+      "tier": "light",
+      "text": "She gets up and puts her arms round his neck. He stares past her, blank."
+    },
+    {
+      "id": "awake-in-bed",
+      "startMs": 372400,
+      "tier": "light",
+      "text": "Later, he lies awake beside her, bare-chested. He sits up and gets out of bed."
+    },
+    {
+      "id": "drinks-from-bottle",
+      "startMs": 388600,
+      "tier": "light",
+      "text": "In his underpants, he swigs from a bottle and stands over the sleeping woman."
+    },
+    {
+      "id": "swigs-again",
+      "startMs": 433600,
+      "tier": "standard",
+      "text": "He takes another long swig."
+    },
+    {
+      "id": "she-storms-out",
+      "startMs": 459800,
+      "tier": "light",
+      "text": "She has grabbed her clothes and gone. He crawls back into bed alone."
+    },
+    {
+      "id": "woman-wakes",
+      "startMs": 469800,
+      "tier": "light",
+      "text": "Morning. The woman from the park, Runa, lies awake."
+    },
+    {
+      "id": "runa-on-stairs",
+      "startMs": 477000,
+      "tier": "light",
+      "text": "In a white silk robe, she comes down an open staircase and stops."
+    },
+    {
+      "id": "lasse-on-sofa",
+      "startMs": 483000,
+      "tier": "light",
+      "text": "The curly-haired man, Lasse, sleeps on a red sofa with a teddy bear."
+    },
+    {
+      "id": "runa-goes-back-up",
+      "startMs": 491000,
+      "tier": "standard",
+      "text": "She creeps back up to the loft."
+    },
+    {
+      "id": "lasses-laptop",
+      "startMs": 500500,
+      "tier": "light",
+      "text": "She looks round, sits down at a desk and opens a laptop. An email, in Lasse's voice."
+    },
+    {
+      "id": "breakfast",
+      "startMs": 544200,
+      "tier": "light",
+      "text": "Runa sits at the breakfast table, head in hand, staring at nothing."
+    },
+    {
+      "id": "lasse-in-robe",
+      "startMs": 552000,
+      "tier": "standard",
+      "text": "Lasse comes in, in a blue bathrobe."
+    },
+    {
+      "id": "lasse-sits",
+      "startMs": 599500,
+      "tier": "standard",
+      "text": "He pulls out a chair and sits facing her."
+    },
+    {
+      "id": "to-the-counter",
+      "startMs": 623900,
+      "tier": "standard",
+      "text": "She goes to the counter."
+    },
+    {
+      "id": "tear",
+      "startMs": 709900,
+      "tier": "standard",
+      "text": "A tear runs down her cheek."
+    },
+    {
+      "id": "lasse-walks-out",
+      "startMs": 730400,
+      "tier": "standard",
+      "text": "Lasse walks out. She stays at the counter."
+    },
+    {
+      "id": "magnus-comes-home",
+      "startMs": 736800,
+      "tier": "light",
+      "text": "Outside a run-down house, the long-haired man walks in from the street and climbs the stairs."
+    },
+    {
+      "id": "creeps-in",
+      "startMs": 751500,
+      "tier": "standard",
+      "text": "He slips into a dark flat, easing the door shut."
+    },
+    {
+      "id": "grim-reaper-room",
+      "startMs": 764000,
+      "tier": "light",
+      "text": "In his room, a hooded skull grins from a banner over the computer. He hangs up his leather jacket."
+    },
+    {
+      "id": "vodka-and-computer",
+      "startMs": 777400,
+      "tier": "standard",
+      "text": "He picks up a bottle, then sits at the keyboard."
+    },
+    {
+      "id": "chat-opens",
+      "startMs": 784300,
+      "tier": "light",
+      "text": "An online chat. Soulwalker writes: Hello Lazarus. He types back: Hello Soulwalker."
+    },
+    {
+      "id": "chat-awake",
+      "startMs": 792800,
+      "tier": "light",
+      "text": "Soulwalker: back again? Lazarus: already awake? Soulwalker: couldn't sleep the whole night. How was it?"
+    },
+    {
+      "id": "chat-better-things",
+      "startMs": 803000,
+      "tier": "standard",
+      "text": "There are better things to do, he types."
+    },
+    {
+      "id": "chat-mind",
+      "startMs": 810800,
+      "tier": "light",
+      "text": "Lazarus: made up your mind?"
+    },
+    {
+      "id": "drinks-waiting",
+      "startMs": 824500,
+      "tier": "standard",
+      "text": "He drinks from the bottle."
+    },
+    {
+      "id": "chat-yes",
+      "startMs": 830600,
+      "tier": "light",
+      "text": "Soulwalker: yes. Lazarus: when? Soulwalker: today."
+    },
+    {
+      "id": "chat-sunset",
+      "startMs": 835800,
+      "tier": "light",
+      "text": "Lazarus: I suggest at sunset. It's worth the wait. It will be wonderful."
+    },
+    {
+      "id": "chat-promise",
+      "startMs": 843400,
+      "tier": "standard",
+      "text": "I can promise it will be. I can take you."
+    },
+    {
+      "id": "chat-still-there",
+      "startMs": 849800,
+      "tier": "standard",
+      "text": "You still there?"
+    },
+    {
+      "id": "chat-wheelchair",
+      "startMs": 854000,
+      "tier": "light",
+      "text": "Soulwalker: you have to help me with the wheelchair. Lazarus: of course."
+    },
+    {
+      "id": "screen-off",
+      "startMs": 868000,
+      "tier": "light",
+      "text": "Magnus switches off the screen and goes out, slamming the door."
+    },
+    {
+      "id": "mother-photos",
+      "startMs": 930700,
+      "tier": "light",
+      "text": "On a bed, a grey-haired woman pores over old photos."
+    },
+    {
+      "id": "runa-watches-packing",
+      "startMs": 952600,
+      "tier": "light",
+      "text": "At Runa's flat, she leans on the wall and watches Lasse pack a green rucksack."
+    },
+    {
+      "id": "keeps-packing",
+      "startMs": 994200,
+      "tier": "standard",
+      "text": "He goes on packing."
+    },
+    {
+      "id": "finds-doll",
+      "startMs": 1029000,
+      "tier": "standard",
+      "text": "He takes something small from the rucksack and looks at it."
+    },
+    {
+      "id": "brings-doll",
+      "startMs": 1042300,
+      "tier": "light",
+      "text": "Lasse brings Runa a knitted doll in a striped bobble hat."
+    },
+    {
+      "id": "rucksack-on",
+      "startMs": 1089800,
+      "tier": "standard",
+      "text": "He swings the rucksack onto his back and picks up his jacket."
+    },
+    {
+      "id": "leans-close",
+      "startMs": 1105300,
+      "tier": "standard",
+      "text": "He leans close to her ear."
+    },
+    {
+      "id": "lasse-leaves",
+      "startMs": 1112000,
+      "tier": "light",
+      "text": "He walks out. Runa stays against the wall, holding the doll to her chest."
+    },
+    {
+      "id": "looks-at-doll",
+      "startMs": 1123000,
+      "tier": "standard",
+      "text": "She looks down at it."
+    },
+    {
+      "id": "magnus-at-door",
+      "startMs": 1136000,
+      "tier": "light",
+      "text": "Magnus, in his leather jacket, waits at a flat door."
+    },
+    {
+      "id": "man-in-wheelchair",
+      "startMs": 1151000,
+      "tier": "light",
+      "text": "A young man in a wheelchair opens it. His wrist is bandaged."
+    },
+    {
+      "id": "park-path",
+      "startMs": 1167000,
+      "tier": "light",
+      "text": "A clear autumn day. Magnus pushes him along a path through a park."
+    },
+    {
+      "id": "bench",
+      "startMs": 1181200,
+      "tier": "standard",
+      "text": "He parks the wheelchair beside a bench and sits down."
+    },
+    {
+      "id": "cigarettes",
+      "startMs": 1260000,
+      "tier": "standard",
+      "text": "The man in the wheelchair takes out his cigarettes. Magnus gives him a light."
+    },
+    {
+      "id": "magnus-smokes",
+      "startMs": 1299200,
+      "tier": "standard",
+      "text": "Magnus takes out one of his own and lights it."
+    },
+    {
+      "id": "faint-smile",
+      "startMs": 1310800,
+      "tier": "standard",
+      "text": "The other man smiles faintly."
+    },
+    {
+      "id": "pushes-on",
+      "startMs": 1379900,
+      "tier": "light",
+      "text": "Magnus wheels Ari away along the path."
+    },
+    {
+      "id": "runa-photos",
+      "startMs": 1385000,
+      "tier": "light",
+      "text": "At home, Runa sorts photos of Lasse at the coffee table. Max plays on the floor among soft toys."
+    },
+    {
+      "id": "runa-broods",
+      "startMs": 1399800,
+      "tier": "standard",
+      "text": "She pulls up her knee and stares into space."
+    },
+    {
+      "id": "phone-book",
+      "startMs": 1418000,
+      "tier": "light",
+      "text": "She reaches for a phone book, leafs through it and runs a finger down a page."
+    },
+    {
+      "id": "dials",
+      "startMs": 1434000,
+      "tier": "standard",
+      "text": "She holds a mobile to her ear."
+    },
+    {
+      "id": "more-calls",
+      "startMs": 1458400,
+      "tier": "light",
+      "text": "She tries another number. Then another. Nothing."
+    },
+    {
+      "id": "sunset",
+      "startMs": 1474800,
+      "tier": "light",
+      "text": "Sunset. Magnus and Ari look out over darkening woods from a hilltop."
+    },
+    {
+      "id": "hand-on-shoulder",
+      "startMs": 1595100,
+      "tier": "standard",
+      "text": "He puts a hand on Ari's shoulder."
+    },
+    {
+      "id": "gives-vial",
+      "startMs": 1657900,
+      "tier": "light",
+      "text": "He slips Ari a yellow-capped vial."
+    },
+    {
+      "id": "uncaps",
+      "startMs": 1669500,
+      "tier": "standard",
+      "text": "Ari unscrews it."
+    },
+    {
+      "id": "ari-drinks",
+      "startMs": 1675800,
+      "tier": "light",
+      "text": "Ari throws back his head and drinks it dry."
+    },
+    {
+      "id": "waits",
+      "startMs": 1688600,
+      "tier": "standard",
+      "text": "Ari sits looking down. Magnus stands behind him, hands on the wheelchair."
+    },
+    {
+      "id": "ari-slumps",
+      "startMs": 1699200,
+      "tier": "light",
+      "text": "Ari's head tips slowly back until his face is to the sky. Magnus lays a hand on his brow."
+    },
+    {
+      "id": "sun-goes-down",
+      "startMs": 1710000,
+      "tier": "standard",
+      "text": "The sun sinks red behind the hills."
+    },
+    {
+      "id": "notebook-entry",
+      "startMs": 1724000,
+      "tier": "light",
+      "text": "Dusk. With Ari's head lolling lifeless against him, Magnus writes in a small notebook."
+    },
+    {
+      "id": "magnus-stares",
+      "startMs": 1735000,
+      "tier": "standard",
+      "text": "He puts it away and gazes out into the dark."
+    },
+    {
+      "id": "crescent-moon",
+      "startMs": 1746500,
+      "tier": "standard",
+      "text": "A crescent moon."
+    },
+    {
+      "id": "day-at-runas",
+      "startMs": 1752800,
+      "tier": "standard",
+      "text": "Daylight. Max plays. Runa rests her chin on the sofa arm, gazing at nothing."
+    },
+    {
+      "id": "lasse-on-park-bench",
+      "startMs": 1759200,
+      "tier": "light",
+      "text": "Lasse, alone on a park bench, writes in his notebook."
+    },
+    {
+      "id": "max-gives-doll",
+      "startMs": 1764800,
+      "tier": "light",
+      "text": "Max hands Runa the knitted doll. She kisses him."
+    },
+    {
+      "id": "finds-label",
+      "startMs": 1776000,
+      "tier": "light",
+      "text": "She looks closely at the doll, then goes back to the phone book."
+    },
+    {
+      "id": "runa-drives",
+      "startMs": 1794200,
+      "tier": "standard",
+      "text": "A car speeds along a country road."
+    },
+    {
+      "id": "man-with-dog",
+      "startMs": 1800500,
+      "tier": "light",
+      "text": "In the park, a man in a blue suit, a red flower in his lapel, strolls up with an Alsatian."
+    },
+    {
+      "id": "sits-by-lasse",
+      "startMs": 1823000,
+      "tier": "standard",
+      "text": "He sits down beside Lasse and lets the dog off its lead."
+    },
+    {
+      "id": "man-studies-lasse",
+      "startMs": 1876000,
+      "tier": "standard",
+      "text": "The man looks him over."
+    },
+    {
+      "id": "dog-in-flowers",
+      "startMs": 1924200,
+      "tier": "standard",
+      "text": "The dog sits among the flower beds."
+    },
+    {
+      "id": "shake-hands",
+      "startMs": 2043400,
+      "tier": "standard",
+      "text": "They shake hands."
+    },
+    {
+      "id": "man-leaves",
+      "startMs": 2049200,
+      "tier": "light",
+      "text": "The dog bounds up to him, and the man walks off with it."
+    },
+    {
+      "id": "runa-at-orphanage",
+      "startMs": 2062000,
+      "tier": "light",
+      "text": "Runa gets out of a grey car. She walks along a railing to a man raking leaves."
+    },
+    {
+      "id": "goes-in",
+      "startMs": 2103800,
+      "tier": "standard",
+      "text": "She goes in. He rakes on."
+    },
+    {
+      "id": "runa-sits",
+      "startMs": 2122000,
+      "tier": "standard",
+      "text": "Runa sits across the desk."
+    },
+    {
+      "id": "gothenburg-street",
+      "startMs": 2188900,
+      "tier": "light",
+      "text": "Later, Runa parks in a city street and walks up to a sooty old building."
+    },
+    {
+      "id": "presses-buzzer",
+      "startMs": 2201600,
+      "tier": "standard",
+      "text": "She presses a buzzer, waits, then looks up at the windows."
+    },
+    {
+      "id": "neighbour",
+      "startMs": 2229900,
+      "tier": "standard",
+      "text": "A fair-haired young man in a black jumper opens."
+    },
+    {
+      "id": "runa-steps-in",
+      "startMs": 2242400,
+      "tier": "standard",
+      "text": "Runa steps into a bright yellow flat."
+    },
+    {
+      "id": "sits-at-table",
+      "startMs": 2260000,
+      "tier": "standard",
+      "text": "She sits at a table covered in newspapers."
+    },
+    {
+      "id": "brings-coffee",
+      "startMs": 2270500,
+      "tier": "standard",
+      "text": "He brings in two mugs."
+    },
+    {
+      "id": "mug",
+      "startMs": 2300800,
+      "tier": "standard",
+      "text": "He turns his mug around."
+    },
+    {
+      "id": "runa-stares-down",
+      "startMs": 2311200,
+      "tier": "standard",
+      "text": "Runa stares down at the table."
+    },
+    {
+      "id": "lights-up",
+      "startMs": 2337100,
+      "tier": "standard",
+      "text": "He lights one himself."
+    },
+    {
+      "id": "runa-looks-down",
+      "startMs": 2358600,
+      "tier": "standard",
+      "text": "Runa looks down."
+    },
+    {
+      "id": "magnus-hilltop-keys",
+      "startMs": 2384000,
+      "tier": "light",
+      "text": "Night. Magnus sits on a hillside above the city lights, leafing through his notebook."
+    },
+    {
+      "id": "turns-keys",
+      "startMs": 2398000,
+      "tier": "standard",
+      "text": "He turns Ari's keys over in his fingers."
+    },
+    {
+      "id": "wine",
+      "startMs": 2408200,
+      "tier": "light",
+      "text": "At the flat, Runa and the neighbour clink glasses of red wine. He keeps pouring. They smoke, laugh and lean closer."
+    },
+    {
+      "id": "picks-lock",
+      "startMs": 2438800,
+      "tier": "light",
+      "text": "On the landing, he works at Ari's lock while Runa holds a torch."
+    },
+    {
+      "id": "door-opens",
+      "startMs": 2454000,
+      "tier": "light",
+      "text": "The door swings open. They slip inside and pull it shut."
+    },
+    {
+      "id": "torch-beam",
+      "startMs": 2467300,
+      "tier": "standard",
+      "text": "Runa's torch picks out crowded shelves."
+    },
+    {
+      "id": "they-hide",
+      "startMs": 2489400,
+      "tier": "light",
+      "text": "A noise at the door. The torch goes out and they hide."
+    },
+    {
+      "id": "magnus-enters",
+      "startMs": 2494200,
+      "tier": "light",
+      "text": "Magnus comes in. He turns on the light and looks around."
+    },
+    {
+      "id": "sketches",
+      "startMs": 2506500,
+      "tier": "standard",
+      "text": "Pencil sketches cover the walls. He pockets some banknotes."
+    },
+    {
+      "id": "letter-in-pictures",
+      "startMs": 2523800,
+      "tier": "light",
+      "text": "Among a wall of travel pictures is a letter marked: Lazarus. He reads it."
+    },
+    {
+      "id": "reads-on",
+      "startMs": 2536800,
+      "tier": "light",
+      "text": "He reads on, watched from the kitchen."
+    },
+    {
+      "id": "pockets-letter",
+      "startMs": 2544200,
+      "tier": "light",
+      "text": "He tucks the letter into his jacket, glances about and leaves."
+    },
+    {
+      "id": "come-out",
+      "startMs": 2556500,
+      "tier": "standard",
+      "text": "The pair rise from behind the counter."
+    },
+    {
+      "id": "runa-searches",
+      "startMs": 2577600,
+      "tier": "light",
+      "text": "Runa rifles through the desk and shelves."
+    },
+    {
+      "id": "finds-nothing",
+      "startMs": 2600000,
+      "tier": "standard",
+      "text": "She tries the drawers by the computer, then gives up and walks out."
+    },
+    {
+      "id": "runa-crouches",
+      "startMs": 2611800,
+      "tier": "light",
+      "text": "Outside the flat she crouches against the wall, crying. The neighbour switches off the light and shuts the door."
+    },
+    {
+      "id": "lifts-her",
+      "startMs": 2638000,
+      "tier": "standard",
+      "text": "He helps her up and holds her."
+    },
+    {
+      "id": "lead-away",
+      "startMs": 2659600,
+      "tier": "standard",
+      "text": "His arm round her, they walk away."
+    },
+    {
+      "id": "magnus-drinks-alone",
+      "startMs": 2670200,
+      "tier": "light",
+      "text": "High above the lights of the city, Magnus sits down on the grass and drinks from a bottle."
+    },
+    {
+      "id": "puts-bottle-down",
+      "startMs": 2697000,
+      "tier": "standard",
+      "text": "He sets it down and stares ahead."
+    },
+    {
+      "id": "lasse-in-church",
+      "startMs": 2708200,
+      "tier": "light",
+      "text": "Lasse sits alone in the pews of a dim church, before a gilded altar."
+    },
+    {
+      "id": "runa-in-bed",
+      "startMs": 2734500,
+      "tier": "light",
+      "text": "Runa lies awake in bed, in her underwear. She sits up."
+    },
+    {
+      "id": "neighbour-asleep",
+      "startMs": 2747500,
+      "tier": "light",
+      "text": "The neighbour is asleep beside her. She gathers her clothes and creeps out."
+    },
+    {
+      "id": "finds-her-gone",
+      "startMs": 2767500,
+      "tier": "standard",
+      "text": "He wakes, reaches across the bed and finds her gone."
+    },
+    {
+      "id": "drives-home",
+      "startMs": 2774400,
+      "tier": "standard",
+      "text": "Her car heads off under a pink dawn sky."
+    },
+    {
+      "id": "magnus-back",
+      "startMs": 2781200,
+      "tier": "light",
+      "text": "A key turns in a lock. In the messy kitchen, Magnus's mother lies on the bed."
+    },
+    {
+      "id": "storms-back",
+      "startMs": 2825700,
+      "tier": "standard",
+      "text": "He stalks off, then comes back."
+    },
+    {
+      "id": "folds-arms",
+      "startMs": 2855400,
+      "tier": "standard",
+      "text": "Smirking, he folds his arms."
+    },
+    {
+      "id": "mother-weeps",
+      "startMs": 2897200,
+      "tier": "standard",
+      "text": "She hangs her head and sobs into her hand."
+    },
+    {
+      "id": "takes-off-jacket",
+      "startMs": 2907800,
+      "tier": "light",
+      "text": "Magnus hangs up his jacket and comes back in."
+    },
+    {
+      "id": "mother-lies-down",
+      "startMs": 2926900,
+      "tier": "light",
+      "text": "He leaves. She lies curled on the bed, still, as the light fades."
+    },
+    {
+      "id": "lakeside-wait",
+      "startMs": 2935000,
+      "tier": "light",
+      "text": "Autumn. Magnus crouches on the grassy bank of a grey lake, a holdall beside him."
+    },
+    {
+      "id": "lasse-arrives",
+      "startMs": 2949200,
+      "tier": "light",
+      "text": "Behind him, Lasse walks up with his big green backpack. He stops at the water. Magnus gets to his feet."
+    },
+    {
+      "id": "lasse-stares",
+      "startMs": 2969400,
+      "tier": "standard",
+      "text": "Lasse frowns at him."
+    },
+    {
+      "id": "magnus-looks-down",
+      "startMs": 2989000,
+      "tier": "standard",
+      "text": "Magnus lowers his eyes."
+    },
+    {
+      "id": "magnus-lies",
+      "startMs": 2996000,
+      "tier": "standard",
+      "text": "Magnus glances away, then back."
+    },
+    {
+      "id": "searches",
+      "startMs": 3019000,
+      "tier": "standard",
+      "text": "He looks aside, then down."
+    },
+    {
+      "id": "lasse-wary",
+      "startMs": 3046200,
+      "tier": "standard",
+      "text": "Lasse studies his face."
+    },
+    {
+      "id": "set-off",
+      "startMs": 3082000,
+      "tier": "light",
+      "text": "Magnus fetches his holdall. Lasse smiles, and they walk away from the lake together."
+    },
+    {
+      "id": "cross-square",
+      "startMs": 3098500,
+      "tier": "light",
+      "text": "They cross a wide paved square, crowded with travellers, to an old railway station."
+    },
+    {
+      "id": "magnus-platform",
+      "startMs": 3114800,
+      "tier": "light",
+      "text": "Magnus steps out onto a covered platform and walks up and down. He leans on a railing, arms folded."
+    },
+    {
+      "id": "beggar",
+      "startMs": 3128800,
+      "tier": "light",
+      "text": "A man sits on the ground beside him, his back to the wall. Magnus fingers the pendant at his neck, glances down and turns away."
+    },
+    {
+      "id": "beggar-watches",
+      "startMs": 3144400,
+      "tier": "standard",
+      "text": "The man looks up at him."
+    },
+    {
+      "id": "leave-station",
+      "startMs": 3190000,
+      "tier": "light",
+      "text": "Magnus shoulders his holdall and walks off. Lasse looks back at the man on the ground, then follows."
+    },
+    {
+      "id": "bench-wait",
+      "startMs": 3203600,
+      "tier": "light",
+      "text": "At a bigger station, they wait on a bench. A train pulls out behind them. Neither speaks."
+    },
+    {
+      "id": "train-seats",
+      "startMs": 3221900,
+      "tier": "light",
+      "text": "On a train, they sit face to face at the window. Lasse gazes out. Magnus rests his head back."
+    },
+    {
+      "id": "opens-eyes",
+      "startMs": 3237800,
+      "tier": "standard",
+      "text": "Magnus opens his eyes."
+    },
+    {
+      "id": "lasse-smiles-window",
+      "startMs": 3306000,
+      "tier": "standard",
+      "text": "Lasse smiles at the window."
+    },
+    {
+      "id": "lasse-turns",
+      "startMs": 3387600,
+      "tier": "standard",
+      "text": "Lasse turns to face him."
+    },
+    {
+      "id": "sunlight",
+      "startMs": 3443200,
+      "tier": "standard",
+      "text": "Low sun lights up Lasse's face."
+    },
+    {
+      "id": "train-hours",
+      "startMs": 3449800,
+      "tier": "light",
+      "text": "The green and cream train cuts through woods and fields. They nod in their seats."
+    },
+    {
+      "id": "dreams-runa",
+      "startMs": 3463600,
+      "tier": "light",
+      "text": "Lasse dozes. Runa, in a yellow top, rests her chin on the back of a seat, eyes lowered. Then she is gone. He sleeps on."
+    },
+    {
+      "id": "get-off",
+      "startMs": 3478800,
+      "tier": "light",
+      "text": "The train stands at a long, empty platform. They climb down with their bags. Magnus strides ahead, then looks round, smiling."
+    },
+    {
+      "id": "walk-platform",
+      "startMs": 3512400,
+      "tier": "light",
+      "text": "The train pulls out. Side by side they walk the length of the platform."
+    },
+    {
+      "id": "village-shop",
+      "startMs": 3527600,
+      "tier": "light",
+      "text": "A village in evening sun. They climb some steps to a brick shop and go in."
+    },
+    {
+      "id": "buying",
+      "startMs": 3543900,
+      "tier": "light",
+      "text": "Lasse picks out fruit at the counter. Magnus takes two bottles of beer from a crate and turns one in his hand."
+    },
+    {
+      "id": "riverbank",
+      "startMs": 3568400,
+      "tier": "light",
+      "text": "They leave. Under a pink sky, they sit side by side on the grass by a river."
+    },
+    {
+      "id": "opens-beer",
+      "startMs": 3584000,
+      "tier": "light",
+      "text": "Magnus opens a beer, flicks the cap away and drinks. Lasse watches him."
+    },
+    {
+      "id": "magnus-looks-away",
+      "startMs": 3615200,
+      "tier": "standard",
+      "text": "Magnus looks away across the river."
+    },
+    {
+      "id": "lasse-smiles",
+      "startMs": 3642900,
+      "tier": "standard",
+      "text": "Lasse smiles."
+    },
+    {
+      "id": "fiddles",
+      "startMs": 3684000,
+      "tier": "standard",
+      "text": "Magnus smiles, then drops his gaze."
+    },
+    {
+      "id": "touches-pendant",
+      "startMs": 3699300,
+      "tier": "standard",
+      "text": "He tucks his pendant inside his T-shirt."
+    },
+    {
+      "id": "they-share-look",
+      "startMs": 3749600,
+      "tier": "standard",
+      "text": "He looks at Lasse from under his brow."
+    },
+    {
+      "id": "drinks-again",
+      "startMs": 3772000,
+      "tier": "light",
+      "text": "Magnus takes another swig and puts the bottle down."
+    },
+    {
+      "id": "pub",
+      "startMs": 3791300,
+      "tier": "light",
+      "text": "Dusk settles over the two of them on the bank. Later, in a small pub, a bald barman polishes a glass."
+    },
+    {
+      "id": "drains",
+      "startMs": 3832000,
+      "tier": "standard",
+      "text": "Magnus empties his beer glass."
+    },
+    {
+      "id": "lasse-leaves-pub",
+      "startMs": 3870600,
+      "tier": "light",
+      "text": "Lasse gets up and walks out. Magnus watches him go."
+    },
+    {
+      "id": "magnus-drinks",
+      "startMs": 3877400,
+      "tier": "light",
+      "text": "Alone at the table, Magnus smokes. The barman brings beer and a shot. He downs the shot. Another round comes, and another."
+    },
+    {
+      "id": "three-locals",
+      "startMs": 3899200,
+      "tier": "light",
+      "text": "The room is darker. Two young men and a fair-haired woman take the next table. Magnus watches them over his glass."
+    },
+    {
+      "id": "eyes-woman",
+      "startMs": 3914000,
+      "tier": "light",
+      "text": "He swings his chair round and leans back, eyeing the woman. She looks at him."
+    },
+    {
+      "id": "squares-up",
+      "startMs": 3981900,
+      "tier": "light",
+      "text": "The man in red squares up to him."
+    },
+    {
+      "id": "lasse-comes-back",
+      "startMs": 3995200,
+      "tier": "light",
+      "text": "Lasse has come in. Magnus goes out past him. Lasse eyes the group, then follows."
+    },
+    {
+      "id": "sit-back",
+      "startMs": 4006500,
+      "tier": "standard",
+      "text": "The three of them go back to their drinks."
+    },
+    {
+      "id": "lasse-ahead",
+      "startMs": 4036600,
+      "tier": "standard",
+      "text": "Lasse walks on ahead."
+    },
+    {
+      "id": "campfire",
+      "startMs": 4050800,
+      "tier": "light",
+      "text": "Magnus trails after him into the dark. Later, they sit at a campfire outside a small tent."
+    },
+    {
+      "id": "into-tent",
+      "startMs": 4069500,
+      "tier": "light",
+      "text": "Magnus keeps his eyes on the fire. Lasse stands, takes off his coat and crawls into the tent."
+    },
+    {
+      "id": "magnus-by-fire",
+      "startMs": 4085600,
+      "tier": "light",
+      "text": "Magnus sits hunched over the flames. He turns his head towards the tent."
+    },
+    {
+      "id": "letter-falls",
+      "startMs": 4100000,
+      "tier": "light",
+      "text": "He gets up, takes out his small black notebook and wanders off into the dark. On the grass by the fire lies a folded letter, marked: Lazarus."
+    },
+    {
+      "id": "second-fire",
+      "startMs": 4120800,
+      "tier": "light",
+      "text": "Under a gibbous moon, Magnus sits cross-legged at a small fire of his own, the notebook open in his hands."
+    },
+    {
+      "id": "tears-pages",
+      "startMs": 4132000,
+      "tier": "light",
+      "text": "He tears out a page and feeds it to the flames. Then another. Page after page curls and burns."
+    },
+    {
+      "id": "reads-names",
+      "startMs": 4163600,
+      "tier": "standard",
+      "text": "He reads each name before it burns."
+    },
+    {
+      "id": "more-pages",
+      "startMs": 4173000,
+      "tier": "standard",
+      "text": "One more goes in."
+    },
+    {
+      "id": "breaks-down",
+      "startMs": 4182400,
+      "tier": "light",
+      "text": "He presses his clasped hands to his mouth. His brow creases, and his eyes shine in the firelight."
+    },
+    {
+      "id": "empty-tent",
+      "startMs": 4199800,
+      "tier": "light",
+      "text": "Back at the camp, the fire is nearly out. He stoops to look inside the tent and stands up sharply. It is empty."
+    },
+    {
+      "id": "looks-round",
+      "startMs": 4220200,
+      "tier": "standard",
+      "text": "He peers into the night, one way, then the other."
+    },
+    {
+      "id": "stamps-embers",
+      "startMs": 4231000,
+      "tier": "light",
+      "text": "He feels inside his jacket, looks down, then kicks at the embers."
+    },
+    {
+      "id": "payphone",
+      "startMs": 4242800,
+      "tier": "light",
+      "text": "A finger punches numbers into a payphone. In a dark bedroom, Runa stirs, a soft toy in her arms."
+    },
+    {
+      "id": "runa-lamp",
+      "startMs": 4252800,
+      "tier": "standard",
+      "text": "She puts on the lamp and grabs her phone."
+    },
+    {
+      "id": "cut-off",
+      "startMs": 4334200,
+      "tier": "light",
+      "text": "Lasse hangs up. Runa lowers her phone."
+    },
+    {
+      "id": "lasse-walks-on",
+      "startMs": 4340000,
+      "tier": "light",
+      "text": "At the roadside, card in hand, Lasse swings on his backpack and hurries off into the night."
+    },
+    {
+      "id": "runa-laptop",
+      "startMs": 4352200,
+      "tier": "light",
+      "text": "Runa's eyes settle on a laptop by the bed. She opens it and dials a number."
+    },
+    {
+      "id": "plane",
+      "startMs": 4386600,
+      "tier": "light",
+      "text": "A plane climbs away from a runway."
+    },
+    {
+      "id": "three-journeys",
+      "startMs": 4392600,
+      "tier": "light",
+      "text": "Magnus sits alone at the window of a bus. Lasse rides in the front of a small red car, a woman at the wheel. His face is in the wing mirror."
+    },
+    {
+      "id": "dropped-off",
+      "startMs": 4404800,
+      "tier": "light",
+      "text": "The car lets him out on a country lane and drives on. He heads off on foot."
+    },
+    {
+      "id": "plane-lands",
+      "startMs": 4418800,
+      "tier": "light",
+      "text": "A plane comes in to land under broken cloud. Magnus sleeps, his head against the seat. A train tears past."
+    },
+    {
+      "id": "runa-waits",
+      "startMs": 4440800,
+      "tier": "light",
+      "text": "Sunlight. In a blue hairband and a long leather coat, Runa sits waiting on the step of a wooden church, chin in her hand."
+    },
+    {
+      "id": "lasse-street",
+      "startMs": 4450500,
+      "tier": "light",
+      "text": "Across the road, Lasse trudges along the pavement with his backpack."
+    },
+    {
+      "id": "reunion",
+      "startMs": 4467300,
+      "tier": "light",
+      "text": "She flings her arms round his neck. He buries his face in her shoulder."
+    },
+    {
+      "id": "face-in-hands",
+      "startMs": 4491000,
+      "tier": "standard",
+      "text": "She takes his face in her hands."
+    },
+    {
+      "id": "fetch-bag",
+      "startMs": 4514000,
+      "tier": "light",
+      "text": "She picks up her bright blue bag and leads him round the corner."
+    },
+    {
+      "id": "fence",
+      "startMs": 4523600,
+      "tier": "light",
+      "text": "They sit down against a wooden fence and hold each other tight. Lasse draws back and stares at the ground."
+    },
+    {
+      "id": "runa-listens",
+      "startMs": 4547000,
+      "tier": "standard",
+      "text": "Runa leans in."
+    },
+    {
+      "id": "forest",
+      "startMs": 4671600,
+      "tier": "light",
+      "text": "Later, Lasse leads the way through thick autumn woods, his backpack on. Runa follows with the blue bag on her shoulder."
+    },
+    {
+      "id": "forest-on",
+      "startMs": 4687000,
+      "tier": "light",
+      "text": "Fallen leaves lie deep between the trees. He stops, looks about and picks a direction."
+    },
+    {
+      "id": "runa-rests",
+      "startMs": 4712400,
+      "tier": "light",
+      "text": "Runa sinks down at the foot of a tree, hugging her bag. Lasse stands over her."
+    },
+    {
+      "id": "turns-back",
+      "startMs": 4772600,
+      "tier": "standard",
+      "text": "He has walked on. He turns round."
+    },
+    {
+      "id": "kiss-forehead",
+      "startMs": 4803000,
+      "tier": "light",
+      "text": "Crouching by her, he smiles. She smiles back. He kisses her forehead."
+    },
+    {
+      "id": "trek-on",
+      "startMs": 4812600,
+      "tier": "light",
+      "text": "He pulls her to her feet, and hand in hand they press on through the trees."
+    },
+    {
+      "id": "ruin",
+      "startMs": 4827400,
+      "tier": "light",
+      "text": "They come out into a sunny clearing and cross the grass to a ruined brick building. Its roof is a few charred beams."
+    },
+    {
+      "id": "peer-in",
+      "startMs": 4843400,
+      "tier": "standard",
+      "text": "They stop at a gap in the wall and look in."
+    },
+    {
+      "id": "settle-in",
+      "startMs": 4920000,
+      "tier": "light",
+      "text": "Lasse gives a small smile and goes in. Runa follows. They put down their bags among the weeds, near a crumpled red blanket."
+    },
+    {
+      "id": "fiery-sunset",
+      "startMs": 4940400,
+      "tier": "light",
+      "text": "The sun goes down behind black clouds edged with fire."
+    },
+    {
+      "id": "runa-wakes",
+      "startMs": 4953200,
+      "tier": "light",
+      "text": "Morning. Runa wakes on the ground under the red blanket. Lasse's backpack is there. Lasse is not. She sits up and looks round."
+    },
+    {
+      "id": "stranger",
+      "startMs": 4975000,
+      "tier": "light",
+      "text": "Outside, among standing stones, she sits smoking. A man in a black woollen hat and army-green jacket comes out of the trees."
+    },
+    {
+      "id": "teemu-close",
+      "startMs": 5071400,
+      "tier": "standard",
+      "text": "He thrusts his face close to hers."
+    },
+    {
+      "id": "teemu-goes",
+      "startMs": 5085500,
+      "tier": "light",
+      "text": "He walks away across the grass."
+    },
+    {
+      "id": "runa-follows",
+      "startMs": 5098600,
+      "tier": "light",
+      "text": "He heads into the trees. Runa goes after him."
+    },
+    {
+      "id": "lasse-finds-bag",
+      "startMs": 5107400,
+      "tier": "light",
+      "text": "Lasse walks alone through long grass below a cliff. He comes to a dark holdall and a flattened tent, and squats down to look."
+    },
+    {
+      "id": "magnus-behind",
+      "startMs": 5126600,
+      "tier": "light",
+      "text": "Magnus comes up behind him."
+    },
+    {
+      "id": "teemu-arrives",
+      "startMs": 5210000,
+      "tier": "light",
+      "text": "Teemu strides towards them."
+    },
+    {
+      "id": "teemu-falls",
+      "startMs": 5232000,
+      "tier": "light",
+      "text": "Teemu lunges with a blade. Magnus throws him down. Teemu lies still."
+    },
+    {
+      "id": "runa-there",
+      "startMs": 5240600,
+      "tier": "light",
+      "text": "Runa has come. Lasse kneels over his father, head bowed."
+    },
+    {
+      "id": "over-body",
+      "startMs": 5254600,
+      "tier": "light",
+      "text": "Lasse's shoulders shake. Runa crouches and puts an arm round him. Darkness closes in."
+    },
+    {
+      "id": "lake-three",
+      "startMs": 5267000,
+      "tier": "light",
+      "text": "A wide, grey lake. The three of them look out over it from the bank, Runa standing between the two men."
+    },
+    {
+      "id": "faces",
+      "startMs": 5282000,
+      "tier": "standard",
+      "text": "Lasse's face is blank and pale."
+    },
+    {
+      "id": "lasse-tear",
+      "startMs": 5300000,
+      "tier": "standard",
+      "text": "A tear runs down Lasse's cheek."
+    },
+    {
+      "id": "runa-kneels",
+      "startMs": 5323000,
+      "tier": "light",
+      "text": "They stay as they are, not speaking. Then Runa bends down beside Lasse and puts her arm round him."
+    },
+    {
+      "id": "walk-away",
+      "startMs": 5342400,
+      "tier": "light",
+      "text": "She helps him up. Arms round each other, they climb the slope, away from the lake. Magnus stays sitting on the grass."
+    },
+    {
+      "id": "small-figures",
+      "startMs": 5361000,
+      "tier": "standard",
+      "text": "The two figures grow small against the sky."
+    },
+    {
+      "id": "vial",
+      "startMs": 5371500,
+      "tier": "light",
+      "text": "Magnus takes something from his jacket: a small vial with a yellow cap."
+    },
+    {
+      "id": "vial-look",
+      "startMs": 5381000,
+      "tier": "light",
+      "text": "He holds it up and looks out at the water. Then he looks at the vial."
+    },
+    {
+      "id": "fades-to-lake",
+      "startMs": 5394500,
+      "tier": "light",
+      "text": "Slowly he fades, until only the lake is left, under heavy cloud."
+    },
+    {
+      "id": "title-end",
+      "startMs": 5410500,
+      "tier": "light",
+      "text": "Title: Valkaama."
+    },
+    {
+      "id": "credit-director",
+      "startMs": 5422500,
+      "tier": "light",
+      "text": "A film by Tim Baumann. Based on a novel by Hendrik Behnisch."
+    },
+    {
+      "id": "credit-cast",
+      "startMs": 5433500,
+      "tier": "light",
+      "text": "Starring Rafał Fudalej as Lasse, Matylda Baczyńska as Runa and Maciej Maciejewski as Magnus."
+    },
+    {
+      "id": "credit-music",
+      "startMs": 5446800,
+      "tier": "light",
+      "text": "Music by Michael Georgi, Matthias Blazejak and audioscapist."
+    },
+    {
+      "id": "credit-more",
+      "startMs": 5456500,
+      "tier": "light",
+      "text": "With Wiktor Loga-Skarczewski as Ari, Marta Ledwoń as the mother and Michał Kocurek as the father."
+    },
+    {
+      "id": "credit-story",
+      "startMs": 5478000,
+      "tier": "light",
+      "text": "Story by Hendrik Behnisch. Written, directed and produced by Tim Baumann."
+    },
+    {
+      "id": "credit-songs",
+      "startMs": 5506000,
+      "tier": "light",
+      "text": "Songs: Elusive Bonds, by Abandoned in August. Crossroads, by Lars P. Bordiehn."
+    },
+    {
+      "id": "last-sunset",
+      "startMs": 5565000,
+      "tier": "light",
+      "text": "A red sun sinks into mist behind a bridge."
+    },
+    {
+      "id": "ad-credit",
+      "startMs": 5577000,
+      "tier": "light",
+      "text": "Open Source Movie. Audio description written by AI tools and spoken by a synthetic voice."
+    }
+  ]
+}
