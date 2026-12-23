@@ -19,11 +19,11 @@
   "changes": "Sound only: the English project's soundtrack mixed down to a stereo audio file and encoded as AAC at 256 kb/s. The picture is left out. Nothing is added to the sound and nothing is cut from it.",
   "audio": {
     "file": "the-deadline-e1.m4a",
-    "bytes": 2387094,
-    "sha256": "6bd481e698bf938fa37b426960a05333fea8a976a89b6e43c1d062f437950f93",
+    "bytes": 2392971,
+    "sha256": "33915329de2c5d9ec0e30ccc1cf07ddb0db77068146e2bbe25ca26e502d87f7c",
     "durationMs": 76750,
     "codec": "aac",
     "channels": 2,
-    "madeWith": "editions/the-deadline-e1/build.sh with Blender 2.79b (sound.mixdown of the whole timeline, 48 kHz 24-bit WAV) and ffmpeg 6.1.1 (-c:a aac -b:a 256k -ar 48000 -movflags +faststart -map_metadata -1)"
+    "madeWith": "editions/the-deadline-e1/build.sh with Blender 2.79b (sound.mixdown of the whole timeline, 48 kHz 24-bit WAV) and ffmpeg 6.1.1 (-c:a aac -b:a 256k -ar 48000 -movflags +faststart -map_metadata -1). The delivery tool then added a signed C2PA provenance label (a 5,877-byte uuid box); the sound is bit for bit what build.sh makes."
   }
 }
