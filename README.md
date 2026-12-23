@@ -29,7 +29,7 @@ published.
 
 | Script | Film | Script licence | Covers |
 | --- | --- | --- | --- |
-| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 68 descriptions |
+| [`tears-of-steel-en`](descriptions/tears-of-steel-en/description.json) | "Tears of Steel", (CC) Blender Foundation, mango.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 69 descriptions |
 | [`sintel-en`](descriptions/sintel-en/description.json) | "Sintel", © copyright Blender Foundation, durian.blender.org, CC BY 3.0 | CC BY 4.0 | The whole film: 108 descriptions |
 | [`paywall-the-business-of-scholarship-en`](descriptions/paywall-the-business-of-scholarship-en/description.json) | "Paywall: The Business of Scholarship", Jason Schmitt, Utopian Turtletop Productions, CC BY 4.0 | CC BY 4.0 | The whole film: 144 descriptions |
 

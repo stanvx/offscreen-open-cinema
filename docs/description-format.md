@@ -55,7 +55,7 @@ The end times in all three copies are proposed: a tool worked them out and no li
 them. Check these lines first, because speech was detected before a normal read of them ends:
 
 - `tears-of-steel-en`: `mango-juice-tower`, `image-shatters`, `credits-other-follow`, `robot-heap`
-- `sintel-en`: `lone-traveller`, `shelter-nursing`, `nest-dragon-eye-opens`, `sintel-runs-at-dragon`,
+- `sintel-en`: `lone-traveller`, `nest-dragon-eye-opens`, `sintel-runs-at-dragon`,
   `dragon-stops-short`, `reflection-background-shifts`, `sintel-grey-streaked-hair`,
   `sintel-runs-for-mouth`
 

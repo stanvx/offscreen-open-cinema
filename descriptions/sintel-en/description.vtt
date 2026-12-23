@@ -127,12 +127,12 @@ kneels-reaching
 She kneels, reaching out.
 
 small-dragon-snout
-00:03:21.400 --> 00:03:24.300
+00:03:21.400 --> 00:03:24.650
 It stretches its snout to her fingertips.
 
 shelter-nursing
-00:03:24.500 --> 00:03:26.380
-She nurses it in a ruin.
+00:03:24.850 --> 00:03:26.380
+Later, in a ruin.
 
 bandage-gash
 00:03:32.000 --> 00:03:43.800
@@ -339,7 +339,7 @@ sintel-runs-at-dragon
 She scrambles up and runs for her sword.
 
 sintel-knocked-down
-00:09:40.300 --> 00:09:46.700
+00:09:41.100 --> 00:09:46.700
 Sintel swings; its head hurls her into the crystals.
 
 dragon-jaws-over-her
@@ -351,12 +351,12 @@ dragon-stops-short
 It noses her back, watching.
 
 sintel-springs-up
-00:09:59.300 --> 00:10:06.600
+00:09:59.300 --> 00:10:06.000
 Sintel grabs her sword and stabs its neck.
 
 sintel-over-fallen-dragon
-00:10:06.800 --> 00:10:13.600
-Sintel raises her sword point-down over the fallen dragon. Its red eye looks up.
+00:10:06.200 --> 00:10:13.600
+She raises her sword over the fallen dragon and hesitates. Its red eye looks up.
 
 sintel-kills-dragon
 00:10:13.800 --> 00:10:20.380
@@ -430,9 +430,9 @@ end-credits-black
 00:12:24.300 --> 00:12:26.060
 End credits.
 
-credits-tabletop
-00:13:41.400 --> 00:13:46.440
-Credits scroll over a table strewn with props and sketches.
+description-credit
+00:13:40.200 --> 00:13:46.440
+Audio description written by AI tools and spoken by a synthetic voice.
 
 song-credit
 00:14:37.400 --> 00:14:45.800
