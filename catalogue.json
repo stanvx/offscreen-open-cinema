@@ -57,6 +57,36 @@
         "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/sintel-e1/sintel-e1.m4a"
       },
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "valkaama-e1",
+      "title": "Valkaama",
+      "releaseYear": 2010,
+      "language": "en",
+      "licence": "CC-BY-SA-3.0",
+      "licenceEvidence": [
+        "https://www.valkaama.com/index.php?page=valkaama",
+        "https://www.valkaama.com/index.php?page=movie&l=en",
+        "https://www.valkaama.com/index.php?page=music&l=en"
+      ],
+      "attribution": "\"Valkaama\", a film by Tim Baumann, based on a novel by Hendrik Behnisch (valkaama.com). © 2010 tVt. Music by Michael Georgi, Matthias Blazejak and audioscapist. Songs: \"Elusive Bonds\" by Abandoned in August and \"Crossroads\" by Lars P. Bordiehn. CC BY-SA 3.0.",
+      "excluded": "The maker excludes nothing from the film's licence; the site's team photos are CC BY-ND and are not used here. The credits say the film uses sounds from soundsnap.com and five from freesound.org (dkustic 57752, HerbertBoland 32731, inchadney 11485, orehek 30666, Pogotron 60848). They are in the soundtrack as the maker released it.",
+      "source": {
+        "url": "https://www.valkaama.com/media/movie/Valkaama_720p.mkv",
+        "file": "Valkaama_720p.mkv"
+      },
+      "changes": "Sound only: the film's soundtrack with Michael Georgi's music, from the maker's 720p file, encoded as stereo AAC. The picture is left out. The maker's file loses 1.28 seconds of sound at 37:34; those seconds are taken from the maker's own AVI of the same film. Nothing else is added or cut, and the timing is unchanged. Contains suicide, sex and strong language.",
+      "audio": {
+        "file": "valkaama-e1.m4a",
+        "bytes": 177151026,
+        "sha256": "d09980147fc727da779120d81b454cc70923f5f12f4cc2f5850c864521fcc83e",
+        "durationMs": 5585685,
+        "codec": "aac",
+        "channels": 2,
+        "madeWith": "ffmpeg 6.1.1 and numpy, by build.sh and patch.py beside this record",
+        "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/valkaama-e1/valkaama-e1.m4a"
+      },
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
   ]
 }
