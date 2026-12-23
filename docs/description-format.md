@@ -51,7 +51,7 @@ different moment.
 - Its first `NOTE` gives both credits. No block is longer than 1,000 characters, because Able
   Player refuses the whole file if one is.
 
-The end times in all three copies are proposed: a tool worked them out and no listener has checked
+The end times in all four copies are proposed: a tool worked them out and no listener has checked
 them. Check these lines first, because speech was detected before a normal read of them ends:
 
 - `tears-of-steel-en`: `mango-juice-tower`, `image-shatters`, `credits-other-follow`, `robot-heap`
@@ -61,6 +61,9 @@ them. Check these lines first, because speech was detected before a normal read 
 
 In `paywall-the-business-of-scholarship-en`, 127 of the 144 ends are estimated at 165 words a minute,
 because its talk is nearly continuous.
+
+In `valkaama-en`, every end is estimated at 14 characters a second. Check `teemu-falls` first: it
+starts in a gap in the shouting and runs on over it.
 
 `tools/check.py` refuses a copy whose ids, starts or text differ from `description.json`. Change
 both together.
