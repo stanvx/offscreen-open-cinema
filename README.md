@@ -14,7 +14,7 @@ is NonCommercial or NoDerivatives.
 
 | Edition | Film | Licence | State |
 | --- | --- | --- | --- |
-| [`the-deadline-e1`](editions/the-deadline-e1/edition.json) | "The Deadline" by Tamara Khudyakova and Ilya Goryuch | CC BY 4.0 | In preparation |
+| [`the-deadline-e1`](editions/the-deadline-e1/edition.json) | "The Deadline" by Tamara Khudyakova and Ilya Goryuch | CC BY 4.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/the-deadline-e1) |
 | [`paywall-the-business-of-scholarship-e1`](editions/paywall-the-business-of-scholarship-e1/edition.json) | "Paywall: The Business of Scholarship" by Jason Schmitt, Utopian Turtletop Productions | CC BY 4.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/paywall-the-business-of-scholarship-e1) |
 | [`sintel-e1`](editions/sintel-e1/edition.json) | "Sintel", Blender Foundation (durian.blender.org) | CC BY 3.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/sintel-e1) |
 | [`valkaama-e1`](editions/valkaama-e1/edition.json) | "Valkaama" by Tim Baumann, tVt (valkaama.com). Contains suicide, sex and strong language | CC BY-SA 3.0 | [Released](https://github.com/stanvx/offscreen-open-cinema/releases/tag/valkaama-e1) |
