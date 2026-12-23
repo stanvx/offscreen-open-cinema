@@ -43,6 +43,9 @@ editions/<id>/edition.json           The record: film, makers, licence and where
 catalogue.json                       Generated: the published editions, each with its file's address
 descriptions/<id>/description.json   A description script: the text, its times and both licences
 descriptions/<id>/description.vtt    The same script as WebVTT, for web players
+sources/sources.json                 The script sources the Offscreen app offers a listener
+sources/open-cinema/                 Generated: the scripts above, as a source the app can read
+docs/script-sources.md               Who can be on that list, and how to ask
 docs/edition-format.md               Every field of an edition record
 docs/description-format.md           Every field of a description script
 docs/making-an-edition.md            How an edition is made, checked and released

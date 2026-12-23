@@ -3,7 +3,7 @@
 the editions.
 
     python3 tools/check.py           check
-    python3 tools/check.py --write   regenerate catalogue.json, then check
+    python3 tools/check.py --write   regenerate catalogue.json and sources/open-cinema/, then check
 
 Standard library only.
 """
@@ -14,6 +14,9 @@ import re
 import sys
 import tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sources  # noqa: E402
 
 REPO = "stanvx/offscreen-open-cinema"
 SCHEMA_VERSION = 1
@@ -314,6 +317,44 @@ def render(value):
     return json.dumps(value, indent=2, ensure_ascii=False) + "\n"
 
 
+def check_sources(root, descriptions, write):
+    """Errors in the public list of script sources, or in this repository's own source."""
+    target = root / "sources" / "sources.json"
+    if not (target.exists() or target.is_symlink()):
+        return []
+    if error := validate_path(root, target, "sources/sources.json"):
+        return [error]
+    try:
+        listed = json.loads(read_text_nofollow(target))
+    except (ValueError, OSError) as error:
+        return [f"sources/sources.json: {error}"]
+    errors = sources.check_list(listed, LICENCES, shape, https)
+    if errors:
+        return errors
+    vtts = {}
+    for folder in descriptions:
+        path = root / "descriptions" / folder / "description.vtt"
+        if path.exists():
+            vtts[folder] = read_text_nofollow(path)
+    wanted = sources.own_files(descriptions, vtts)
+    for name, content in wanted.items():
+        path = root / name
+        if error := validate_path(root, path, name):
+            errors.append(error)
+        elif write:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            write_text_atomic(root, path, content)
+        elif not path.is_file() or read_text_nofollow(path) != content:
+            errors.append(f"{name} is out of date: run python3 tools/check.py --write")
+    own = root / sources.OWN
+    extra = [p.relative_to(root).as_posix() for p in own.rglob("*") if not p.is_dir()]
+    errors += [f"{name}: not made from descriptions/" for name in sorted(extra) if name not in wanted]
+    offered = {Path(name).stem for name in wanted if "/tracks/imdb/" in name}
+    if offered != sources.own_films(listed):
+        errors.append("sources/sources.json: its films must be exactly those sources/open-cinema/ offers")
+    return errors
+
+
 def check(root, write=False):
     editions, errors = load(root, "edition")
     descriptions, unreadable = load(root, "description")
@@ -333,6 +374,9 @@ def check(root, write=False):
                 except (OSError, UnicodeError) as error:
                     problems.append(f"{label}: {error}")
         errors += problems
+    if errors:
+        return errors
+    errors += check_sources(root, descriptions, write)
     if errors:
         return errors
     wanted = render(catalogue(editions))
