@@ -1,0 +1,59 @@
+WEBVTT
+Kind: descriptions
+Language: en
+
+NOTE offscreen-track
+{
+ "schema": 1,
+ "id": "sample-film-en",
+ "revision": 1,
+ "kind": "description-script",
+ "language": "en",
+ "work": {
+  "title": "Sample Film",
+  "year": 2012,
+  "kind": "film",
+  "ids": {
+   "wikidata": "Q12345",
+   "imdb": "tt1234567"
+  }
+ },
+ "release": {
+  "label": "Test tone, 8 seconds",
+  "durationMs": 8000,
+  "frameRate": "24"
+ },
+ "provenance": {
+  "script": "ai-assisted",
+  "voice": "on-device"
+ },
+ "credits": {
+  "writers": [
+   "A. Describer"
+  ],
+  "qualityControl": [
+   "B. Listener"
+  ],
+  "method": "Written by a person from an AI draft. Checked by a blind reviewer."
+ },
+ "densities": [
+  "light",
+  "standard"
+ ],
+ "rights": {
+  "licence": "CC-BY-4.0",
+  "attribution": "Description of Sample Film by A. Describer. CC BY 4.0."
+ }
+}
+
+small-boat
+00:00:00.500 --> 00:00:02.400
+<c.light>A boy rows a small boat.</c>
+
+purple-limbs
+00:00:03.000 --> 00:00:05.200
+Purple arms &amp; legs lie loose in the boat.
+
+the-shore
+00:00:05.600 --> 00:00:07.600
+The shore is a line of black rock under a white sky.

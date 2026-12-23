@@ -2,7 +2,8 @@
 
 A script source is a website that publishes description scripts for the Offscreen app. This list,
 [`sources/sources.json`](../sources/sources.json), is the one the app offers a listener. Nobody has to
-be on it: a listener can also add any source by its address.
+be on it: a listener can also add any source by its address. [Making a script source](making-a-source.md)
+says how to build one.
 
 ## The rule
 
@@ -37,7 +38,7 @@ stops the app offering it. It does not remove it from phones that have already a
 
 Open a pull request that adds an entry to `sources/sources.json`, then run
 `python3 tools/check.py`. A maintainer checks each film's licence page, then reads every script the
-source offers with Offscreen's own source check.
+source offers with `tools/source-check.mjs`.
 
 | Field | Meaning |
 | --- | --- |
