@@ -57,6 +57,36 @@
         "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/sintel-e1/sintel-e1.m4a"
       },
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "the-deadline-e1",
+      "title": "The Deadline",
+      "releaseYear": 2018,
+      "language": "en",
+      "licence": "CC-BY-4.0",
+      "licenceEvidence": [
+        "https://morevnaproject.org/shorts/deadline/",
+        "https://gitlab.com/OpenSourceAnimation/deadline/-/blob/e7c4dfc092f1aaa0ea80d55ff975b611afe3c1b4/LICENCE"
+      ],
+      "attribution": "\"The Deadline\" by Tamara Khudyakova and Ilya Goryuch. Directed by Konstantin Dmitriev. Voicing and sound design by Stas Kholodilin. Made at Morevna School, published by Morevna Project (morevnaproject.org/shorts/deadline). CC BY 4.0. Music: \"Over the Northern Mountains\" and \"Departures\" by Mattias Westlund, CC BY 3.0. Sound effects from Freesound: \"cartoon_siren_whistle_001.wav\" by soundscalpel.com, CC BY 3.0; \"Wind.wav\" by Cyril Laurier and \"Impact-LeatherBelt-001.wav\" by DWOBoyle, CC BY 4.0; and others by mariallinas, queen_westeros, PimFeijen, AlineAudio, dikolson, devlab, Adam_N, Twisted_Euphoria and straget, as the film credits them.",
+      "excluded": "The licensor excludes fonts, all logos (including the Morevna School logo and the Creative Commons logo) and associated trademarks from the licence. This edition is sound only and carries none of them.",
+      "source": {
+        "url": "https://gitlab.com/OpenSourceAnimation/deadline",
+        "revision": "e7c4dfc092f1aaa0ea80d55ff975b611afe3c1b4",
+        "file": "project-deadline-eng.blend"
+      },
+      "changes": "Sound only: the English project's soundtrack mixed down to a stereo audio file and encoded as AAC at 256 kb/s. The picture is left out. Nothing is added to the sound and nothing is cut from it.",
+      "audio": {
+        "file": "the-deadline-e1.m4a",
+        "bytes": 2387094,
+        "sha256": "6bd481e698bf938fa37b426960a05333fea8a976a89b6e43c1d062f437950f93",
+        "durationMs": 76750,
+        "codec": "aac",
+        "channels": 2,
+        "madeWith": "editions/the-deadline-e1/build.sh with Blender 2.79b (sound.mixdown of the whole timeline, 48 kHz 24-bit WAV) and ffmpeg 6.1.1 (-c:a aac -b:a 256k -ar 48000 -movflags +faststart -map_metadata -1)",
+        "url": "https://github.com/stanvx/offscreen-open-cinema/releases/download/the-deadline-e1/the-deadline-e1.m4a"
+      },
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
