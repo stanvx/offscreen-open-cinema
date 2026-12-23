@@ -6,7 +6,7 @@ NOTE offscreen-track
 {
  "schema": 1,
  "id": "sintel-en",
- "revision": 1,
+ "revision": 2,
  "kind": "description-script",
  "language": "en",
  "work": {
@@ -390,7 +390,7 @@ dragon-stops-short
 <c.light>It noses her back, watching.</c>
 
 sintel-springs-up
-00:09:59.300 --> 00:10:06.000
+00:09:59.000 --> 00:10:06.000
 Sintel grabs her sword and stabs its neck.
 
 sintel-over-fallen-dragon
