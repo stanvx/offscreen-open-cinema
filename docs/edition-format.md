@@ -10,7 +10,7 @@ unknown field, so a misspelt one cannot pass.
 | `title` | yes | The film's title as its makers write it |
 | `releaseYear` | no | The year the film was first released, when the rights holder states it or its release post is dated |
 | `language` | yes | The language spoken in this edition, as a BCP 47 tag (`en`) |
-| `licence` | yes | The film's licence as an [SPDX identifier](https://spdx.org/licenses/). One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0` |
+| `licence` | yes | The film's licence as an [SPDX identifier](https://spdx.org/licenses/). One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0` |
 | `licenceEvidence` | yes | The https pages where the rights holder states that licence. Pin a commit where the host allows it |
 | `attribution` | yes | The credit to give, using the licensor's own wording where it gives one |
 | `excluded` | no | Anything the licensor keeps out of the licence (logos, fonts, music), and why this edition is clear of it |

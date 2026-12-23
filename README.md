@@ -92,4 +92,4 @@ development.
 
 The tools and edition records in this repository are under [Apache 2.0](LICENSE). Each sound file
 is under its film's licence, named in its record. Each description script is under the licence
-named in its record, CC BY 4.0 so far. The films belong to their makers.
+named in its record, CC BY 4.0 or CC BY-SA 3.0 so far. The films belong to their makers.

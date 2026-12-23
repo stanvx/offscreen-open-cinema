@@ -24,6 +24,8 @@ LICENCES = {
     "CC-BY-2.5": "https://creativecommons.org/licenses/by/2.5/",
     "CC-BY-3.0": "https://creativecommons.org/licenses/by/3.0/",
     "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC-BY-SA-3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
 }
 ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*-e[1-9][0-9]*$")
 SHA256 = re.compile(r"^[0-9a-f]{64}$")
@@ -171,6 +173,8 @@ def check_description(folder, description):
                 f"{where}: {name} '{licence}' is not one of {sorted(LICENCES)}. "
                 "A NonCommercial or NoDerivatives work cannot be published here."
             )
+    if str(film.get("licence")).startswith("CC-BY-SA-") and not str(description["licence"]).startswith("CC-BY-SA-"):
+        errors.append(f"{where}: a ShareAlike film's description must be ShareAlike too")
     if not all(https(url) for url in film.get("licenceEvidence") or [None]):
         errors.append(f"{where}: every film.licenceEvidence entry must be an https URL")
     if not https(description["timedTo"]):

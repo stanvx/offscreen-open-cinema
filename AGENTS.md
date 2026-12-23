@@ -11,7 +11,9 @@ record that makes each one lawful to share.
   you and linked in `licenceEvidence`. Never widen `LICENCES` in `tools/check.py` to a
   NonCommercial or NoDerivatives licence.
 - A description script is text only. Never commit or release a voice recording of one, and never
-  add a script whose writer has not licensed it under `CC0` or `CC BY`.
+  add a script whose writer has not licensed it under `CC0`, `CC BY` or `CC BY-SA`.
+- A ShareAlike film passes its licence on: its edition keeps the film's licence and its script is
+  `CC BY-SA` too. `tools/check.py` refuses a script that is not.
 - Creating a release, or deleting one, publishes or unpublishes a file. Ask the maintainer first.
 - Nothing private goes in a record, an issue or a commit: no personal email, no server address, no
   notes from other repositories.

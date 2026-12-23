@@ -12,7 +12,7 @@ refuses an unknown field.
 | `id` | The folder name: the film's name in lower case with hyphens, then the language. `tears-of-steel-en` |
 | `title` | The film's title |
 | `language` | The language of the text, as a BCP 47 tag (`en`) |
-| `licence` | The script's own licence, as an SPDX identifier. One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0` |
+| `licence` | The script's own licence, as an SPDX identifier. One of `CC0-1.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-4.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0`. ShareAlike when the film is |
 | `attribution` | The credit to give when you reuse the script |
 | `coverage` | `full` when the script describes the whole film, `sample` when it describes a few moments |
 | `method` | How the text was written and checked, in a sentence or two. Say so if AI tools drafted it, and whether a trained describer reviewed it |

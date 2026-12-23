@@ -105,6 +105,13 @@ class CheckTest(unittest.TestCase):
         root = repo(DESCRIPTION, folder="a-film-en", kind="description")
         self.assertEqual(check.check(root, write=True), [])
 
+    def test_a_sharealike_film_needs_a_sharealike_script(self):
+        film = {**DESCRIPTION["film"], "licence": "CC-BY-SA-3.0"}
+        for licence, passes in (("CC-BY-SA-3.0", True), ("CC-BY-SA-4.0", True), ("CC-BY-4.0", False)):
+            with self.subTest(licence):
+                root = repo({**DESCRIPTION, "film": film, "licence": licence}, "a-film-en", "description")
+                self.assertEqual(check.check(root, write=True) == [], passes)
+
     def test_description_refusals(self):
         first, second = DESCRIPTION["cues"]
         cases = {
