@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "kind": "description-script",
+      "id": "sintel-en",
+      "revision": 1,
+      "language": "en",
+      "writer": "ai",
+      "durationMs": 888032,
+      "licence": "CC-BY-4.0",
+      "url": "../../scripts/sintel-en.vtt"
+    }
+  ]
+}

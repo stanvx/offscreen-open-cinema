@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "kind": "description-script",
+      "id": "paywall-the-business-of-scholarship-en",
+      "revision": 1,
+      "language": "en",
+      "writer": "ai",
+      "durationMs": 3888085,
+      "licence": "CC-BY-4.0",
+      "url": "../../scripts/paywall-the-business-of-scholarship-en.vtt"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "kind": "description-script",
+      "id": "tears-of-steel-en",
+      "revision": 1,
+      "language": "en",
+      "writer": "ai",
+      "durationMs": 734167,
+      "licence": "CC-BY-4.0",
+      "url": "../../scripts/tears-of-steel-en.vtt"
+    }
+  ]
+}

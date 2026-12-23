@@ -5,7 +5,7 @@ title: "Rights: "
 labels: rights
 ---
 
-**Which edition:**
+**Which edition, script or script source:**
 
 **What is wrong:**
 
