@@ -48,6 +48,13 @@ DESCRIPTION = {
         {"id": "street", "startMs": 4000, "tier": "standard", "text": "Rain."},
     ],
 }
+RECAP = {
+    **{key: value for key, value in DESCRIPTION.items() if key not in ("coverage", "cues")},
+    "parts": [
+        {"fromMs": 5000, "toldByMs": 4000, "text": "A door opened. It is raining."},
+        {"fromMs": 9000, "toldByMs": 9000, "text": "It rained. Someone went out."},
+    ],
+}
 VTT = """WEBVTT
 Kind: descriptions
 Language: en
@@ -152,6 +159,28 @@ class CheckTest(unittest.TestCase):
             with self.subTest(name):
                 description = {**copy.deepcopy(DESCRIPTION), **change}
                 root = repo(description, folder="a-film-en", kind="description")
+                self.assertNotEqual(check.check(root, write=True), [])
+
+    def test_a_recap_passes_and_may_tell_up_to_the_moment_it_is_read(self):
+        root = repo(RECAP, folder="a-film-en", kind="recap")
+        self.assertEqual(check.check(root, write=True), [])
+
+    def test_recap_refusals(self):
+        first, second = RECAP["parts"]
+        cases = {
+            "tells what comes later": {"parts": [{**first, "toldByMs": first["fromMs"] + 1}]},
+            "out of order": {"parts": [second, first]},
+            "one sentence": {"parts": [{**first, "text": "A door opened."}]},
+            "no parts": {"parts": []},
+            "no toldByMs": {"parts": [{"fromMs": 5000, "text": first["text"]}]},
+            "time as text": {"parts": [{**first, "fromMs": "5000"}]},
+            "NonCommercial": {"licence": "CC-BY-NC-4.0"},
+            "not ShareAlike": {"film": {**RECAP["film"], "licence": "CC-BY-SA-3.0"}},
+            "cues": {"cues": DESCRIPTION["cues"]},
+        }
+        for name, change in cases.items():
+            with self.subTest(name):
+                root = repo({**copy.deepcopy(RECAP), **change}, folder="a-film-en", kind="recap")
                 self.assertNotEqual(check.check(root, write=True), [])
 
     def check_vtt(self, text):

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "valkaama-en",
+  "title": "Valkaama",
+  "language": "en",
+  "licence": "CC-BY-SA-3.0",
+  "attribution": "Recap of \"Valkaama\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY-SA 3.0.",
+  "method": "Drafted with AI tools by the Offscreen project from the film's audio description and a machine transcript of the soundtrack. Not checked by a person.",
+  "film": {
+    "licence": "CC-BY-SA-3.0",
+    "licenceEvidence": [
+      "https://www.valkaama.com/index.php?page=valkaama",
+      "https://www.valkaama.com/index.php?page=movie&l=en",
+      "https://www.valkaama.com/index.php?page=music&l=en"
+    ],
+    "attribution": "\"Valkaama\", a film by Tim Baumann, based on a novel by Hendrik Behnisch (valkaama.com). © 2010 tVt. Music by Michael Georgi, Matthias Blazejak and audioscapist. Songs: \"Elusive Bonds\" by Abandoned in August and \"Crossroads\" by Lars P. Bordiehn. CC BY-SA 3.0."
+  },
+  "timedTo": "https://www.valkaama.com/media/movie/Valkaama_720p.mkv",
+  "parts": [
+    {
+      "fromMs": 736000,
+      "toldByMs": 730000,
+      "text": "Lasse, a young man who writes poems, has been staying with Runa and helping her to look after her small brother, Max. Runa has found an email in which he says that his time of travelling is coming to an end. He has told her that he will leave within days, and they have quarrelled about it. Elsewhere, a bearded man in black paid a woman for the night. He told her that he saves people from their misery, then shouted at her, and she left."
+    },
+    {
+      "fromMs": 1136000,
+      "toldByMs": 1111000,
+      "text": "Lasse has left Runa and her small brother, Max. He would only say that he has to move on, and he gave her his knitted doll for Max. The bearded man in black is called Magnus, and online he uses the name Lazarus. In a chat he has agreed to meet someone called Soulwalker, today at sunset. Soulwalker needs his help with a wheelchair."
+    },
+    {
+      "fromMs": 1752000,
+      "toldByMs": 1708000,
+      "text": "Magnus has met Soulwalker, a young man in a wheelchair whose name is Ari. On a hilltop at sunset, Ari said that the one person who made his life worth living had left him. Magnus gave him a vial, and Ari drank it and died. Ari had given Magnus the keys to his flat, where he has left him what he calls his legacy. Runa, left behind by Lasse, has been ringing one number after another."
+    },
+    {
+      "fromMs": 2384000,
+      "toldByMs": 2382000,
+      "text": "Lasse told a stranger in a park that he is heading home, and will first meet a companion who cannot travel. Runa has gone looking for Lasse. She learned that he had one close friend, Ari Kielva, and went to Ari's building in Gothenburg. A neighbour told her that Ari is dead, and that it was suicide. She does not know about Magnus, who gave Ari the vial. She and the neighbour are waiting for dark to get into Ari's flat."
+    },
+    {
+      "fromMs": 2935000,
+      "toldByMs": 2932000,
+      "text": "Runa and the neighbour got into Ari's flat, and hid when Magnus let himself in. They watched him read a letter marked Lazarus and take it away with him. Runa found nothing else that helped, and left the neighbour's bed before morning. At home, Magnus had a bitter quarrel with his mother, who says that he and his father ruined her life. He has walked out on her."
+    },
+    {
+      "fromMs": 3463000,
+      "toldByMs": 3448000,
+      "text": "Magnus met Lasse at a lake and said that he was a close friend of Ari. He told Lasse that Ari has gone on ahead and is waiting for them. He has not said that Ari is dead. Lasse believes him, and they have set off together by train. They are going to Valkaama, which Lasse describes as a village far from civilisation, living in harmony with nature. He means to settle there."
+    },
+    {
+      "fromMs": 4242000,
+      "toldByMs": 4230000,
+      "text": "Lasse and Magnus have been travelling to Valkaama together, and Lasse still did not know from Magnus that Ari is dead. On the way, Magnus got drunk in a pub and called Lasse his redeemer, and Lasse went to bed in their tent. Magnus left the letter marked Lazarus lying by the campfire. He went off alone and burned his notebook, page by page, reading out each name. When he came back, the tent was empty and Lasse was gone."
+    },
+    {
+      "fromMs": 4671000,
+      "toldByMs": 4650000,
+      "text": "Lasse left Magnus in the night and rang Runa, saying that he hardly had the strength to go on to Inari in Finland. She flew there, and they met outside a church. Both of them know now that Ari is dead. Lasse told her that his father left him at an orphanage while he built a community here, and later sent him out to see the world. He will not turn back so close to Valkaama. Magnus is on his way north too, alone."
+    },
+    {
+      "fromMs": 4975000,
+      "toldByMs": 4965000,
+      "text": "Lasse has been leading Runa through the woods to look for Valkaama, his father's community. He says that there will be signs to follow, but he has never been there himself. They came to a ruined brick building where someone seems to have been living, and Runa agreed to stay for one night. In the morning she woke alone. Lasse's backpack is still there, but Lasse is not."
+    },
+    {
+      "fromMs": 5107000,
+      "toldByMs": 5105000,
+      "text": "At the ruin where she and Lasse spent the night, Runa has met Teemu, Lasse's father. He speaks of a community of poetry and hard survival. He told her that she is too weak to belong to it, and that Ari, in his wheelchair, would have been unworthy of it. He has gone into the trees to find his son, and Runa has gone after him."
+    },
+    {
+      "fromMs": 5267000,
+      "toldByMs": 5263000,
+      "text": "By a cliff, Lasse found Magnus and asked what he had done to Ari. Magnus said that he had helped him, and that it was Lasse who deserted him. Then Teemu, Lasse's father, came at them, shouting that they were not wanted, and lunged with a blade. Magnus threw him down, and he lay still. Lasse knelt over his father, and Runa put her arm round him."
+    }
+  ]
+}

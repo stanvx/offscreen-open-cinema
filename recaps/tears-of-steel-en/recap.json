@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "tears-of-steel-en",
+  "title": "Tears of Steel",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Recap of \"Tears of Steel\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "method": "Drafted with AI tools by the Offscreen project from the film's audio description and the maker's English subtitles. Not checked by a person.",
+  "film": {
+    "licence": "CC-BY-3.0",
+    "licenceEvidence": [
+      "https://mango.blender.org/sharing/"
+    ],
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  "timedTo": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+  "parts": [
+    {
+      "fromMs": 70000,
+      "toldByMs": 63000,
+      "text": "On a canal bridge, a young man named Thom quarrels with Celia, a young woman with a robot hand. He wants to go to space, and when she presses him he admits that her hand frightens him. She tells him they are done. That was forty years ago. Now a team of technicians replays the quarrel as holograms, and one of them says that the robot's memory is synced and locked."
+    },
+    {
+      "fromMs": 221000,
+      "toldByMs": 220000,
+      "text": "Forty years after Thom and Celia quarrelled on a canal bridge, the city is in ruins and an armoured airship patrols above it. A headline said that a roboticist had created killer robots. In a ruined church, a heavy man with an eyepiece leads a team that is staging something, with Barley keeping watch from the bell tower. A white-haired man has come down to join them, and has said that it is not his fault. The light has just cleared to show a giant robot on a sunlit bridge."
+    },
+    {
+      "fromMs": 330000,
+      "toldByMs": 327000,
+      "text": "In a ruined city, a team is replaying the quarrel that Thom and Celia had on a canal bridge forty years ago. They call it a memory overwrite. The white-haired man is Thom himself, now old, and he has been sent into the scene as his younger self. The giant robot on the bridge has taken Celia's shape. This time he is trying to say something kinder, reading words that float in the air, while Barley keeps watch from the tower."
+    },
+    {
+      "fromMs": 432000,
+      "toldByMs": 431000,
+      "text": "The team is trying to overwrite a robot's memory by replaying the quarrel between Thom and Celia, with old Thom playing his younger self. It has gone badly. He told her that being young was no reason to destroy the world, and she seized him by the jaw. She said that he broke her heart and forgot her on Earth. He told her that he was sorry, but now the team has run out of time."
+    },
+    {
+      "fromMs": 521000,
+      "toldByMs": 520000,
+      "text": "Robots have broken into the ruined church while the team tries to finish overwriting the giant robot's memory of Thom and Celia. Barley has swung out of the bell tower on a rope, firing at them. The overwrite has reached ninety per cent. The team's Captain, the heavy man with the eyepiece, has refused to abort. The robot has opened its claw and let Thom go, and he is telling Celia that the world has changed."
+    },
+    {
+      "fromMs": 588300,
+      "toldByMs": 586000,
+      "text": "Old Thom has faced the giant robot that carried Celia's memory of their quarrel. He told her that the world has changed, and that maybe they can too. The memory overwrite finished, and he put his arms round the robot's head and wept. Around them the smaller robots lurched and fell."
+    }
+  ]
+}
