@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "elephants-dream-en",
+  "title": "Elephants Dream",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Recap of \"Elephants Dream\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "method": "Drafted with AI tools by the Offscreen project from the film's audio description and a machine transcript of the soundtrack. Not checked by a person.",
+  "film": {
+    "licence": "CC-BY-2.5",
+    "licenceEvidence": [
+      "https://www.elephantsdream.org/blog/creative-commons-license-2/"
+    ],
+    "attribution": "© copyright 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org"
+  },
+  "timedTo": "https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov",
+  "parts": [
+    {
+      "fromMs": 78000,
+      "toldByMs": 75000,
+      "text": "Proog, a bald old man in a dark coat, and Emo, a thin young man, are inside a vast machine. They have only just escaped its rushing rods and wheels. Proog says that it is not safe here, and that Emo will see what comes next. He has told Emo to follow him, and led him through black curtains towards a bright doorway."
+    },
+    {
+      "fromMs": 238000,
+      "toldByMs": 235000,
+      "text": "Proog is leading young Emo through a vast machine full of cables and moving walkways. In a small red room, Emo reached for an old telephone, and Proog stopped him. He told Emo that this is no game, and that they could easily die out here. Emo has to learn to listen, he said, to the sounds of the machine and to his own breathing."
+    },
+    {
+      "fromMs": 425000,
+      "toldByMs": 424800,
+      "text": "Proog is still guiding Emo through the machine. He has said that it works like clockwork, and that one move out of place would grind Emo to a pulp. When he asks what Emo can see to either side, the answer is nothing. Emo has asked to go somewhere of his own choosing, and Proog has refused, because it is not safe. Emo says that he has no more questions."
+    },
+    {
+      "fromMs": 508000,
+      "toldByMs": 506000,
+      "text": "Proog and Emo have fallen out. Proog asked why Emo cannot see the beauty of the machine. Emo said that he sees nothing because nothing is there, and called Proog a sick man. When Proog warned him of a trap, Emo began to name wonders of his own all around them, and mocked Proog with them."
+    },
+    {
+      "fromMs": 567000,
+      "toldByMs": 553000,
+      "text": "Emo told Proog that there is nothing in the machine to see, and then conjured wonders of his own to mock him. Proog clutched his head as cables writhed around them. Now Emo lies still among the cables, and Proog crouches over him, still insisting that it is there."
+    }
+  ]
+}

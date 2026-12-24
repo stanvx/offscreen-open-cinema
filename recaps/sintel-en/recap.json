@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "sintel-en",
+  "title": "Sintel",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Recap of \"Sintel\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "method": "Drafted with AI tools by the Offscreen project from the film's audio description and the maker's English subtitles. Not checked by a person.",
+  "film": {
+    "licence": "CC-BY-3.0",
+    "licenceEvidence": [
+      "https://durian.blender.org/sharing/"
+    ],
+    "attribution": "© copyright Blender Foundation | durian.blender.org"
+  },
+  "timedTo": "https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv",
+  "parts": [
+    {
+      "fromMs": 156500,
+      "toldByMs": 156000,
+      "text": "A young woman with short red hair crosses the snowy mountains alone, dragging a sword. A man with a spear leaps at her, and she kills him with it. She collapses in the snow, and next lies in the tent of an old man, who calls her a fool for travelling alone. She tells him that she is searching for a dragon, and that she has been alone for as long as she can remember."
+    },
+    {
+      "fromMs": 353000,
+      "toldByMs": 352000,
+      "text": "In the tent, a young woman has told an old man that she is searching for a dragon. Her story goes back to a walled city, where she picked through rubble for food. There she found a small dragon with a bleeding wing. She nursed it, named it Scales and helped it learn to fly. Then a great dragon snatched Scales out of the air and carried it off into the sunset. She put on her coat and ran after them."
+    },
+    {
+      "fromMs": 470000,
+      "toldByMs": 466000,
+      "text": "The young woman is named Sintel. Long ago she nursed a small dragon, Scales, until a great dragon carried it away. She has searched for it across plains, sand dunes, bamboo forest and mountains, up to the fight in the snow that brought her to the old man's tent. There she says that she has failed. He tells her that these are dragon lands, and that she is closer than she knows."
+    },
+    {
+      "fromMs": 541000,
+      "toldByMs": 538000,
+      "text": "Sintel has spent a long journey searching for Scales, the small dragon that a great dragon took from her. After the old man told her she was close, she climbed to a huge tree on a moonlit slope and went into the cave under its roots. A huge grey dragon was feeding there. She hid until it curled up, then crept past it to a nest. A small dragon in the nest reared up and scrambled away from her."
+    },
+    {
+      "fromMs": 641000,
+      "toldByMs": 638000,
+      "text": "Sintel has come a long way in search of Scales, the small dragon that a great dragon took from her. In a cave under a great tree she found a small dragon, and fought the huge grey one that guarded it. She stabbed it, and as it lay fallen she saw a healed scar on its wing. It was the wound she had once nursed. The dragon she has killed is Scales, grown."
+    },
+    {
+      "fromMs": 687000,
+      "toldByMs": 684000,
+      "text": "Sintel's long search for Scales has ended in a cave, where she killed a huge dragon and then knew it by the scar on its wing. It was Scales, grown. In its blood she saw her own reflection, and her red hair has turned mostly grey. The cave began to fall in on them. She ran out, and boulders sealed it behind her."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "paywall-the-business-of-scholarship-en",
+  "title": "Paywall: The Business of Scholarship",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "attribution": "Recap of \"Paywall: The Business of Scholarship\" by the Offscreen project (github.com/stanvx/offscreen-open-cinema). CC BY 4.0.",
+  "method": "Drafted with AI tools by the Offscreen project from the film's audio description and a machine transcript of the soundtrack. Not checked by a person.",
+  "film": {
+    "licence": "CC-BY-4.0",
+    "licenceEvidence": [
+      "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered",
+      "https://web.archive.org/web/20190531160853/https://paywallthemovie.com/"
+    ],
+    "attribution": "\"Paywall: The Business of Scholarship\", produced and directed by Jason Schmitt, Utopian Turtletop Productions (paywallthemovie.com). CC BY 4.0."
+  },
+  "timedTo": "https://archive.org/download/PaywallTheBusinessOfScholarshipFinalMovieMastered/Paywall%20The%20Business%20of%20Scholarship%20Final%20Movie%20Mastered.mp4",
+  "parts": [
+    {
+      "fromMs": 498000,
+      "toldByMs": 496000,
+      "text": "This documentary asks who profits from academic research. Its speakers say that academic publishers make margins of around 35 per cent, far above Walmart or Toyota, while the authors and reviewers who do the work are not paid. Universities need every journal, so publishers can charge almost what they like, and much of the money comes from taxpayers. Journal prices have risen faster than library budgets for decades."
+    },
+    {
+      "fromMs": 806000,
+      "toldByMs": 804000,
+      "text": "The film has shown how profitable academic publishing is, and now who it shuts out. A man who left his PhD and sells cars can no longer read research in his own field. Another could not afford the papers that might explain his wife's lung clot. A librarian had to turn away graduates who had lost their access. Researchers from Nepal and Venezuela describe managing without the journals that Western universities buy."
+    },
+    {
+      "fromMs": 1254000,
+      "toldByMs": 1246000,
+      "text": "After the stories of people shut out by paywalls, the film turns to open access, the movement for research that is free for anyone to read. Its supporters say that it would speed up discovery. One librarian warns against treating it as a religion and forgetting what it costs. Others describe students who choose what to study by which papers they can get at."
+    },
+    {
+      "fromMs": 1740000,
+      "toldByMs": 1736000,
+      "text": "The film has gone back to the Royal Society in London, which launched the first science journal in 1665, and to a free archive that physicists started in 1991. Supporters of open access say that it brings authors more readers and is no lower in quality. Change has been slow, though. Researchers in developing countries praise open access, but put it near the bottom when they choose a journal, because careers depend on well-known names."
+    },
+    {
+      "fromMs": 2056000,
+      "toldByMs": 2052000,
+      "text": "The film has been asking why researchers do not simply publish in open journals. Careers depend on the impact factor, a score based on how often a journal is cited, and several speakers call it badly flawed. The Royal Society has signed a declaration that scientists should be judged on the work itself. Good papers also lose time being rejected by one journal after another. The Gates Foundation now insists that the research it pays for is open to everyone."
+    },
+    {
+      "fromMs": 2516000,
+      "toldByMs": 2514000,
+      "text": "The film has asked people what they think of Elsevier, the biggest of the publishers. Some say that its prices are too high for Africa, or for public money. Others call it a good contributor that has improved how publishing works. A researcher describes a takedown notice for papers posted at Princeton, which was withdrawn when the university pushed back. British universities paid Elsevier 42 million pounds in 2016, and the film says that it lobbies governments."
+    },
+    {
+      "fromMs": 2878000,
+      "toldByMs": 2872000,
+      "text": "The film has looked at how universities buy journals. Most take a publisher's whole bundle, which librarians compare to cable television, because single titles cost far more. Contracts often forbid them to say what they pay, so no library knows if it has a fair price. One library has stayed with print, and anyone can walk in and read. Some people think that there is already enough money in publishing, and that it only needs to move."
+    },
+    {
+      "fromMs": 3247000,
+      "toldByMs": 3244000,
+      "text": "The film has turned to what could change. The editors of Lingua, an Elsevier journal, planned in secret for two years, then left together and founded an open access journal called Glossa. Others say that open research would let new companies and computers search it for discoveries, such as which drug to take. The Gates Foundation finds that the researchers it funds are growing more comfortable with sharing. One researcher says that the questions about copyright still feel endless."
+    },
+    {
+      "fromMs": 3597000,
+      "toldByMs": 3594000,
+      "text": "The film has reached Sci-Hub, a website that gives away tens of millions of papers without permission. Its creator, Alexandra Elbakyan, says that it opened up knowledge that was locked away. Some call it plain theft, and others call it a sign of how badly publishing has failed. One man has been using it to collect the papers of his late father, a Nobel laureate, so that his own son can know his grandfather's work. Buying them would cost tens of thousands of dollars."
+    },
+    {
+      "fromMs": 3699000,
+      "toldByMs": 3696000,
+      "text": "The film has weighed up the profits of academic publishing against the people it shuts out, and the open access movement that wants to change it. It ended its argument with Sci-Hub, the website that gives papers away without permission. One speaker called Elsevier a gatekeeper, in an age when the internet breaks gatekeepers down. Another said that a paywall only makes it less likely that the right person finds the right research in time. Elsevier declined to take part in the film."
+    }
+  ]
+}

@@ -38,6 +38,13 @@ published.
 `coverage` says which describe the whole film and which are samples. Each is timed to the rights
 holder's own file, named in its `timedTo`.
 
+## Recaps
+
+A recap is the story so far, for a listener who comes back to a film after a break. It is written
+ahead for each stretch of the film, and each part tells only what has happened by then.
+Paywall, Sintel, Tears of Steel, Valkaama and Elephants Dream have one, in
+[`recaps/`](recaps). AI tools drafted them, and no person has checked them yet.
+
 ## Layout
 
 ```text
@@ -45,6 +52,7 @@ editions/<id>/edition.json           The record: film, makers, licence and where
 catalogue.json                       Generated: the published editions, each with its file's address
 descriptions/<id>/description.json   A description script: the text, its times and both licences
 descriptions/<id>/description.vtt    The same script as WebVTT, for web players
+recaps/<id>/recap.json               The story so far, for each stretch of a film
 sources/sources.json                 The script sources the Offscreen app offers a listener
 sources/open-cinema/                 Generated: the scripts above, as a source the app can read
 docs/script-sources.md               Who can be on that list, and how to ask
@@ -52,6 +60,7 @@ docs/making-a-source.md              How to publish scripts from your own site
 docs/example-source/                 A whole source to copy
 docs/edition-format.md               Every field of an edition record
 docs/description-format.md           Every field of a description script
+docs/recap-format.md                 Every field of a recap
 docs/making-an-edition.md            How an edition is made, checked and released
 tools/check.py                       The one check, standard library only
 tools/source-check.mjs               Checks anyone's script source, as the app reads it

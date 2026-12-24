@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The one check: every edition and description record is complete, and catalogue.json matches
+"""The one check: every edition, description and recap record is complete, and catalogue.json matches
 the editions.
 
     python3 tools/check.py           check
@@ -66,6 +66,9 @@ DESCRIPTION = {
     "cues": list,
 }
 FILM = {"licence": str, "licenceEvidence": list, "attribution": str}
+RECAP = {**{key: kind for key, kind in DESCRIPTION.items() if key not in ("coverage", "cues")}, "parts": list}
+RECAP_PART = {"fromMs", "toldByMs", "text"}
+RECAP_SENTENCES = range(2, 9)
 COVERAGE = {"sample", "full"}
 TIERS = {"light", "standard"}
 CUE_REQUIRED = {"id", "startMs", "tier", "text"}
@@ -162,11 +165,49 @@ def check_cues(cues, where):
     return errors
 
 
+def check_parts(parts, where):
+    """Errors for recap parts out of order, or that tell a listener something still to come."""
+    errors, last = [], 0
+    for number, part in enumerate(parts, 1):
+        at = f"{where}: part {number}"
+        if not isinstance(part, dict) or set(part) != RECAP_PART:
+            errors.append(f"{at}: needs fromMs, toldByMs and text, and nothing else")
+            continue
+        start, told = part["fromMs"], part["toldByMs"]
+        if any(not isinstance(ms, int) or isinstance(ms, bool) or ms < 0 for ms in (start, told)):
+            errors.append(f"{at}: fromMs and toldByMs must be whole numbers of milliseconds")
+            continue
+        if told > start:
+            errors.append(f"{at}: tells something from {told} ms to a listener who is at {start} ms")
+        if start <= last:
+            errors.append(f"{at}: fromMs must be later than the part before")
+        last = start
+        text = part["text"]
+        if not isinstance(text, str) or len(re.findall(r"[.?!](?=\s|$)", text)) not in RECAP_SENTENCES:
+            errors.append(f"{at}: text must be {RECAP_SENTENCES[0]} to {RECAP_SENTENCES[-1]} sentences")
+    return errors
+
+
+def check_recap(folder, recap):
+    where = f"recaps/{folder}"
+    errors = shape(recap, RECAP, set(), where)
+    return errors or check_words(folder, recap, where, "recap") + check_parts(recap["parts"], where)
+
+
 def check_description(folder, description):
     where = f"descriptions/{folder}"
     errors = shape(description, DESCRIPTION, set(), where)
     if errors:
         return errors
+    errors = check_words(folder, description, where, "description")
+    if description["coverage"] not in COVERAGE:
+        errors.append(f"{where}: coverage must be one of {sorted(COVERAGE)}")
+    return errors + check_cues(description["cues"], where)
+
+
+def check_words(folder, description, where, kind):
+    """Errors in what a description and a recap share: its name, licences and the film it is for."""
+    errors = []
     if description["schemaVersion"] != SCHEMA_VERSION:
         errors.append(f"{where}: schemaVersion must be {SCHEMA_VERSION}")
     if description["id"] != folder or not DESCRIPTION_ID.match(folder):
@@ -180,14 +221,12 @@ def check_description(folder, description):
                 "A NonCommercial or NoDerivatives work cannot be published here."
             )
     if str(film.get("licence")).startswith("CC-BY-SA-") and not str(description["licence"]).startswith("CC-BY-SA-"):
-        errors.append(f"{where}: a ShareAlike film's description must be ShareAlike too")
+        errors.append(f"{where}: a ShareAlike film's {kind} must be ShareAlike too")
     if not all(https(url) for url in film.get("licenceEvidence") or [None]):
         errors.append(f"{where}: every film.licenceEvidence entry must be an https URL")
     if not https(description["timedTo"]):
         errors.append(f"{where}: timedTo must be the https URL of the file the times were read against")
-    if description["coverage"] not in COVERAGE:
-        errors.append(f"{where}: coverage must be one of {sorted(COVERAGE)}")
-    return errors + check_cues(description["cues"], where)
+    return errors
 
 
 def vtt_text(text):
@@ -363,8 +402,12 @@ def check(root, write=False):
     editions, errors = load(root, "edition")
     descriptions, unreadable = load(root, "description")
     errors += unreadable
+    recaps, unreadable = load(root, "recap")
+    errors += unreadable
     for folder, edition in editions.items():
         errors += check_edition(folder, edition)
+    for folder, recap in recaps.items():
+        errors += check_recap(folder, recap)
     for folder, description in descriptions.items():
         problems = check_description(folder, description)
         path = root / "descriptions" / folder / "description.vtt"
