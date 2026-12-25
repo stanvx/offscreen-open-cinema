@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "tears-of-steel-e1",
+  "title": "Tears of Steel",
+  "releaseYear": 2012,
+  "language": "en",
+  "licence": "CC-BY-3.0",
+  "licenceEvidence": [
+    "https://mango.blender.org/sharing/"
+  ],
+  "attribution": "(CC) Blender Foundation | mango.blender.org",
+  "excluded": "The licensor excludes all logos on its site (including the Blender, Mango, Creative Commons and sponsor logos), associated trademarks, and material that is clearly not from the Mango project. This edition is sound only and carries none of them. The film's music was also released apart from the film, as 'the Original Soundtrack files', under CC BY-ND 3.0 (https://download.blender.org/demo/movies/ToS/copyright.txt). This edition uses none of those files: it is the finished film's own sound.",
+  "source": {
+    "url": "https://download.blender.org/demo/movies/ToS/",
+    "file": "tears_of_steel_720p.mov"
+  },
+  "changes": "Sound only: the stereo soundtrack of Blender's 720p release, copied without re-encoding. The picture is left out. Nothing is added to the sound, and the timing is unchanged: it lines up with the source to the sample.",
+  "audio": {
+    "file": "tears-of-steel-e1.m4a",
+    "bytes": 17731471,
+    "sha256": "d01c122967fb124e3ffa15e01ef8cae04aad4011dd8ee2f67b51b2b55187411e",
+    "durationMs": 734093,
+    "codec": "mp3",
+    "channels": 2,
+    "madeWith": "ffmpeg 9.0.2: -i tears_of_steel_720p.mov -map 0:a:0 -vn -sn -dn -map_chapters -1 -map_metadata -1 -c:a copy -movflags +faststart -f mp4 (source MD5 8821bfe2b76c5c303ae0990a22f8802d, as downloaded; the MD5 of the copied sound is 9fddbf1e9ee1ece2f84d7b9969d2b07f in both files)"
+  }
+}
